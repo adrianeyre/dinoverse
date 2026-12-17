@@ -24,6 +24,16 @@ async function seriousProblems(page: Page) {
   const footer = page.getByTestId('site-footer');
   const pinned = (await footer.count()) > 0;
   if (pinned) await footer.evaluate((bar) => bar.style.setProperty('position', 'static'));
+  // Switching to high contrast starts colour transitions. Even at 0.01ms each one keeps its old
+  // colour until the next frame, which a busy CI runner can hold back, so let them finish first.
+  await page.evaluate(() =>
+    Promise.all(
+      document
+        .getAnimations()
+        .filter((animation) => animation.effect?.getComputedTiming().endTime !== Infinity)
+        .map((animation) => animation.finished.catch(() => undefined)),
+    ),
+  );
   const results = await new AxeBuilder({ page })
     .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'])
     .analyze();
@@ -135,6 +145,9 @@ test.describe('keyboard only', () => {
     expect(await focusRingVisible(page)).toBe(true);
     await page.keyboard.press('Enter');
     await expect(page.getByRole('heading', { level: 1, name: /Browse Creatures/ })).toBeVisible();
+    // With 200 Creatures, a keyboard user searches rather than tabbing past them all.
+    await tabTo(page, page.getByLabel(/Search by name/));
+    await page.keyboard.type('rex');
     await tabTo(page, page.getByRole('link', { name: /T\. rex/ }).first());
     await page.keyboard.press('Enter');
     await expect(page.getByRole('heading', { level: 1, name: /Tyrannosaurus rex/ })).toBeVisible();

@@ -46,9 +46,11 @@ test('desktops get a QR code of the page instead, made without any network reque
   await page.waitForTimeout(500);
   // The 3D viewer above may still fetch its own model files; anything else would be the QR code.
   const origin = new URL(url).origin;
+  // Same-origin blob: URLs are textures the viewer unpacks from a model in memory, not requests.
   const viewerAsset = (request: string) =>
-    new URL(request).origin === origin &&
-    /\/models\/(?!ar\/)[^?]+\.(glb|ktx2|png|jpe?g)$/.test(request);
+    request.startsWith(`blob:${origin}/`) ||
+    (new URL(request).origin === origin &&
+      /\/models\/(?!ar\/)[^?]+\.(glb|ktx2|png|jpe?g)$/.test(request));
   expect(after.filter((request) => !viewerAsset(request))).toEqual([]);
   expect(downloads.modelViewer()).toBe(false);
 });

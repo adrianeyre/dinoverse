@@ -219,8 +219,13 @@ describe('Credits (P4)', () => {
 
   it('lists every Credit with title, author, licence and modifications', () => {
     renderAt('/credits');
+    // One role query for all the headings: a getByRole per Credit walks the whole page each time,
+    // which takes over 30 seconds on a CI runner.
+    const headings = screen.getAllByRole('heading', { level: 3 });
     for (const credit of credits) {
-      const item = screen.getByRole('heading', { level: 3, name: credit.title }).closest('li')!;
+      const matches = headings.filter((heading) => heading.textContent === credit.title);
+      expect(matches, credit.title).toHaveLength(1);
+      const item = matches[0]!.closest('li')!;
       expect(item).toHaveTextContent(credit.author);
       expect(item).toHaveTextContent(credit.licence);
       expect(item).toHaveTextContent(credit.modifications);

@@ -27,7 +27,10 @@ test('Design a dinosaur: build, name, save, reopen and delete a creation (C1, C3
 
   await expect(page).toHaveURL(/localhost:\d+\/create\/creation-/);
   await expect(page.getByRole('status')).toHaveText('Saved to your Journal!');
-  await page.reload();
+  // A saved creation has no page file of its own, so the server answers like GitHub Pages: a 404
+  // status with 404.html, which boots the app. That is the one 404 this test allows.
+  const reloaded = await page.reload();
+  expect(reloaded?.status()).toBe(404);
   await expect(page.getByRole('heading', { level: 1, name: 'Change Clubby' })).toBeVisible();
   await expect(page.getByRole('img', { name: /^Clubby: a teal dinosaur/ })).toBeVisible();
 
@@ -36,7 +39,10 @@ test('Design a dinosaur: build, name, save, reopen and delete a creation (C1, C3
   await expect(page).toHaveURL(/localhost:\d+\/journal/);
   const saved = await page.evaluate(() => localStorage.getItem('dinoverse'));
   expect(saved).not.toContain('Clubby');
-  expect(errors).toEqual([]);
+  const pageNotFound =
+    'Failed to load resource: the server responded with a status of 404 (Not Found)';
+  expect(errors.filter((error) => error !== pageNotFound)).toEqual([]);
+  expect(errors.filter((error) => error === pageNotFound)).toHaveLength(1);
 });
 
 test('Colour it in: tapping the T. rex paints a part, and the painting saves (C2)', async ({

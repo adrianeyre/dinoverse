@@ -80,21 +80,24 @@ jobs:
 
   # Each shard builds its own copy of the site (a few seconds) rather than downloading the
   # ~800 MB dist folder. A shallow checkout is fine here: the sitemap just dates pages today.
+  # Runners have no GPU, so every 3D page draws WebGL on the CPU (SwiftShader). One test at a time
+  # per runner keeps frame-rate, drag and timing checks from starving each other, and more shards
+  # make up the time.
   e2e:
-    name: End-to-end (${{ matrix.shard }}/8)
+    name: End-to-end (${{ matrix.shard }}/12)
     runs-on: ubuntu-latest
     timeout-minutes: 15
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4, 5, 6, 7, 8]
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
         with:
           playwright: 'true'
       - run: npm run build
-      - run: npx playwright test --shard=${{ matrix.shard }}/8
+      - run: npx playwright test --shard=${{ matrix.shard }}/12 --workers=1
       - name: Upload Playwright report
         if: failure()
         uses: actions/upload-artifact@v7

@@ -12,8 +12,9 @@ test('"Who lived at the same time?" opens from a Creature page and links on', as
   await expect(
     page.getByRole('heading', { level: 1, name: 'Who lived at the same time as T. rex?' }),
   ).toBeVisible();
+  // Which Creatures make the top three changes as the roster grows, so check the kind of fact.
   await expect(
-    page.getByText('T. rex lived closer in time to us than to Allosaurus!'),
+    page.getByText(/^T\. rex lived closer in time to us than to .+!$/).first(),
   ).toBeVisible();
   await page
     .getByRole('list', { name: 'Lived at the same time as T. rex' })

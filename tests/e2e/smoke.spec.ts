@@ -2,9 +2,15 @@ import type { Page } from '@playwright/test';
 import { expect, test } from './test';
 import { REX, collectErrors, passGate } from './helpers';
 
-/** The T. rex card in Home's "Meet a Creature" grid (Dino of the Day may link to it too). */
+/**
+ * The first T. rex card on Home's "Meet the Creatures" shelves (it can sit on more than one
+ * shelf, and Dino of the Day may link to it too).
+ */
 const meetRex = (page: Page) =>
-  page.getByRole('region', { name: 'Meet a Creature' }).getByRole('link', { name: /T\. rex/ });
+  page
+    .getByRole('region', { name: 'Meet the Creatures' })
+    .getByRole('link', { name: /T\. rex/ })
+    .first();
 
 test('the home page shows the Dinoverse landing page', async ({ page }) => {
   const errors = collectErrors(page);
@@ -119,19 +125,17 @@ test('high contrast is switched on by one attribute on <html>', async ({ page })
 test('animations are turned off under prefers-reduced-motion', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('./');
-  const duration = await page
-    .getByRole('region', { name: 'Meet a Creature' })
-    .getByRole('link', { name: /T\. rex/ })
-    .evaluate((el) => parseFloat(getComputedStyle(el.closest('article')!).transitionDuration));
+  const duration = await meetRex(page).evaluate((el) =>
+    parseFloat(getComputedStyle(el.closest('article')!).transitionDuration),
+  );
   expect(duration).toBeLessThan(0.001);
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   // The page follows the device a moment after it changes, so wait for the new value.
   await expect
     .poll(() =>
-      page
-        .getByRole('region', { name: 'Meet a Creature' })
-        .getByRole('link', { name: /T\. rex/ })
-        .evaluate((el) => parseFloat(getComputedStyle(el.closest('article')!).transitionDuration)),
+      meetRex(page).evaluate((el) =>
+        parseFloat(getComputedStyle(el.closest('article')!).transitionDuration),
+      ),
     )
     .toBeGreaterThan(0.1);
 });
