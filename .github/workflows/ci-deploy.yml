@@ -1,5 +1,9 @@
 # Builds, checks and deploys Dinoverse to GitHub Pages (PRD §12.3, ADR 0001, ADR 0005).
 # Every CI gate must pass before Pages deploys. Pull requests run the same checks without deploying.
+#
+# Every check runs as its own parallel job, and the unit and end-to-end tests are sharded, so the
+# whole run takes about as long as its slowest shard (aim: under 5 minutes). On main the Pages
+# build runs alongside the checks, so deploy can start as soon as they all pass.
 name: CI and deploy
 
 on:
@@ -16,78 +20,101 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  ci:
-    name: Lint, type-check, test, gates and build
+  checks:
+    name: ${{ matrix.name }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: ESLint
+            run: npx eslint .
+          - name: Prettier
+            run: npx prettier --check .
+          - name: Type-check
+            run: npm run typecheck
+          # CI gates 1–3, 5 and 6 (PRD §9.2b): content schema, credit coverage, AR scale (±5%),
+          # solid and manifold 3D-print files, small CC0 or self-made audio.
+          - name: 'Gates 1–3, 5, 6'
+            run: npm run check:gates
     steps:
-      # Full history without old file contents, so the sitemap's lastmod dates come from git (ADR 0009).
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+      - run: ${{ matrix.run }}
+
+  unit:
+    name: Unit tests (${{ matrix.shard }}/3)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+      - run: npx vitest run --shard=${{ matrix.shard }}/3
+
+  # The Pages build. Full history without old file contents, so the sitemap's lastmod dates come
+  # from git (ADR 0009). Gate 4 warns at 700 MB (still deploys), fails at 900 MB, and lists the
+  # 10 largest files.
+  build:
+    name: Build and size budget
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           filter: blob:none
-
-      - uses: actions/setup-node@v7
-        with:
-          node-version-file: .nvmrc
-          cache: npm
-
-      - name: Install
-        run: npm ci
-
-      - name: Lint and formatting
-        run: npm run lint
-
-      - name: Type-check
-        run: npm run typecheck
-
-      # CI gates 1–3, 5 and 6 run before the build (PRD §9.2b).
-      - name: 'Gate 1: content schema validation'
-        run: npm run validate:content
-
-      - name: 'Gate 2: credit coverage'
-        run: npm run check:credits
-
-      - name: 'Gate 3: AR scale check (±5%)'
-        run: npm run check:ar-scale
-
-      - name: 'Gate 5: 3D-print files are solid and manifold'
-        run: npm run check:print
-
-      - name: 'Gate 6: audio files are small and CC0 or self-made'
-        run: npm run check:audio
-
-      - name: Unit and component tests
-        run: npm test
-
-      - name: Build
-        run: npm run build
-
-      # Warns at 700 MB (still deploys), fails at 900 MB, and lists the 10 largest files.
+      - uses: ./.github/actions/setup
+      - run: npm run build
       - name: 'Gate 4: published size budget'
         run: npm run check:size
-
-      - name: Install Playwright browser
-        run: npx playwright install --with-deps chromium
-
-      - name: End-to-end tests against the built site
-        run: npm run test:e2e
-
-      - name: Upload Playwright report
-        if: failure()
-        uses: actions/upload-artifact@v7
-        with:
-          name: playwright-report
-          path: |
-            playwright-report
-            test-results
-          retention-days: 7
-
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+
+  # Each shard builds its own copy of the site (a few seconds) rather than downloading the
+  # ~800 MB dist folder. A shallow checkout is fine here: the sitemap just dates pages today.
+  e2e:
+    name: End-to-end (${{ matrix.shard }}/8)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          playwright: 'true'
+      - run: npm run build
+      - run: npx playwright test --shard=${{ matrix.shard }}/8
+      - name: Upload Playwright report
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report-${{ matrix.shard }}
+          path: |
+            playwright-report
+            test-results
+          retention-days: 7
+
+  # One check for branch protection, passing only when every job above passed.
+  ci:
+    name: CI passed
+    if: always()
+    needs: [checks, unit, build, e2e]
+    runs-on: ubuntu-latest
+    steps:
+      - if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') || contains(needs.*.result, 'skipped')
+        run: exit 1
+      - run: echo "Every check passed."
 
   deploy:
     name: Deploy to GitHub Pages
