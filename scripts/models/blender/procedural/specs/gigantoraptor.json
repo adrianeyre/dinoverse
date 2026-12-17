@@ -1,0 +1,51 @@
+{
+  "id": "gigantoraptor",
+  "name": "Gigantoraptor",
+  "length": 8.0,
+  "plan": "biped",
+  "foot": "bird",
+  "call": "chirp",
+  "body": {
+    "bulk": 0.95,
+    "hip": 2.7,
+    "torso": 1.8,
+    "neck": 1.6,
+    "neck_angle": 50,
+    "neck_r": 0.27,
+    "head": 1.0,
+    "head_h": 0.62,
+    "head_w": 0.33,
+    "snout": 0.35,
+    "skull_hump": 0.05,
+    "tail": 3.8,
+    "tail_r": 0.4,
+    "arm": 1.3,
+    "arm_r": 0.1,
+    "finger_len": 1.3,
+    "hallux": true
+  },
+  "extras": [
+    {
+      "kind": "wings",
+      "w": 0.7,
+      "len": 0.9
+    },
+    {
+      "kind": "fuzz",
+      "z0": -1.5,
+      "z1": 2.8,
+      "n": 16,
+      "h": 0.3,
+      "r": 0.1
+    }
+  ],
+  "colours": {
+    "back": "#615a4d",
+    "side": "#908774",
+    "belly": "#ddd5c1",
+    "mottle": 0.28,
+    "feather": "#5a4e40",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84
+  }
+}

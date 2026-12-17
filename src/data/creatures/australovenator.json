@@ -1,0 +1,122 @@
+{
+  "id": "australovenator",
+  "name": "Australovenator",
+  "pronunciation": {
+    "text": "OSS-tral-oh-VEN-a-tor",
+    "audio": "audio/names/australovenator.mp3"
+  },
+  "meaning": "Southern hunter",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 98,
+    "to": 94
+  },
+  "regions": ["Australia"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 6,
+    "heightM": 2.5,
+    "weightKg": 500
+  },
+  "stats": {
+    "speedKph": 40,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Australovenator means 'southern hunter'.",
+      "It was a fast, lightly built meat-eater about 6 m long.",
+      "Each hand had big, curved claws that it used as weapons.",
+      "Its nickname is Banjo, after the poet Banjo Paterson, who wrote 'Waltzing Matilda'."
+    ],
+    "expert": [
+      "Scott Hocknull and colleagues named it in 2009 from the most complete meat-eating dinosaur skeleton found in Australia.",
+      "It was found mixed up with the bones of the sauropod (long-necked plant-eater) Diamantinasaurus, in what was once a billabong (an oxbow lake).",
+      "It is a megaraptoran (a group of meat-eaters with powerful arms and huge thumb claws), related to Megaraptor from Argentina.",
+      "A study of its arm bones found it could bend its elbow tightly and spread its fingers wide, probably to pull prey towards its chest."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/australovenator.svg",
+    "alt": "A drawing of Australovenator standing side-on, a slim meat-eater with a long, narrow head, strong arms with big curved claws, long thin legs and a long tail held out straight.",
+    "credit": "dinoverse-australovenator-image"
+  },
+  "footprint": {
+    "file": "images/footprints/australovenator.svg",
+    "alt": "A slender footprint with three long, narrow toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/australovenator-life.glb",
+      "lod": "models/australovenator-life-lod.glb",
+      "print": "models/print/australovenator-life.stl",
+      "credit": "dinoverse-australovenator-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "hand",
+      "label": "Claws",
+      "view": "life",
+      "position": [-0.27, 0.72, 1.83],
+      "fact": "Its hands had big, curved, slashing claws. The biggest was on its first finger."
+    },
+    {
+      "id": "arm",
+      "label": "Strong arms",
+      "view": "life",
+      "position": [-0.29, 0.97, 1.21],
+      "fact": "Unlike T. rex, it had strong arms. It probably used them to grab prey."
+    },
+    {
+      "id": "leg",
+      "label": "Long legs",
+      "view": "life",
+      "position": [-0.36, 1.24, 0.56],
+      "fact": "Its long, slender legs made it a quick runner, the 'cheetah of its time'."
+    },
+    {
+      "id": "mouth",
+      "label": "Jaws",
+      "view": "life",
+      "position": [-0.13, 1.99, 2.71],
+      "fact": "Its lower jaw held 19 small, sharp teeth on each side."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.33, 0.09, 0.63],
+      "fact": "Scientists 3D-printed its foot to make test footprints and compare them with real tracks."
+    }
+  ],
+  "quiz": ["q-australovenator-001", "q-australovenator-002", "q-australovenator-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/australovenator-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/australovenator.json), a simplified reconstruction. 6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/australovenator-call.mp3",
+      "description": "Sharp, barking screeches, like a big bird of prey.",
+      "credit": "dinoverse-australovenator-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/australovenator-footsteps.mp3",
+      "description": "Light, fast, springy steps on two feet.",
+      "credit": "dinoverse-australovenator-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/australovenator.webp"
+}

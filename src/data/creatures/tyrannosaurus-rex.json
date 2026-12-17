@@ -1,0 +1,379 @@
+{
+  "id": "tyrannosaurus-rex",
+  "name": "Tyrannosaurus rex",
+  "nickname": "T. rex",
+  "pronunciation": {
+    "text": "ty-RAN-oh-SAW-rus REX",
+    "audio": "audio/names/tyrannosaurus-rex.mp3"
+  },
+  "meaning": "Tyrant lizard king",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 68,
+    "to": 66
+  },
+  "regions": ["North America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 12.3,
+    "heightM": 3.7,
+    "weightKg": 8000
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 5,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "T. rex was about as long as a bus.",
+      "Its biggest teeth were as long as bananas.",
+      "It had tiny arms with just two fingers on each hand.",
+      "It lived right at the end of the time of the dinosaurs."
+    ],
+    "expert": [
+      "Tyrannosaurus rex had one of the strongest bites of any land animal ever. Scientists estimate it was strong enough to crush bone.",
+      "Its name means \"tyrant lizard king\". Tyrannosaurus is the genus (the group name) and rex is the species name.",
+      "Its eyes faced forwards, giving it good depth perception (judging how far away things are), which helped it hunt.",
+      "One of the most complete T. rex skeletons ever found, nicknamed Sue, is on show at the Field Museum in Chicago."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/tyrannosaurus-rex.svg",
+    "alt": "A drawing of Tyrannosaurus rex standing side-on, with a huge head, tiny arms and a long tail.",
+    "credit": "dinoverse-t-rex-image"
+  },
+  "footprint": {
+    "file": "images/footprints/tyrannosaurus-rex.svg",
+    "alt": "A very big footprint with three thick toes ending in sharp claw points, and a wide heel.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/t-rex-life.glb",
+      "lod": "models/t-rex-life-lod.glb",
+      "print": "models/print/t-rex-life.stl",
+      "credit": "joel-anderson-tyrannosaur-fight"
+    },
+    "fossil": {
+      "file": "models/t-rex-fossil.glb",
+      "lod": "models/t-rex-fossil-lod.glb",
+      "print": "models/print/t-rex-fossil.stl",
+      "credit": "rigsters-t-rex-skeleton",
+      "hd": "models/t-rex-fossil-hd.glb"
+    },
+    "aligned": true
+  },
+  "hotspots": [
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [0.23, 2.57, 5.53],
+      "fact": "T. rex had around 50 to 60 teeth. The biggest were about 30 centimetres long, roots included: as long as a banana!"
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [1.28, 1.75, 3.51],
+      "fact": "Its arms were only about 1 metre long, with two fingers each, but they were very muscular."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.9, 1.9, -0.23],
+      "fact": "Its powerful legs carried a body as heavy as an elephant. Big adults probably walked quickly rather than ran."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.18, 3.04, -3.38],
+      "fact": "Its long, heavy tail balanced its huge head, like a seesaw."
+    },
+    {
+      "id": "eyes",
+      "label": "Eyes",
+      "view": "life",
+      "position": [0.58, 2.7, 5.15],
+      "fact": "Its eyes faced forwards, so both eyes could see the same thing. That helped it judge distances."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [1.3, 0.05, -0.51],
+      "fact": "It walked on three big toes. A small fourth toe, the dewclaw, sat higher up the foot."
+    },
+    {
+      "id": "skin",
+      "label": "Skin",
+      "view": "life",
+      "position": [0.62, 2.44, 1.42],
+      "fact": "Fossil skin from its neck, hips and tail shows small scales, so a big T. rex probably had few or no feathers."
+    },
+    {
+      "id": "skull",
+      "label": "Skull",
+      "view": "fossil",
+      "position": [0.44, 2.9, 5.16],
+      "fact": "A T. rex skull is about 1.5 metres long. Large holes in the skull made it lighter."
+    },
+    {
+      "id": "ribs",
+      "label": "Ribs",
+      "view": "fossil",
+      "position": [0.85, 2.78, 2.4],
+      "fact": "Curved rib bones wrapped around and protected its heart and lungs."
+    },
+    {
+      "id": "thigh-bone",
+      "label": "Thigh bone",
+      "view": "fossil",
+      "position": [0.51, 1.94, 0.35],
+      "fact": "Its thigh bone, called the femur, was well over a metre long."
+    },
+    {
+      "id": "tail-bones",
+      "label": "Tail bones",
+      "view": "fossil",
+      "position": [0.05, 2.87, -3.23],
+      "fact": "The tail is a long chain of small bones called vertebrae, which made it strong but bendy."
+    }
+  ],
+  "bones": [
+    {
+      "id": "skull",
+      "name": "Cranium",
+      "common": "Skull",
+      "position": [0.35, 2.91, 5.29],
+      "fact": "A big T. rex skull is about 1.5 metres long. Large openings called fenestrae made it lighter without making it weaker."
+    },
+    {
+      "id": "teeth",
+      "name": "Maxillary teeth",
+      "common": "Upper teeth",
+      "position": [0.23, 2.63, 5.84],
+      "fact": "The teeth were serrated (saw-edged) like steak knives. Lost teeth were replaced by new ones growing up underneath."
+    },
+    {
+      "id": "lower-jaw",
+      "name": "Dentary",
+      "common": "Lower jaw",
+      "position": [0.2, 2.26, 5.38],
+      "fact": "The dentary is the tooth-bearing bone of the lower jaw, which was well over a metre long."
+    },
+    {
+      "id": "cervical-vertebrae",
+      "name": "Cervical vertebrae",
+      "common": "Neck bones",
+      "position": [0.25, 3.25, 4.36],
+      "fact": "Ten thick neck vertebrae made a strong, S-shaped neck for swinging the heavy head."
+    },
+    {
+      "id": "dorsal-vertebrae",
+      "name": "Dorsal vertebrae",
+      "common": "Back bones",
+      "position": [0.57, 3.3, 2.67],
+      "fact": "About a dozen back vertebrae ran from the neck to the hips. Tall spines on top anchored strong back muscles."
+    },
+    {
+      "id": "ribs",
+      "name": "Dorsal ribs",
+      "common": "Ribs",
+      "position": [0.74, 2.62, 2.99],
+      "fact": "Long, curved ribs made a deep chest that protected the heart and lungs."
+    },
+    {
+      "id": "scapula",
+      "name": "Scapula",
+      "common": "Shoulder blade",
+      "position": [0.4, 2.51, 3.6],
+      "fact": "The long, narrow shoulder blade anchored the muscles of the small arm."
+    },
+    {
+      "id": "humerus",
+      "name": "Humerus",
+      "common": "Upper arm bone",
+      "position": [0.49, 2.2, 3.54],
+      "fact": "The upper arm bone was under 40 centimetres long, but thick, with marks where strong muscles were attached."
+    },
+    {
+      "id": "forearm",
+      "name": "Radius and ulna",
+      "common": "Forearm bones",
+      "position": [0.47, 1.9, 3.55],
+      "fact": "The two short forearm bones let the arm bend at the elbow, but not very far."
+    },
+    {
+      "id": "hand",
+      "name": "Manus",
+      "common": "Hand",
+      "position": [-0.09, 1.69, 3.34],
+      "fact": "Each hand had two clawed fingers, plus a tiny leftover bone from an ancestor's third finger."
+    },
+    {
+      "id": "ilium",
+      "name": "Ilium",
+      "common": "Hip bone",
+      "position": [0.27, 3.19, 1.12],
+      "fact": "The ilium is the big, flat top of the hip. Powerful leg muscles were attached to it."
+    },
+    {
+      "id": "pubis",
+      "name": "Pubis",
+      "common": "Pubic bone",
+      "position": [0.12, 1.94, 1.21],
+      "fact": "The pubis points down and forwards and ends in a big 'boot', which the animal may have rested on when it lay down."
+    },
+    {
+      "id": "ischium",
+      "name": "Ischium",
+      "common": "Lower hip bone",
+      "position": [0.05, 2.34, 0.23],
+      "fact": "The ischium points backwards and down, and anchored muscles of the legs and tail."
+    },
+    {
+      "id": "femur",
+      "name": "Femur",
+      "common": "Thigh bone",
+      "position": [-0.24, 2.44, 1.5],
+      "fact": "The femur is the biggest bone in the body: more than 1.3 metres long in large adults."
+    },
+    {
+      "id": "tibia",
+      "name": "Tibia",
+      "common": "Shin bone",
+      "position": [-0.29, 1.56, 1.47],
+      "fact": "The tibia is the bigger of the two shin bones and carried the animal's weight down to the ankle."
+    },
+    {
+      "id": "fibula",
+      "name": "Fibula",
+      "common": "Calf bone",
+      "position": [0.58, 1.33, -0.18],
+      "fact": "The thin fibula runs down the outside of the shin, next to the tibia."
+    },
+    {
+      "id": "metatarsals",
+      "name": "Metatarsals",
+      "common": "Foot bones",
+      "position": [-0.25, 0.62, 1.22],
+      "fact": "Three long foot bones were locked tightly together, which made the foot stiff and strong for walking."
+    },
+    {
+      "id": "toes",
+      "name": "Pedal phalanges",
+      "common": "Toe bones",
+      "position": [-0.24, 0.11, 1.8],
+      "fact": "T. rex walked on three big toes ending in blunt claws, like a giant bird."
+    },
+    {
+      "id": "caudal-vertebrae",
+      "name": "Caudal vertebrae",
+      "common": "Tail bones",
+      "position": [0.25, 2.93, -2.04],
+      "fact": "About 40 tail vertebrae made a long tail that balanced the heavy head, like a seesaw."
+    },
+    {
+      "id": "chevrons",
+      "name": "Chevrons",
+      "common": "Bones under the tail",
+      "position": [0.02, 2.53, -1.3],
+      "fact": "Chevrons hang below the tail bones. They protected blood vessels and anchored the big tail muscle that pulled each leg back."
+    }
+  ],
+  "quiz": ["q-trex-001", "q-trex-002", "q-trex-003"],
+  "tags": ["popular", "theropod", "hero"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/t-rex-life-ar.glb"
+    },
+    "fossil": {
+      "glb": "models/ar/t-rex-fossil-ar.glb"
+    },
+    "notes": "Life: Joel Anderson's sculpt (CC BY 4.0); Fossil: Rigsters' scan of a replica skeleton (CC BY 4.0). Both 12.3 m long along +Z, feet on y=0, origin at ground centre. AR files use no glTF extensions. AR proof of concept built (#37, docs/ar-proof-of-concept.md); real-device results are recorded in #113."
+  },
+  "thumbnail": "images/thumbnails/tyrannosaurus-rex.webp",
+  "paint": {
+    "materials": ["TrexColor_Brown2"],
+    "parts": [
+      {
+        "id": "head",
+        "label": "Head",
+        "boxes": [
+          {
+            "min": [-2, 0, 4.5],
+            "max": [2, 5, 7]
+          }
+        ]
+      },
+      {
+        "id": "legs",
+        "label": "Legs",
+        "boxes": [
+          {
+            "min": [-0.2, -0.1, -2.2],
+            "max": [1.4, 2.05, 0.6]
+          },
+          {
+            "min": [-1.5, -0.1, 0.4],
+            "max": [-0.25, 2.3, 2.8]
+          },
+          {
+            "min": [-1.5, -0.1, 0.4],
+            "max": [0.4, 0.8, 3.3]
+          }
+        ]
+      },
+      {
+        "id": "arms",
+        "label": "Arms",
+        "boxes": [
+          {
+            "min": [0.7, 1, 2.8],
+            "max": [1.6, 2.15, 4.6]
+          },
+          {
+            "min": [-1.6, 1, 2.6],
+            "max": [-0.6, 2.5, 4.6]
+          }
+        ]
+      },
+      {
+        "id": "tail",
+        "label": "Tail",
+        "boxes": [
+          {
+            "min": [-2, 1.9, -7],
+            "max": [2, 5, -1.4]
+          }
+        ]
+      },
+      {
+        "id": "body",
+        "label": "Body"
+      }
+    ]
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/tyrannosaurus-rex-call.mp3",
+      "description": "A very deep, closed-mouth rumble, like a giant bird cooing. You would feel it as much as hear it.",
+      "credit": "dinoverse-tyrannosaurus-rex-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/tyrannosaurus-rex-footsteps.mp3",
+      "description": "Slow, heavy thuds on two big feet that shake the ground.",
+      "credit": "dinoverse-tyrannosaurus-rex-sounds"
+    }
+  }
+}

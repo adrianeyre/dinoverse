@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="An enormous round footprint with three claw marks along one side, and a crescent-shaped hand print with one thumb claw in front of it. It was made by a giant that walked on four legs">
+  <g fill="#6b4f2e">
+    <path d="M100 18 C128 18 144 28 144 42 C144 54 134 56 126 50 C116 42 108 40 100 40 C92 40 84 42 74 50 C66 56 56 54 56 42 C56 28 72 18 100 18 Z"/>
+    <path d="M60 30 L44 14 L66 24 Z"/>
+    <ellipse cx="102" cy="146" rx="62" ry="68"/>
+    <path d="M54 110 L30 86 L64 100 Z"/>
+    <path d="M66 94 L52 64 L78 86 Z"/>
+    <path d="M86 84 L80 52 L98 80 Z"/>
+  </g>
+</svg>

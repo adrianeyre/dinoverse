@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Euoplocephalus, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="270" ry="14" fill="#d9c9a3"/>
+  <g fill="#86704c" stroke="#45391f" stroke-width="3" stroke-linejoin="round">
+    <!-- stiff tail and club -->
+    <path d="M205 222 C165 224 120 228 85 232 L85 246 C122 246 165 246 208 244 Z"/>
+    <path d="M38 236 C38 220 58 214 78 218 C98 222 104 236 100 248 C94 262 70 264 52 258 C42 254 38 246 38 236 Z"/>
+    <!-- far legs -->
+    <path d="M250 255 L248 318 L276 318 L278 258 Z" fill="#6e5c3d"/>
+    <path d="M415 255 L414 318 L440 318 L442 255 Z" fill="#6e5c3d"/>
+    <!-- near legs -->
+    <path d="M222 250 L218 318 L256 318 L260 255 Z"/>
+    <path d="M438 250 L438 318 L470 318 L472 248 Z"/>
+    <!-- wide armoured body -->
+    <path d="M195 245 C195 186 262 156 342 154 C424 154 488 182 494 234 C494 262 432 272 342 272 C252 272 195 266 195 245 Z"/>
+    <!-- armoured head with beak -->
+    <path d="M482 212 C502 196 544 196 566 210 C578 220 578 240 566 248 L524 254 C502 254 486 246 482 234 Z"/>
+  </g>
+  <!-- bands of osteoderms (bony plates) -->
+  <g fill="#b5a079" stroke="#45391f" stroke-width="2" stroke-linejoin="round">
+    <path d="M245 196 l8 -18 l8 18 z"/><path d="M285 176 l8 -20 l8 20 z"/><path d="M330 166 l8 -20 l8 20 z"/><path d="M376 166 l8 -20 l8 20 z"/><path d="M420 176 l8 -18 l8 18 z"/><path d="M458 196 l7 -16 l7 16 z"/>
+    <path d="M262 226 l7 -14 l7 14 z"/><path d="M306 214 l7 -14 l7 14 z"/><path d="M352 210 l7 -14 l7 14 z"/><path d="M398 214 l7 -14 l7 14 z"/><path d="M440 226 l7 -14 l7 14 z"/>
+    <path d="M150 226 l6 -10 l6 10 z"/><path d="M118 229 l6 -9 l6 9 z"/>
+    <path d="M490 214 l8 -12 l4 14 z"/><path d="M532 200 l8 -12 l6 12 z"/>
+  </g>
+  <circle cx="540" cy="220" r="5" fill="#1b1b1b"/>
+  <circle cx="541" cy="218" r="1.6" fill="#ffffff"/>
+</svg>

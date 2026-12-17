@@ -1,0 +1,50 @@
+{
+  "id": "aucasaurus",
+  "name": "Aucasaurus",
+  "length": 5.5,
+  "plan": "biped",
+  "foot": "theropod",
+  "call": "rumble",
+  "body": {
+    "bulk": 0.95,
+    "hip": 2.7,
+    "head": 1.2,
+    "head_h": 0.58,
+    "head_w": 0.38,
+    "snout": 0.5,
+    "arm": 0.3,
+    "neck": 1.3,
+    "neck_angle": 38,
+    "neck_r": 0.32,
+    "tail": 5.3,
+    "tail_r": 0.48
+  },
+  "extras": [
+    {
+      "kind": "horn",
+      "a": 0.35,
+      "len": 0.06,
+      "r": 0.08,
+      "up": 1.0,
+      "pair": true,
+      "x": 0.4,
+      "dir": [0, 1, 0.1],
+      "name": "brow"
+    }
+  ],
+  "colours": {
+    "back": "#7d4e3a",
+    "side": "#b07a5c",
+    "belly": "#ecd6bc",
+    "mottle": 0.28,
+    "horn": "#4f2c20",
+    "bands": {
+      "colour": "#4f2c20",
+      "period": 0.6,
+      "width": 0.25,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

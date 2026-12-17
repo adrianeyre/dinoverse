@@ -1,0 +1,129 @@
+{
+  "id": "xiaosaurus",
+  "name": "Xiaosaurus",
+  "pronunciation": {
+    "text": "shyow-SORE-us",
+    "audio": "audio/names/xiaosaurus.mp3"
+  },
+  "meaning": "Dawn lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 169,
+    "to": 164
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 1,
+    "heightM": 0.4,
+    "weightKg": 10
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Xiaosaurus was a small plant-eating dinosaur, only about 1 m long.",
+      "It could run quickly on its two back legs.",
+      "Its name means \"dawn lizard\", because it lived so long ago.",
+      "Its bones were found near Dashanpu in Sichuan, China, in 1979 and 1980."
+    ],
+    "expert": [
+      "It is known only from scattered bits: a piece of jaw with one tooth, some backbones, an arm bone and leg bones.",
+      "Scientists can tell it apart from its relatives by one thing: its upper arm bone is straight when seen from the front.",
+      "It weighed about 10 kg, about as much as a small dog.",
+      "Because the fossils are so few, nobody is sure where it fits in the family tree of bird-hipped dinosaurs."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/xiaosaurus.svg",
+    "alt": "A drawing of Xiaosaurus standing side-on on two long legs, a small, slim plant-eater with a small head, short arms and a long tail.",
+    "credit": "dinoverse-xiaosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/xiaosaurus.svg",
+    "alt": "A small footprint with three slim toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/xiaosaurus-life.glb",
+      "lod": "models/xiaosaurus-life-lod.glb",
+      "print": "models/print/xiaosaurus-life.stl",
+      "credit": "dinoverse-xiaosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.37, 0.43],
+      "fact": "Only a small piece of its jaw is known, so this head is a guess."
+    },
+    {
+      "id": "mouth",
+      "label": "Tooth",
+      "view": "life",
+      "position": [-0.02, 0.31, 0.46],
+      "fact": "Just one tooth was found in its jaw piece, plus two loose teeth."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.04, 0.2, 0.28],
+      "fact": "Its upper arm bone was straight, a feature that sets it apart."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.06, 0.2, 0.15],
+      "fact": "A complete right back leg was found, with a thigh bone 11 cm long."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.06, 0.02, 0.16],
+      "fact": "It ran on the toes of its back feet."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.03, 0.26, -0.16],
+      "fact": "Four of its tail bones were found."
+    }
+  ],
+  "quiz": ["q-xiaosaurus-001", "q-xiaosaurus-002", "q-xiaosaurus-003"],
+  "tags": [],
+  "ar": {
+    "life": {
+      "glb": "models/ar/xiaosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/xiaosaurus.json), a simplified reconstruction. 1 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/xiaosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/xiaosaurus-call.mp3",
+      "description": "Quick, soft chirps and squeaks.",
+      "credit": "dinoverse-xiaosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/xiaosaurus-footsteps.mp3",
+      "description": "Light, pattering steps on two feet.",
+      "credit": "dinoverse-xiaosaurus-sounds"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "deinonychus",
+  "name": "Deinonychus",
+  "pronunciation": {
+    "text": "dye-NON-ih-kus",
+    "audio": "audio/names/deinonychus.mp3"
+  },
+  "meaning": "Terrible claw",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 115,
+    "to": 108
+  },
+  "regions": ["North America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 3.4,
+    "heightM": 0.9,
+    "weightKg": 80
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Deinonychus was a raptor about as long as a small car.",
+      "Its name means \"terrible claw\", after the big curved claw on each foot.",
+      "It probably had feathers, like its relative Velociraptor.",
+      "The raptors in the Jurassic Park films were based on Deinonychus."
+    ],
+    "expert": [
+      "John Ostrom found it in Montana in 1964 and named it in 1969. It showed that dinosaurs could be active, agile animals, starting the \"dinosaur renaissance\" (a big change in how scientists saw dinosaurs).",
+      "The sickle claw on its second toe was held off the ground to keep it sharp. It may have been used to pin prey down rather than to slash.",
+      "Its species name, antirrhopus, means \"counterbalancing\": its long, stiffened tail helped it balance.",
+      "Its arms and wrists are so like those of the early bird Archaeopteryx that Ostrom used it to argue that birds come from dinosaurs, an idea almost all scientists now accept."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/deinonychus.svg",
+    "alt": "A drawing of Deinonychus standing side-on, with a long toothy head, long clawed arms, a long straight tail and a large raised claw on its foot.",
+    "credit": "dinoverse-deinonychus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/deinonychus.svg",
+    "alt": "A medium-sized footprint with two long, slim toes side by side, and a small dot beside them where a raised claw was kept off the ground.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/deinonychus-life.glb",
+      "lod": "models/deinonychus-life-lod.glb",
+      "print": "models/print/deinonychus-life.stl",
+      "credit": "mrtomas-deinonychus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [0.01, 1.66, 1.75],
+      "fact": "It had around 70 curved, blade-like teeth that pointed backwards, to hold on to struggling prey."
+    },
+    {
+      "id": "eyes",
+      "label": "Eyes",
+      "view": "life",
+      "position": [0.16, 1.82, 1.4],
+      "fact": "Its narrow snout let both eyes look forwards together, helping it judge distances when it pounced."
+    },
+    {
+      "id": "hands",
+      "label": "Hands",
+      "view": "life",
+      "position": [0.3, 0.94, 1.16],
+      "fact": "Each hand had three fingers with sharp, hooked claws for grabbing and holding prey."
+    },
+    {
+      "id": "sickle-claw",
+      "label": "Terrible claw",
+      "view": "life",
+      "position": [0.18, 0.19, 0.71],
+      "fact": "This is the \"terrible claw\" that gave it its name. With its horny covering it was over 12 cm long, and it was held up off the ground."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.25, 1.01, 0.53],
+      "fact": "Its lower legs were short and strong. It was not especially fast, but it was agile."
+    },
+    {
+      "id": "plumage",
+      "label": "Feather coat",
+      "view": "life",
+      "position": [0.01, 1.39, 0.39],
+      "fact": "No Deinonychus feathers have been found, but close relatives had them. The Dinoverse team added this coat and painted the colours, which are a guess."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [0, 1.37, -0.99],
+      "fact": "Bony rods made its long tail stiff, so it worked like a balancing pole when it ran and turned."
+    }
+  ],
+  "quiz": ["q-deino-001", "q-deino-002", "q-deino-003"],
+  "tags": ["popular", "theropod", "feathered"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/deinonychus-life-ar.glb"
+    },
+    "notes": "Life: MrTomas' sculpt (CC BY 4.0), 3.4 m long along +Z, feet on y=0, origin at ground centre. The original had no colour texture, so it has a self-made painted skin texture and a self-made feather coat of 6,000 cards (alpha cut-out). No Fossil model. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/deinonychus-call.mp3",
+      "description": "A sharp hiss and a string of quick, harsh chirps, like a hawk or a heron.",
+      "credit": "dinoverse-deinonychus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/deinonychus-footsteps.mp3",
+      "description": "Quick, springy steps on two feet, with a click of claws.",
+      "credit": "dinoverse-deinonychus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/deinonychus.webp"
+}

@@ -1,0 +1,136 @@
+{
+  "id": "brachiosaurus",
+  "name": "Brachiosaurus",
+  "pronunciation": {
+    "text": "BRAK-ee-oh-SORE-us",
+    "audio": "audio/names/brachiosaurus.mp3"
+  },
+  "meaning": "Arm lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 152,
+    "to": 145
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 22,
+    "heightM": 9.4,
+    "weightKg": 46900
+  },
+  "stats": {
+    "speedKph": 5,
+    "biteForce": 1,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Brachiosaurus was about as long as two buses.",
+      "Its front legs were longer than its back legs.",
+      "It ate leaves from the tops of tall trees.",
+      "It lived in North America, about 150 million years ago."
+    ],
+    "expert": [
+      "Its long front legs made its back slope down from its shoulders to its hips, a bit like a giraffe. That is why it is called \"arm lizard\".",
+      "Elmer Riggs's team from the Field Museum in Chicago found the first Brachiosaurus bones in Colorado, USA, in 1900. He named it in 1903.",
+      "No complete Brachiosaurus skeleton has been found. Most pictures of it are based on its close African relative, Giraffatitan.",
+      "Scientists still argue about how upright it held its neck. Even with its neck held lower, its head could reach more than 9 metres high."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/brachiosaurus.svg",
+    "alt": "A drawing of Brachiosaurus standing side-on, with a very long neck held high, long front legs and a sloping back.",
+    "credit": "dinoverse-brachiosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/brachiosaurus.svg",
+    "alt": "A huge round footprint, like an elephant’s, with a big curved, horseshoe-shaped hand print in front of it. It was made by an animal that walked on four big legs.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/brachiosaurus-life.glb",
+      "lod": "models/brachiosaurus-life-lod.glb",
+      "print": "models/print/brachiosaurus-life.stl",
+      "credit": "savounited-brachiosaurus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 8.1, 11.06],
+      "fact": "Its small head had spoon-shaped teeth for stripping leaves. It could not chew, so it swallowed leaves whole."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [0.5, 7.68, 6.04],
+      "fact": "Its very long neck let it reach leaves high up in the trees, where other plant-eaters could not."
+    },
+    {
+      "id": "front-legs",
+      "label": "Front legs",
+      "view": "life",
+      "position": [1.2, 2.8, 1.36],
+      "fact": "Its front legs were longer than its back legs. That is why it is called \"arm lizard\"."
+    },
+    {
+      "id": "nostrils",
+      "label": "Nose arch",
+      "view": "life",
+      "position": [0.4, 8.39, 10.22],
+      "fact": "A tall bony arch on top of its head held its nostrils. Its fleshy nose was probably further forward on the snout."
+    },
+    {
+      "id": "back-legs",
+      "label": "Back legs",
+      "view": "life",
+      "position": [1.0, 3.17, -3.2],
+      "fact": "Its back legs were shorter than its front legs, so its back sloped down towards the tail, like a giraffe's."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [1.24, 0.06, -3.06],
+      "fact": "Its wide, elephant-like feet spread out its enormous weight."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [0.23, 3.7, -7.08],
+      "fact": "Its tail was quite short for a sauropod, much shorter than Diplodocus's."
+    }
+  ],
+  "quiz": ["q-brachio-001", "q-brachio-002", "q-brachio-003"],
+  "tags": ["popular", "sauropod", "hero"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/brachiosaurus-life-ar.glb"
+    },
+    "notes": "Life: savounited's rigged Brachiosaurus (CC BY 4.0), baked in its rest pose. No Fossil model: no openly licensed full Brachiosaurus skeleton was found. 22 m long along +Z (the neck is raised, so the head is about 9.3 m up), feet on y=0, origin at ground centre. AR files use no glTF extensions. Not yet tested on a real iPhone or Android device (blocked by #22/#37)."
+  },
+  "thumbnail": "images/thumbnails/brachiosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/brachiosaurus-call.mp3",
+      "description": "A long, very low hum that slowly rises and falls, like a huge foghorn far away.",
+      "credit": "dinoverse-brachiosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/brachiosaurus-footsteps.mp3",
+      "description": "Giant, slow booms, far apart, from feet as big as a bath.",
+      "credit": "dinoverse-brachiosaurus-sounds"
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "afrovenator",
+  "name": "Afrovenator",
+  "pronunciation": {
+    "text": "AF-roh-vih-NAY-tor",
+    "audio": "audio/names/afrovenator.mp3"
+  },
+  "meaning": "African hunter",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 167,
+    "to": 161
+  },
+  "regions": ["Africa"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 8,
+    "heightM": 3.3,
+    "weightKg": 1000
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 3,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Afrovenator was a big meat-eater about 8 m long, from Niger in Africa.",
+      "Its name means \"African hunter\".",
+      "Paul Sereno's team found it in the Sahara Desert in 1993.",
+      "It was the top predator of its home, and it may have hunted the long-necked Jobaria."
+    ],
+    "expert": [
+      "It is the only megalosaur named for certain from the southern continents, and its skeleton is fairly complete, with most of the skull.",
+      "Its rocks were first thought to be from the Early Cretaceous, but newer work puts them in the Middle Jurassic.",
+      "It had a small rounded horn in front of each eye and a fairly flat skull.",
+      "A 2023 study found its S-shaped neck was strong, giving it more feeding power than Allosaurus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/afrovenator.svg",
+    "alt": "A drawing of Afrovenator standing side-on on two long legs, a big, lightly built meat-eater with a long head, fairly long arms and a long tail.",
+    "credit": "dinoverse-afrovenator-image"
+  },
+  "footprint": {
+    "file": "images/footprints/afrovenator.svg",
+    "alt": "A large footprint with three long toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/afrovenator-life.glb",
+      "lod": "models/afrovenator-life-lod.glb",
+      "print": "models/print/afrovenator-life.stl",
+      "credit": "dinoverse-afrovenator-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "eye",
+      "label": "Eye horn",
+      "view": "life",
+      "position": [-0.29, 3.03, 2.98],
+      "fact": "It had a small rounded horn just in front of each eye."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.16, 2.62, 3.61],
+      "fact": "It had 14 sharp teeth on each side of its upper jaw."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.26, 2.44, 2.37],
+      "fact": "Its S-shaped neck had strong muscles for pulling at prey."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.41, 1.44, 1.63],
+      "fact": "Its arms were fairly long for a big meat-eater."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.55, 1.64, 0.7],
+      "fact": "Its thigh bone was about 76 cm long."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.22, 2.06, -1.59],
+      "fact": "Its long tail helped it balance while running."
+    }
+  ],
+  "quiz": ["q-afrovenator-001", "q-afrovenator-002", "q-afrovenator-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/afrovenator-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/afrovenator.json), a simplified reconstruction. 8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/afrovenator.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/afrovenator-call.mp3",
+      "description": "Deep, rasping roars.",
+      "credit": "dinoverse-afrovenator-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/afrovenator-footsteps.mp3",
+      "description": "Heavy, quick steps on two feet.",
+      "credit": "dinoverse-afrovenator-sounds"
+    }
+  }
+}

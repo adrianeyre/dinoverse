@@ -1,0 +1,122 @@
+{
+  "id": "miragaia",
+  "name": "Miragaia",
+  "pronunciation": {
+    "text": "MEER-uh-GY-uh",
+    "audio": "audio/names/miragaia.mp3"
+  },
+  "meaning": "Named after Miragaia, a village in Portugal",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 151,
+    "to": 149
+  },
+  "regions": ["Europe"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 6,
+    "heightM": 2.2,
+    "weightKg": 2000
+  },
+  "stats": {
+    "speedKph": 8,
+    "biteForce": 1,
+    "armour": 3
+  },
+  "facts": {
+    "easy": [
+      "Miragaia was a plated dinosaur with a surprisingly long neck.",
+      "Its neck had at least 17 bones, more than most long-necked sauropods!",
+      "It was about 6 m long and lived in what is now Portugal.",
+      "It ate plants, nipping them with a toothless beak tip."
+    ],
+    "expert": [
+      "Its long neck came from cervicalisation (back vertebrae becoming part of the neck), the same trick some sauropods used: an example of convergent evolution.",
+      "Its skull bones are the only skull remains known from any European stegosaur.",
+      "A skeleton dug up in 1959 and described in 2019 is the most complete dinosaur found in Portugal.",
+      "Some scientists think Miragaia is the same animal as Dacentrurus, but Costa and colleagues (2019, 2025) argue it is separate."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/miragaia.svg",
+    "alt": "A drawing of Miragaia standing side-on, a four-legged plated plant-eater with a long neck, a small pointed head, two rows of triangular plates along its neck and back, short front legs and a tail with long spikes.",
+    "credit": "dinoverse-miragaia-image"
+  },
+  "footprint": {
+    "file": "images/footprints/miragaia.svg",
+    "alt": "A rounded footprint with three short, blunt toes, and a small hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/miragaia-life.glb",
+      "lod": "models/miragaia-life-lod.glb",
+      "print": "models/print/miragaia-life.stl",
+      "credit": "dinoverse-miragaia-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "neck",
+      "label": "Long neck",
+      "view": "life",
+      "position": [-0.23, 1.06, 1.92],
+      "fact": "Its neck had at least 17 bones. It may have reached plants others could not, or been for showing off."
+    },
+    {
+      "id": "plates",
+      "label": "Plates",
+      "view": "life",
+      "position": [0.09, 1.9, -0.99],
+      "fact": "Pairs of triangular plates ran along its neck and back."
+    },
+    {
+      "id": "tail-spikes",
+      "label": "Tail spikes",
+      "view": "life",
+      "position": [-0.17, 1.42, -2.51],
+      "fact": "A long, narrow spike once thought to sit on its shoulder probably belonged on its tail."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.36, 2.72],
+      "fact": "Its small head had a pointed beak with no teeth at the very tip."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.48, 1.03, -0.16],
+      "fact": "Like other stegosaurs, it walked on four legs, with short front legs."
+    }
+  ],
+  "quiz": ["q-miragaia-001", "q-miragaia-002", "q-miragaia-003"],
+  "tags": ["stegosaur", "armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/miragaia-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/miragaia.json), a simplified reconstruction. 6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/miragaia-call.mp3",
+      "description": "Low, hollow honks and snorts.",
+      "credit": "dinoverse-miragaia-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/miragaia-footsteps.mp3",
+      "description": "Slow, steady plods on four legs.",
+      "credit": "dinoverse-miragaia-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/miragaia.webp"
+}

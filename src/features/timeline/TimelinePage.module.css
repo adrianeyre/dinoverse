@@ -1,0 +1,234 @@
+.lead {
+  max-width: var(--measure);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+  margin-bottom: var(--gap-block);
+}
+
+.badge {
+  min-width: 1.75rem;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-alt);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+
+.panel {
+  padding: var(--inset-panel);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  border: 2px solid var(--color-border-subtle);
+}
+
+.time {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--gap-pair) var(--gap-controls);
+}
+
+.periodName {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-lg);
+}
+
+/* The bar is a pointer shortcut; the range input below is the accessible control. */
+.bar {
+  position: relative;
+  height: 6rem;
+  margin: 0 0 var(--gap-block);
+  overflow: hidden;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+}
+
+.segment {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+
+.segment + .segment {
+  border-left: 2px dashed rgb(42 33 24 / 35%);
+}
+
+/* Decorative era colours. Labels sit on light fills only and use the text token. */
+.triassic {
+  background: #f6d7b0;
+}
+
+.jurassic {
+  background: #cde8c0;
+}
+
+.cretaceous {
+  background: #c9e3f0;
+}
+
+.segmentLabel {
+  position: absolute;
+  top: var(--space-1);
+  left: var(--space-2);
+  right: var(--space-1);
+  overflow: hidden;
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-heavy);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* One stripe per Creature, showing when it lived. */
+.trails {
+  position: absolute;
+  inset: 2.25rem 0 var(--space-2);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.trail {
+  position: absolute;
+  bottom: var(--space-1);
+  height: 1.5rem;
+  border-radius: var(--radius-pill);
+  background: rgb(31 111 74 / 45%);
+}
+
+/* The "now" marker, centred on its time. */
+.thumb {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: var(--space-2);
+  translate: -50% 0;
+  border-radius: var(--radius-pill);
+  background: var(--color-accent);
+  box-shadow: 0 0 0 2px var(--color-surface);
+  transition: left var(--motion-fast) var(--motion-ease);
+  pointer-events: none;
+}
+
+.sliderLabel {
+  display: block;
+  font-weight: var(--font-weight-bold);
+}
+
+.slider {
+  width: 100%;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+/* The two ends of the slider, under its two ends. */
+.scale {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--gap-pair) var(--gap-controls);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* Each end stays on one line; on a narrow screen the later end drops below, still at the right. */
+.scale > span {
+  white-space: nowrap;
+}
+
+.scale > span:last-child {
+  margin-left: auto;
+}
+
+.jump {
+  margin-top: var(--gap-block);
+}
+
+/* The extinction: the bird is the picture (birds are the dinosaurs that survived), in its own art panel. */
+.extinction {
+  display: flex;
+  gap: var(--gap-block);
+  align-items: flex-start;
+  margin-top: var(--gap-block);
+  padding: var(--inset-panel);
+  border: 3px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.extinctionPicture {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 7rem;
+  aspect-ratio: 1;
+  border-radius: var(--radius-md);
+  background: var(--color-sky);
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.extinction p {
+  max-width: var(--measure);
+}
+
+.alive {
+  margin-top: var(--gap-section);
+}
+
+.empty {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-inline);
+  padding: var(--inset-card);
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+/* Sits on the first line of the sentence. */
+.empty svg {
+  flex: none;
+  margin-top: 0.3em;
+  color: var(--color-primary);
+}
+
+.more {
+  margin: var(--gap-section) 0 0;
+}
+
+/* Phones: the picture spans the card above the words, as an art panel should. */
+@media (max-width: 30rem) {
+  .extinction {
+    flex-direction: column;
+  }
+
+  .extinctionPicture {
+    width: 100%;
+    aspect-ratio: auto;
+    height: 7rem;
+  }
+}
+
+:global(:root[data-contrast='high']) .triassic,
+:global(:root[data-contrast='high']) .jurassic,
+:global(:root[data-contrast='high']) .cretaceous {
+  background: var(--color-surface);
+}
+
+:global(:root[data-contrast='high']) .segment + .segment {
+  border-left-color: var(--color-border);
+}
+
+:global(:root[data-contrast='high']) .trail {
+  background: var(--color-border);
+}

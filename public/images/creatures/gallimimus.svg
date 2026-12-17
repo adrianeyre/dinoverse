@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Gallimimus, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="330" cy="332" rx="230" ry="13" fill="#d9c9a3"/>
+  <g fill="#a08458" stroke="#4a3a22" stroke-width="3" stroke-linejoin="round">
+    <!-- far leg -->
+    <path d="M318 196 C306 226 314 246 332 258 L318 322 L336 324 L350 256 C340 240 340 222 342 200 Z" fill="#8a7049"/>
+    <!-- tail -->
+    <path d="M280 160 C220 150 140 140 40 132 C120 150 200 168 270 196 Z"/>
+    <!-- body -->
+    <path d="M262 168 C280 138 360 132 404 150 C428 162 430 192 410 208 C380 226 300 224 274 208 C258 198 256 182 262 168 Z"/>
+    <!-- near leg: long thigh, long shin, long foot bones -->
+    <path d="M346 186 C330 222 338 246 362 258 L376 318 L394 320 L382 254 C372 236 374 214 378 192 Z"/>
+    <!-- long neck held up -->
+    <path d="M392 160 C410 130 430 100 440 70 C446 54 452 46 462 44 L470 60 C462 72 458 92 450 116 C440 146 426 170 410 188 Z"/>
+    <!-- small head with a long, toothless beak -->
+    <path d="M454 50 C462 36 482 34 494 42 C512 44 534 48 556 54 C552 60 540 62 524 62 L494 62 C482 64 466 64 456 60 Z"/>
+  </g>
+  <!-- short arm with three claws -->
+  <g fill="#8a7049" stroke="#4a3a22" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M404 176 C420 184 430 196 434 212 L440 222 L432 222 L428 228 L422 222 L414 226 L418 212 C412 200 404 190 398 184 Z"/>
+  </g>
+  <!-- three-toed feet -->
+  <g fill="#c9b48a" stroke="#4a3a22" stroke-width="2" stroke-linejoin="round">
+    <path d="M310 320 L344 318 L346 325 L308 326 Z"/>
+    <path d="M370 318 L410 316 L412 323 L368 324 Z"/>
+  </g>
+  <path d="M500 56 L548 56" stroke="#4a3a22" stroke-width="2" fill="none"/>
+  <circle cx="478" cy="47" r="5" fill="#1b1b1b"/>
+  <circle cx="479" cy="45" r="1.8" fill="#ffffff"/>
+</svg>

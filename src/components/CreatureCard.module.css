@@ -1,0 +1,93 @@
+/*
+ * A Creature card: picture, then name over its meta as one item. The card's inset is the same on
+ * every side, and the heart sits a clear 12px inside the picture's corner.
+ */
+.card {
+  position: relative;
+  height: 100%;
+  /* Names size to the card, so "Carcharodontosaurus" fits on one line on a narrow card. */
+  container-type: inline-size;
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  transition:
+    transform var(--motion-normal) var(--motion-spring),
+    box-shadow var(--motion-normal) var(--motion-ease),
+    border-color var(--motion-fast) var(--motion-ease);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-primary-soft);
+  box-shadow: var(--shadow-lift);
+}
+
+/* The picture leans in a touch under the pointer, so the card feels alive. */
+.card:hover .thumb {
+  transform: scale(1.04);
+}
+
+.link {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  height: 100%;
+  padding: var(--space-3);
+  border-radius: inherit;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.thumb {
+  width: 100%;
+  /* Concentric with the card: its radius minus the 12px inset (and its 2px border). */
+  border-radius: calc(var(--radius-lg) - var(--space-3) + 2px);
+  /* 2:1 from the 16:9 render, cropped from the top so the render's pale horizon edge is gone. */
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: 50% 100%;
+  background: linear-gradient(160deg, var(--color-viewer-top), var(--color-viewer-bottom));
+  transition: transform var(--motion-slow) var(--motion-ease);
+}
+
+/* The picture's frame clips the lean, so the corners stay round. */
+.frame {
+  display: block;
+  overflow: hidden;
+  border-radius: calc(var(--radius-lg) - var(--space-3) + 2px);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-pair);
+  padding: 0 var(--space-1) var(--space-1);
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: clamp(var(--font-size-sm), 8.5cqi, var(--font-size-lg));
+  font-weight: var(--font-weight-heavy);
+  line-height: 1.2;
+  /* "Pachycephalosaurus" is longer than a compact card is wide: break it, never overflow. */
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.kind {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.35;
+}
+
+.heart {
+  position: absolute;
+  top: calc(var(--space-3) + var(--space-3));
+  right: calc(var(--space-3) + var(--space-3));
+}
+
+.compact .name {
+  font-size: clamp(var(--font-size-sm), 8.5cqi, var(--font-size-md));
+}

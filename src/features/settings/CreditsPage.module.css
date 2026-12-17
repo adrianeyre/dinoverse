@@ -1,0 +1,61 @@
+.privacy {
+  margin-bottom: var(--gap-section);
+  padding: var(--inset-panel);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-alt);
+}
+
+.privacy > :last-child,
+.section > :last-child {
+  margin-bottom: 0;
+}
+
+.section {
+  margin-bottom: var(--gap-section);
+}
+
+.list {
+  display: grid;
+  gap: var(--gap-controls);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* A text card: its title and its details are one item, with an even inset all round. */
+.credit {
+  display: grid;
+  gap: var(--gap-inline);
+  padding: var(--inset-card);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border-subtle);
+  background: var(--color-surface);
+}
+
+.credit h3 {
+  margin: 0;
+  font-size: var(--font-size-md);
+}
+
+.details {
+  display: grid;
+  gap: var(--gap-pair);
+  margin: 0;
+  font-size: var(--font-size-sm);
+  line-height: 1.5;
+}
+
+.details dt {
+  display: inline;
+  font-weight: var(--font-weight-bold);
+}
+
+.details dt::after {
+  content: ': ';
+}
+
+.details dd {
+  display: inline;
+  margin: 0;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,70 @@
+{
+  "id": "oviraptor",
+  "name": "Oviraptor",
+  "length": 1.6,
+  "plan": "biped",
+  "foot": "bird",
+  "call": "chirp",
+  "body": {
+    "bulk": 0.85,
+    "hip": 2.7,
+    "torso": 1.8,
+    "neck": 1.6,
+    "neck_angle": 50,
+    "neck_r": 0.27,
+    "head": 0.95,
+    "head_h": 0.62,
+    "head_w": 0.33,
+    "snout": 0.35,
+    "skull_hump": 0.15,
+    "tail": 3.8,
+    "tail_r": 0.4,
+    "arm": 1.3,
+    "arm_r": 0.1,
+    "finger_len": 1.3,
+    "hallux": true
+  },
+  "extras": [
+    {
+      "kind": "crest",
+      "outline": [
+        [0.25, 0.0],
+        [0.35, 0.3],
+        [0.55, 0.4],
+        [0.8, 0.18],
+        [0.9, 0.0]
+      ],
+      "thick": 0.06
+    },
+    {
+      "kind": "wings",
+      "w": 0.6,
+      "len": 0.9
+    },
+    {
+      "kind": "tail_fan",
+      "t0": 0.5,
+      "w": 0.4,
+      "extra": 0.4
+    },
+    {
+      "kind": "fuzz",
+      "z0": -1.0,
+      "z1": 2.7,
+      "n": 14,
+      "h": 0.22,
+      "r": 0.08
+    }
+  ],
+  "colours": {
+    "back": "#4a5058",
+    "side": "#7b818a",
+    "belly": "#d5d4cc",
+    "mottle": 0.28,
+    "accent": "#c0542a",
+    "accent2": "#f0b45a",
+    "feather": "#4a5058",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84
+  }
+}

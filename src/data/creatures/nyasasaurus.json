@@ -1,0 +1,123 @@
+{
+  "id": "nyasasaurus",
+  "name": "Nyasasaurus",
+  "pronunciation": {
+    "text": "nye-AH-sah-SOR-us",
+    "audio": "audio/names/nyasasaurus.mp3"
+  },
+  "meaning": "Lake Nyasa lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Middle Triassic",
+  "mya": {
+    "from": 244,
+    "to": 242
+  },
+  "regions": ["Africa"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 2.5,
+    "heightM": 1.1,
+    "weightKg": 40
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Nyasasaurus may be the oldest dinosaur ever found, or the dinosaurs' closest cousin. Scientists are not sure which.",
+      "It lived about 243 million years ago, millions of years before other early dinosaurs.",
+      "It was nearly as long as a small car, with a very long tail.",
+      "Its bones were found in Tanzania, in Africa, near Lake Nyasa."
+    ],
+    "expert": [
+      "Nyasasaurus is known only from an upper arm bone and some vertebrae (backbones), so scientists cannot yet say for sure if it was a true dinosaur.",
+      "Its humerus (upper arm bone) has a long deltopectoral crest (a ridge where big chest and shoulder muscles attached), a feature of early dinosaurs.",
+      "Its bone tissue is woven and full of blood channels, which shows it grew fast, like early dinosaurs such as Coelophysis.",
+      "Rex Parrington collected its bones in the 1930s, but it was only formally named in 2013 by Sterling Nesbitt and colleagues, including Alan Charig, who had studied it for decades."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative",
+    "posture": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/nyasasaurus.svg",
+    "alt": "A drawing of Nyasasaurus standing side-on on two legs, a slim animal with a small head, a long neck, short arms and a very long tail.",
+    "credit": "dinoverse-nyasasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/nyasasaurus.svg",
+    "alt": "A small, slender footprint with three thin toes pointing forwards.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/nyasasaurus-life.glb",
+      "lod": "models/nyasasaurus-life-lod.glb",
+      "print": "models/print/nyasasaurus-life.stl",
+      "credit": "dinoverse-nyasasaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.06, 1.08],
+      "fact": "No skull has been found, so its head is a guess based on other early dinosaurs."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.07, 0.8, 0.82],
+      "fact": "Its neck bones were long, with little hollows in their sides."
+    },
+    {
+      "id": "arm",
+      "label": "Arm",
+      "view": "life",
+      "position": [-0.11, 0.46, 0.56],
+      "fact": "Its upper arm bone had a long ridge for strong muscles, just like early dinosaurs."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.1, 0.75, 0.16],
+      "fact": "Three backbones were joined to its hips. That is one clue that it may be a dinosaur."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.06, 0.65, -0.47],
+      "fact": "Scientists think its tail was very long, about one and a half metres."
+    }
+  ],
+  "quiz": ["q-nyasasaurus-001", "q-nyasasaurus-002", "q-nyasasaurus-003"],
+  "tags": ["early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/nyasasaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/nyasasaurus.json), a simplified reconstruction. 2.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/nyasasaurus-call.mp3",
+      "description": "Quick, scratchy chirps and squeaks.",
+      "credit": "dinoverse-nyasasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/nyasasaurus-footsteps.mp3",
+      "description": "Light, pattering steps on two slim legs.",
+      "credit": "dinoverse-nyasasaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/nyasasaurus.webp"
+}

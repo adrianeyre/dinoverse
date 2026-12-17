@@ -1,0 +1,122 @@
+{
+  "id": "leaellynasaura",
+  "name": "Leaellynasaura",
+  "pronunciation": {
+    "text": "lee-EL-in-a-SOR-a",
+    "audio": "audio/names/leaellynasaura.mp3"
+  },
+  "meaning": "Named after Leaellyn Rich",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 115,
+    "to": 110
+  },
+  "regions": ["Australia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 2,
+    "heightM": 0.6,
+    "weightKg": 10
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 0,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Leaellynasaura is named after Leaellyn Rich, the daughter of the scientists who found it.",
+      "It lived near the South Pole, where winters were dark for weeks at a time.",
+      "It was a small plant-eater about 2 m long, with a very long tail.",
+      "It had big eyes, which may have helped it see in the dark."
+    ],
+    "expert": [
+      "When it lived, Victoria in Australia lay inside the Antarctic Circle, so the Sun could stay below the horizon for weeks in winter.",
+      "Its bones have no lines of arrested growth (rings showing growth stopped), so it grew all year and probably did not hibernate.",
+      "Skeletons thought to be Leaellynasaura have a tail about three times as long as the rest of the body, but scientists aren't sure those skeletons belong to it.",
+      "Tom Rich and Patricia Vickers-Rich named it in 1989, from fossils dug out of tunnels at Dinosaur Cove."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/leaellynasaura.svg",
+    "alt": "A drawing of Leaellynasaura standing side-on on two long legs, a small plant-eater with a short head, big eyes, a small beak, short arms and an extremely long, thin tail.",
+    "credit": "dinoverse-leaellynasaura-image"
+  },
+  "footprint": {
+    "file": "images/footprints/leaellynasaura.svg",
+    "alt": "A small, slender footprint with three thin toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/leaellynasaura-life.glb",
+      "lod": "models/leaellynasaura-life-lod.glb",
+      "print": "models/print/leaellynasaura-life.stl",
+      "credit": "dinoverse-leaellynasaura-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "eye",
+      "label": "Big eyes",
+      "view": "life",
+      "position": [-0.05, 0.56, 0.86],
+      "fact": "It had large eye sockets. Big eyes may have helped it see during the long, dark polar winters."
+    },
+    {
+      "id": "tail",
+      "label": "Long tail",
+      "view": "life",
+      "position": [-0.04, 0.41, -0.24],
+      "fact": "Its tail may have been three times as long as its body! It might have wrapped it around itself to keep warm, but nobody knows."
+    },
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.03, 0.49, 0.94],
+      "fact": "It snipped ferns and horsetails with a small beak and ridged cheek teeth."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.1, 0.33, 0.46],
+      "fact": "Its long legs made it a quick runner on two legs."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.6, 0.9],
+      "fact": "Only small pieces of its skull have been found, including an upper jaw with teeth."
+    }
+  ],
+  "quiz": ["q-leaellynasaura-001", "q-leaellynasaura-002", "q-leaellynasaura-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/leaellynasaura-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/leaellynasaura.json), a simplified reconstruction. 2 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/leaellynasaura-call.mp3",
+      "description": "Soft, high peeps and chirrups.",
+      "credit": "dinoverse-leaellynasaura-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/leaellynasaura-footsteps.mp3",
+      "description": "Light, quick, scampering steps on two feet.",
+      "credit": "dinoverse-leaellynasaura-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/leaellynasaura.webp"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "lufengosaurus",
+  "name": "Lufengosaurus",
+  "length": 6.0,
+  "plan": "biped",
+  "foot": "prosauropod",
+  "call": "bellow",
+  "body": {
+    "bulk": 1.0,
+    "hip": 2.8,
+    "torso": 2.3,
+    "torso_tilt": 8,
+    "neck": 2.3,
+    "neck_angle": 28,
+    "neck_r": 0.27,
+    "head": 0.9,
+    "head_h": 0.36,
+    "head_w": 0.28,
+    "snout": 0.6,
+    "tail": 4.8,
+    "tail_r": 0.5,
+    "arm": 1.25,
+    "arm_r": 0.11,
+    "thumb_spike": 0.55,
+    "toes": 4
+  },
+  "extras": [],
+  "colours": {
+    "back": "#6a3b26",
+    "side": "#a0603a",
+    "belly": "#e2c49c",
+    "mottle": 0.28
+  }
+}

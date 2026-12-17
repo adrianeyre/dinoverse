@@ -1,0 +1,57 @@
+{
+  "id": "aquilops",
+  "name": "Aquilops",
+  "length": 0.6,
+  "plan": "biped",
+  "foot": "ornithopod",
+  "call": "hoot",
+  "body": {
+    "bulk": 0.8,
+    "hip": 2.45,
+    "torso": 1.8,
+    "neck": 0.95,
+    "neck_angle": 32,
+    "neck_r": 0.27,
+    "head": 1.1,
+    "head_h": 0.55,
+    "head_w": 0.42,
+    "snout": 0.4,
+    "tail": 5.5,
+    "tail_r": 0.42,
+    "arm": 0.6,
+    "fingers": 4,
+    "finger_len": 0.8,
+    "hand_claw": 0.6,
+    "toes": 3
+  },
+  "extras": [
+    {
+      "kind": "frill",
+      "a": 0.05,
+      "w": 0.3,
+      "h": 0.22,
+      "angle": 40,
+      "thick": 0.06
+    },
+    {
+      "kind": "horn",
+      "a": 0.95,
+      "len": 0.12,
+      "r": 0.05,
+      "up": -0.3,
+      "pair": false,
+      "x": 0.5,
+      "dir": [0, -0.2, 1],
+      "name": "beak-hook"
+    }
+  ],
+  "colours": {
+    "back": "#7c5a1e",
+    "side": "#b68a3c",
+    "belly": "#ecdcae",
+    "mottle": 0.28,
+    "beak": "#4a3f33",
+    "beakFrom": 0.84,
+    "frill": "#7a5a2a"
+  }
+}

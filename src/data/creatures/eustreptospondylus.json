@@ -1,0 +1,122 @@
+{
+  "id": "eustreptospondylus",
+  "name": "Eustreptospondylus",
+  "pronunciation": {
+    "text": "yoo-STREP-toh-SPON-dih-lus",
+    "audio": "audio/names/eustreptospondylus.mp3"
+  },
+  "meaning": "Well-curved vertebra",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 165,
+    "to": 161
+  },
+  "regions": ["Europe"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 6,
+    "heightM": 2.5,
+    "weightKg": 500
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 3,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Eustreptospondylus was a big meat-eater from England.",
+      "Its skeleton was found in a brick pit in Oxford in 1870.",
+      "The skeleton is of a young animal that had not finished growing.",
+      "Its bones were found in rocks that formed under the sea."
+    ],
+    "expert": [
+      "Its name means 'well-curved vertebra' (a vertebra is a backbone). Alick Walker named it in 1964, almost a century after it was found.",
+      "When found it was the most complete large theropod (meat-eating dinosaur) skeleton known, and it is still the most complete large Jurassic theropod from Europe.",
+      "The skeleton is a subadult (not fully grown), about 4.6 m long; a grown adult may have reached about 6 m and half a tonne.",
+      "Its bones lay in marine (sea) rocks of the Oxford Clay. Europe was then a group of islands; scientists think the body was washed out to sea, though some suggest it could swim between islands."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/eustreptospondylus.svg",
+    "alt": "A drawing of Eustreptospondylus standing side-on on two strong legs, a large meat-eater with a long, pointed snout, short arms, a level back and a long tail.",
+    "credit": "dinoverse-eustreptospondylus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/eustreptospondylus.svg",
+    "alt": "A large footprint with three long, clawed toes spread forward.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/eustreptospondylus-life.glb",
+      "lod": "models/eustreptospondylus-life-lod.glb",
+      "print": "models/print/eustreptospondylus-life.stl",
+      "credit": "dinoverse-eustreptospondylus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 2.42, 2.44],
+      "fact": "Its snout was pointed, with a big nostril, and it had no horn above its eyes."
+    },
+    {
+      "id": "mouth",
+      "label": "Jaws",
+      "view": "life",
+      "position": [-0.13, 1.98, 2.71],
+      "fact": "Special grooves in its jaw joints let it open its mouth extra wide."
+    },
+    {
+      "id": "back",
+      "label": "Backbones",
+      "view": "life",
+      "position": [0, 2.01, 0.64],
+      "fact": "Its name means 'well-curved vertebra', after the shape of its backbones."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.41, 1.24, 0.54],
+      "fact": "It walked on two strong legs. The first museum display stood it upright; now it is shown level."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.17, 1.55, -1.19],
+      "fact": "Its long tail balanced its body. The very tip of the tail was never found."
+    }
+  ],
+  "quiz": ["q-eustreptospondylus-001", "q-eustreptospondylus-002", "q-eustreptospondylus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/eustreptospondylus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/eustreptospondylus.json), a simplified reconstruction. 6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/eustreptospondylus-call.mp3",
+      "description": "A rough, rumbling growl with a high snort at the end.",
+      "credit": "dinoverse-eustreptospondylus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/eustreptospondylus-footsteps.mp3",
+      "description": "Heavy, quick steps on two feet.",
+      "credit": "dinoverse-eustreptospondylus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/eustreptospondylus.webp"
+}

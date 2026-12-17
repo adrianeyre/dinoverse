@@ -1,0 +1,55 @@
+{
+  "id": "edmontosaurus",
+  "name": "Edmontosaurus",
+  "length": 12.0,
+  "plan": "quad",
+  "foot": "hadrosaur",
+  "call": "honk",
+  "body": {
+    "hip": 2.7,
+    "shoulder": 1.9,
+    "torso": 3.0,
+    "bulk": 0.95,
+    "depth": 1.0,
+    "neck": 1.35,
+    "neck_angle": 35,
+    "neck_r": 0.36,
+    "head": 1.6,
+    "head_h": 0.5,
+    "head_w": 0.38,
+    "snout": 0.6,
+    "snout_w": 1.7,
+    "head_tilt": -28,
+    "tail": 4.9,
+    "tail_r": 0.55,
+    "tail_droop": 0.55,
+    "feet": "toes",
+    "toes": 3,
+    "front_toes": 3,
+    "leg_r": 0.37,
+    "arm_r": 0.2,
+    "knee": 0.1,
+    "elbow": 0.06
+  },
+  "extras": [
+    {
+      "kind": "crest",
+      "outline": [
+        [0.0, 0.0],
+        [0.05, 0.3],
+        [0.25, 0.32],
+        [0.4, 0.0]
+      ],
+      "thick": 0.08
+    }
+  ],
+  "colours": {
+    "back": "#615a4d",
+    "side": "#908774",
+    "belly": "#ddd5c1",
+    "mottle": 0.28,
+    "accent": "#8a3a2a",
+    "beak": "#4a3f33",
+    "beakFrom": 0.86
+  }
+}

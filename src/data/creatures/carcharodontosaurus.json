@@ -1,0 +1,122 @@
+{
+  "id": "carcharodontosaurus",
+  "name": "Carcharodontosaurus",
+  "pronunciation": {
+    "text": "kar-KAR-oh-DON-toh-SOR-us",
+    "audio": "audio/names/carcharodontosaurus.mp3"
+  },
+  "meaning": "Shark-toothed lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 100,
+    "to": 94
+  },
+  "regions": ["Africa"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 12.5,
+    "heightM": 5.1,
+    "weightKg": 6000
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 4,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Carcharodontosaurus is named after the great white shark, because its teeth looked like a shark's.",
+      "It was about 12.5 m long, as big as T. rex.",
+      "It lived in North Africa, where there were rivers full of big fish.",
+      "It lived at the same time and place as Spinosaurus."
+    ],
+    "expert": [
+      "It had about 60 thin, serrated (saw-edged) teeth. They were made for slicing flesh, not crushing bone like T. rex's.",
+      "Its skull was about 1.6 m long, though some scientists think it was a bit shorter.",
+      "Ernst Stromer named it in 1931. His Egyptian skeleton was destroyed by bombing in 1944, so a skull found in Morocco in 1995 is now the reference specimen (the neotype).",
+      "It is a carcharodontosaurid (a family of giant meat-eaters) and a close relative of Giganotosaurus from South America."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/carcharodontosaurus.svg",
+    "alt": "A drawing of Carcharodontosaurus standing side-on, a huge meat-eater with a long, narrow head, a mouth full of blade-like teeth, short arms, strong back legs and a long tail.",
+    "credit": "dinoverse-carcharodontosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/carcharodontosaurus.svg",
+    "alt": "A very large footprint with three long, thick toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/carcharodontosaurus-life.glb",
+      "lod": "models/carcharodontosaurus-life-lod.glb",
+      "print": "models/print/carcharodontosaurus-life.stl",
+      "credit": "dinoverse-carcharodontosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Big head",
+      "view": "life",
+      "position": [0, 4.93, 4.83],
+      "fact": "Its head was about 1.6 m long, one of the longest of any meat-eating dinosaur."
+    },
+    {
+      "id": "mouth",
+      "label": "Shark teeth",
+      "view": "life",
+      "position": [-0.32, 3.83, 5.51],
+      "fact": "Its teeth were thin and saw-edged, like a great white shark's, for slicing meat."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.96, 2.58, 0.77],
+      "fact": "It walked on two strong legs. It was one of the biggest meat-eaters ever to walk the Earth."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.66, 2.45, 2.31],
+      "fact": "Its arms were short compared with its huge body."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.39, 3.24, -2.66],
+      "fact": "Its long tail balanced its heavy head and body."
+    }
+  ],
+  "quiz": ["q-carcharodontosaurus-001", "q-carcharodontosaurus-002", "q-carcharodontosaurus-003"],
+  "tags": ["theropod", "popular"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/carcharodontosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/carcharodontosaurus.json), a simplified reconstruction. 12.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/carcharodontosaurus-call.mp3",
+      "description": "A deep, rasping roar, like a giant crocodile hissing and growling.",
+      "credit": "dinoverse-carcharodontosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/carcharodontosaurus-footsteps.mp3",
+      "description": "Heavy, booming steps on two feet.",
+      "credit": "dinoverse-carcharodontosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/carcharodontosaurus.webp"
+}

@@ -1,0 +1,152 @@
+.lead {
+  max-width: var(--measure);
+}
+
+.layout {
+  display: grid;
+  gap: var(--gap-block) var(--space-6);
+  align-items: start;
+}
+
+@media (min-width: 60rem) {
+  .layout {
+    grid-template-columns: minmax(0, 1.4fr) minmax(18rem, 1fr);
+  }
+}
+
+.stageColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-controls);
+  min-width: 0;
+}
+
+.stage {
+  position: relative;
+  height: min(65vh, 36rem);
+  min-height: 20rem;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--color-viewer-top) 0%, var(--color-viewer-bottom) 100%);
+  touch-action: none;
+  cursor: pointer;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.progress {
+  position: absolute;
+  inset: auto 0 var(--space-4);
+  margin: 0 auto;
+  width: fit-content;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  font-weight: var(--font-weight-bold);
+}
+
+.fallback {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-controls);
+  padding: var(--inset-panel);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.fallback p {
+  margin: 0;
+}
+
+.help {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-block);
+  min-width: 0;
+}
+
+.parts {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.parts legend {
+  margin-bottom: var(--gap-controls);
+  padding: 0;
+  font-family: var(--font-display);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-heavy);
+  line-height: var(--line-height-heading);
+}
+
+/* One part per row, all the same width, so the list reads as a list and not a ragged edge. */
+.partButtons {
+  display: grid;
+  gap: var(--gap-inline);
+}
+
+.partButtons button {
+  justify-content: flex-start;
+  gap: var(--gap-inline);
+  padding-inline: var(--space-4);
+  font-size: var(--font-size-sm);
+}
+
+.swatch {
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 2px solid var(--color-text);
+  border-radius: 50%;
+}
+
+.swatch[data-empty='true'] {
+  border-style: dashed;
+}
+
+/* Two rows: what to do with the painting, then where to go next (a fixed gap between). */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+}
+
+.actions + .actions {
+  margin-top: calc(var(--gap-controls) - var(--gap-block));
+}
+
+/* On a phone each action is a full-width button, so none sits alone at a ragged length. */
+@media (max-width: 30rem) {
+  .actions > * {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+}
+
+.status {
+  margin: 0;
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+}
+
+.status:empty {
+  display: none;
+}
+
+.note {
+  margin: 0;
+  padding: var(--inset-card);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+}

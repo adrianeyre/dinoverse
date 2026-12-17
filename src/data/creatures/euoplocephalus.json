@@ -1,0 +1,143 @@
+{
+  "id": "euoplocephalus",
+  "name": "Euoplocephalus",
+  "pronunciation": {
+    "text": "you-OP-loh-SEF-ah-lus",
+    "audio": "audio/names/euoplocephalus.mp3"
+  },
+  "meaning": "Well-armed head",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 76.4,
+    "to": 75.6
+  },
+  "regions": ["North America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 5.5,
+    "heightM": 1.7,
+    "weightKg": 2000
+  },
+  "stats": {
+    "speedKph": 8,
+    "biteForce": 1,
+    "armour": 5
+  },
+  "facts": {
+    "easy": [
+      "Euoplocephalus was covered in bony armour, even on its head.",
+      "It had a heavy bony club on the end of its tail.",
+      "It ate low-growing plants.",
+      "It was about as heavy as a big car."
+    ],
+    "expert": [
+      "Its body was covered in osteoderms (bony plates that grow inside the skin), set in bands across its back.",
+      "Fused bony tiles, called caputegulae, armoured the top of its skull.",
+      "Its tail club was made of big bony plates around the tail tip, with a stiff \"handle\" of tail bones held together by ossified tendons (tendons turned to bone).",
+      "Its looping nasal passages may have helped it smell, keep cool and make deep sounds."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/euoplocephalus.svg",
+    "alt": "A drawing of Euoplocephalus side-on, with a low, wide body covered in bony spikes, short legs, a small armoured head and a round club on the end of its stiff tail.",
+    "credit": "dinoverse-euoplocephalus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/euoplocephalus.svg",
+    "alt": "A wide, rounded footprint with three short, blunt, hoof-shaped toes, and a small round hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/euoplocephalus-life.glb",
+      "lod": "models/euoplocephalus-life-lod.glb",
+      "print": "models/print/euoplocephalus-life.stl",
+      "credit": "budiastuti1271-euoplocephalus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head-armour",
+      "label": "Head armour",
+      "view": "life",
+      "position": [0.14, 1.16, 2.45],
+      "fact": "Fused bony tiles covered the top of its head, with small pyramid-shaped horns at the back corners."
+    },
+    {
+      "id": "eyelids",
+      "label": "Eyelids",
+      "view": "life",
+      "position": [0.71, 0.83, 2.48],
+      "fact": "Even its eyelids may have been bony, shutting like little shields over its eyes."
+    },
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [0.28, 0.8, 2.81],
+      "fact": "A toothless, horny beak cropped plants. Its tiny leaf-shaped teeth were further back in its mouth."
+    },
+    {
+      "id": "neck-rings",
+      "label": "Neck rings",
+      "view": "life",
+      "position": [-0.15, 1.52, 1.92],
+      "fact": "Two bony half-rings, like a collar, protected the top of its neck."
+    },
+    {
+      "id": "osteoderms",
+      "label": "Osteoderms",
+      "view": "life",
+      "position": [0.79, 1.22, 0.55],
+      "fact": "Bands of keeled bony plates, called osteoderms, grew in the skin across its back."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [0.61, 0.03, 1.73],
+      "fact": "Its feet had three working toes with hoof-shaped claws, not sharp ones."
+    },
+    {
+      "id": "tail-handle",
+      "label": "Tail handle",
+      "view": "life",
+      "position": [0.05, 1.01, -1.5],
+      "fact": "Bony tendons stiffened the end of its tail into a strong handle for swinging the club."
+    },
+    {
+      "id": "tail-club",
+      "label": "Tail club",
+      "view": "life",
+      "position": [-0.27, 0.94, -2.61],
+      "fact": "Its tail club was made of big, rounded bony plates. It could swing it to defend itself."
+    }
+  ],
+  "quiz": ["q-euoplo-001", "q-euoplo-002", "q-euoplo-003"],
+  "tags": ["armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/euoplocephalus-life-ar.glb"
+    },
+    "notes": "Life: budiastuti1271's Euoplocephalus (CC BY 4.0). The source holds its tail curled up and to one side; the tail was straightened so it runs back from the hips, and the sculpt painted with a self-made colour scheme (it has no colours). 5.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/euoplocephalus-call.mp3",
+      "description": "A low, booming honk through its looping nose, then a snuffle.",
+      "credit": "dinoverse-euoplocephalus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/euoplocephalus-footsteps.mp3",
+      "description": "Slow, heavy, plodding steps with a clack of armour.",
+      "credit": "dinoverse-euoplocephalus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/euoplocephalus.webp"
+}

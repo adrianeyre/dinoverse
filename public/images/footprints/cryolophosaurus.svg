@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A large footprint with three long, pointed toes spread wide.">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="168" rx="22" ry="19"/>
+    <path d="M109.2 163.7 Q91.0 125.0 74.2 101.4 L61.8 86.9 L65.0 105.7 Q72.5 133.7 90.8 172.3 Z"/>
+    <path d="M110.2 168.0 Q110.2 115.9 105.1 81.1 L100.0 62.8 L94.9 81.1 Q89.8 115.9 89.8 168.0 Z"/>
+    <path d="M109.2 172.3 Q127.5 133.7 135.0 105.7 L138.2 86.9 L125.8 101.4 Q109.0 125.0 90.8 163.7 Z"/>
+  </g>
+</svg>

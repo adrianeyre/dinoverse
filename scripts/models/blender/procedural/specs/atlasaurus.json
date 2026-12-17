@@ -1,0 +1,41 @@
+{
+  "id": "atlasaurus",
+  "name": "Atlasaurus",
+  "length": 15.0,
+  "plan": "quad",
+  "foot": "sauropod",
+  "call": "bellow",
+  "body": {
+    "hip": 2.6,
+    "shoulder": 2.9,
+    "torso": 2.2,
+    "bulk": 0.95,
+    "depth": 1.0,
+    "neck": 3.3,
+    "neck_angle": 36,
+    "neck_r": 0.4,
+    "head": 0.85,
+    "head_h": 0.38,
+    "head_w": 0.31,
+    "snout": 0.75,
+    "head_tilt": -18,
+    "tail": 4.0,
+    "tail_r": 0.55,
+    "tail_droop": 0.5,
+    "feet": "column",
+    "leg_r": 0.32,
+    "arm_r": 0.29,
+    "toes": 3,
+    "front_toes": 1,
+    "knee": 0.04,
+    "elbow": 0.03,
+    "belly": 0.1
+  },
+  "extras": [],
+  "colours": {
+    "back": "#6a3b26",
+    "side": "#a0603a",
+    "belly": "#e2c49c",
+    "mottle": 0.28
+  }
+}

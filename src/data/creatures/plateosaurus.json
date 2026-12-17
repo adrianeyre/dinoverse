@@ -1,0 +1,129 @@
+{
+  "id": "plateosaurus",
+  "name": "Plateosaurus",
+  "pronunciation": {
+    "text": "PLAT-ee-oh-SOR-us",
+    "audio": "audio/names/plateosaurus.mp3"
+  },
+  "meaning": "Broad lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 214,
+    "to": 204
+  },
+  "regions": ["Europe"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 7,
+    "heightM": 3.3,
+    "weightKg": 2000
+  },
+  "stats": {
+    "speedKph": 18,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Plateosaurus was one of the first big plant-eating dinosaurs, about 7 m long.",
+      "It walked on its two back legs and had a long neck and a small head.",
+      "It had a big claw on each thumb.",
+      "Lots of its skeletons have been found in Germany, Switzerland and France."
+    ],
+    "expert": [
+      "Its hands could not turn palm-down, so scientists now think it was bipedal (walked only on two legs), not on all fours as once thought.",
+      "Adults varied a lot in size, from under 5 m to 10 m long. Like many reptiles today, how big each one grew depended on its life.",
+      "Dozens of skeletons were found at Trossingen in Germany. Scientists think heavy animals got stuck in soft mud, while lighter ones escaped.",
+      "Its leaf-shaped, bluntly serrated (saw-edged) teeth were good for cutting up plants, and it may sometimes have eaten small animals too."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/plateosaurus.svg",
+    "alt": "A drawing of Plateosaurus standing side-on on two big back legs, with a long neck, a small narrow head, short arms with a big thumb claw and a long, heavy tail.",
+    "credit": "dinoverse-plateosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/plateosaurus.svg",
+    "alt": "A large footprint with four long toes pointing forwards, each with a claw.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/plateosaurus-life.glb",
+      "lod": "models/plateosaurus-life-lod.glb",
+      "print": "models/print/plateosaurus-life.stl",
+      "credit": "dinoverse-plateosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 3.22, 3.11],
+      "fact": "Its small, narrow head was about three times as long as it was tall."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.18, 2.54, 2.17],
+      "fact": "Its long, bendy neck had ten bones, for reaching plants."
+    },
+    {
+      "id": "hand",
+      "label": "Thumb claw",
+      "view": "life",
+      "position": [-0.37, 1.12, 1.78],
+      "fact": "A big claw on each thumb may have been for defence or for gathering food."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.38, 1.41, 1.09],
+      "fact": "Its short, strong arms had grasping hands, but it did not walk on them."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.48, 1.48, 0.11],
+      "fact": "It walked on its two back legs, like a giant bird."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.19, 1.86, -1.67],
+      "fact": "Its long, heavy tail balanced the weight of its long neck."
+    }
+  ],
+  "quiz": ["q-plateosaurus-001", "q-plateosaurus-002", "q-plateosaurus-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/plateosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/plateosaurus.json), a simplified reconstruction. 7 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/plateosaurus-call.mp3",
+      "description": "A low, honking grumble.",
+      "credit": "dinoverse-plateosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/plateosaurus-footsteps.mp3",
+      "description": "Slow, heavy, thudding steps on two big feet.",
+      "credit": "dinoverse-plateosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/plateosaurus.webp"
+}

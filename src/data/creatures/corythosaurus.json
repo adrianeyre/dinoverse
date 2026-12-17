@@ -1,0 +1,122 @@
+{
+  "id": "corythosaurus",
+  "name": "Corythosaurus",
+  "pronunciation": {
+    "text": "koh-RITH-oh-SOR-us",
+    "audio": "audio/names/corythosaurus.mp3"
+  },
+  "meaning": "Corinthian helmet lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 77,
+    "to": 75
+  },
+  "regions": ["North America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 9,
+    "heightM": 3.5,
+    "weightKg": 3100
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Corythosaurus had a tall, rounded crest shaped like an ancient Greek soldier's helmet.",
+      "It was a duck-billed plant-eater about 9 m long.",
+      "Its hollow crest may have helped it make loud, low calls, like a trombone.",
+      "Lots of its skin has been found, showing bumpy scales."
+    ],
+    "expert": [
+      "Barnum Brown named it in 1914 from a skeleton he found in Alberta, Canada, in 1911.",
+      "Its crest held looping, S-shaped nasal passages (nose tubes). Scientists think they made deep sounds for warnings or finding mates.",
+      "One skeleton still had its last meal inside: conifer needles, seeds, twigs and fruits.",
+      "Two of the best skeletons ever found were lost at sea in 1916, when the ship carrying them to London was sunk in the First World War."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/corythosaurus.svg",
+    "alt": "A drawing of Corythosaurus standing side-on on all fours, a duck-billed dinosaur with a tall, rounded, helmet-like crest on its head, a deep body, strong back legs and a long tail.",
+    "credit": "dinoverse-corythosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/corythosaurus.svg",
+    "alt": "A wide footprint with three short, rounded toes like a big hoof print.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/corythosaurus-life.glb",
+      "lod": "models/corythosaurus-life-lod.glb",
+      "print": "models/print/corythosaurus-life.stl",
+      "credit": "dinoverse-corythosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Helmet crest",
+      "view": "life",
+      "position": [0, 3.45, 3.41],
+      "fact": "Its tall, rounded crest looked like a helmet. It only grew big as the animal grew up."
+    },
+    {
+      "id": "snout",
+      "label": "Nose tubes",
+      "view": "life",
+      "position": [-0.01, 1.77, 4.48],
+      "fact": "Air from its nostrils looped up through the hollow crest, which may have made its calls deep and loud."
+    },
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.24, 1.82, 4.06],
+      "fact": "Its narrow beak was good for picking soft leaves, fruits and seeds."
+    },
+    {
+      "id": "belly",
+      "label": "Scaly skin",
+      "view": "life",
+      "position": [-0.56, 1.57, 0.95],
+      "fact": "Fossil skin shows its body was covered in bumpy scales of different sizes."
+    },
+    {
+      "id": "tail",
+      "label": "Stiff tail",
+      "view": "life",
+      "position": [-0.26, 2.21, -2.14],
+      "fact": "Bony tendons ran along its back and tail, keeping them stiff."
+    }
+  ],
+  "quiz": ["q-corythosaurus-001", "q-corythosaurus-002", "q-corythosaurus-003"],
+  "tags": ["hadrosaur", "crested", "popular"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/corythosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/corythosaurus.json), a simplified reconstruction. 9 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/corythosaurus-call.mp3",
+      "description": "Deep, booming trombone-like calls.",
+      "credit": "dinoverse-corythosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/corythosaurus-footsteps.mp3",
+      "description": "Heavy, steady steps on four legs.",
+      "credit": "dinoverse-corythosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/corythosaurus.webp"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Styracosaurus",
+  "back": "#5f5a3a",
+  "side": "#8a7d55",
+  "belly": "#cdbf98",
+  "mottle": 0.3,
+  "mottleScale": 0.3,
+  "bands": {
+    "colour": "#3d3a26",
+    "period": 0.55,
+    "width": 0.35,
+    "zmin": -2.2,
+    "zmax": 0.9,
+    "minUp": -0.3
+  },
+  "regions": [
+    { "box": [-2, 2, 1.3, 2.1, 1.02, 1.5], "colour": "#a8502c", "blend": 0.5, "fade": 0.12 },
+    { "box": [-2, 2, 1.95, 3, 0.85, 1.5], "colour": "#e2d4b0", "blend": 0.9, "fade": 0.12 },
+    { "box": [-2, 2, 1.0, 2, 2.12, 3], "colour": "#e2d4b0", "blend": 0.9, "fade": 0.1 },
+    { "box": [-2, 2, 0.45, 1.0, 1.85, 2.45], "colour": "#3b342c", "blend": 0.85, "fade": 0.05 },
+    { "eyes": { "z": 1.8, "y": 1.42, "r": 0.035 }, "colour": "#141210", "blend": 1.0 }
+  ]
+}

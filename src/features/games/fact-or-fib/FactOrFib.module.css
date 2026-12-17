@@ -1,0 +1,149 @@
+.game {
+  display: grid;
+  gap: var(--gap-controls);
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+.progress {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--gap-inline);
+  margin: 0;
+  color: var(--color-text-muted);
+  font-weight: var(--font-weight-bold);
+}
+
+.score {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--gap-inline);
+  color: var(--color-text);
+}
+
+.card {
+  display: grid;
+  justify-items: center;
+  gap: var(--gap-controls);
+  padding: var(--inset-panel);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+  touch-action: pan-y;
+  user-select: none;
+  cursor: grab;
+  transition:
+    transform var(--motion-normal) var(--motion-ease),
+    border-color var(--motion-fast) var(--motion-ease);
+}
+
+.card.answered {
+  cursor: default;
+}
+
+/* While swiping, the border shows which way the card is leaning. */
+.card.fact {
+  border-color: var(--color-primary);
+}
+
+.card.fib {
+  border-color: var(--color-accent);
+}
+
+.swipeHint {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.35;
+}
+
+.swipeHint span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.statement {
+  margin: 0;
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-heavy);
+  line-height: var(--line-height-heading);
+  text-wrap: balance;
+}
+
+.statement:focus {
+  outline: none;
+}
+
+.choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap-controls);
+  margin-top: var(--gap-controls);
+}
+
+.choices button {
+  min-height: 4rem;
+  font-size: var(--font-size-lg);
+}
+
+.choices .fib {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+/* A filled button keeps its colour under the pointer: one step darker, not a swap. */
+.choices .fib:hover {
+  background: color-mix(in srgb, var(--color-accent) 85%, var(--color-on-accent));
+}
+
+.keys {
+  margin: 0;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.result {
+  margin-top: var(--gap-controls);
+  padding: var(--inset-card);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+}
+
+.result:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-focus);
+}
+
+.feedback {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-inline);
+  margin: 0 0 var(--gap-inline);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-heavy);
+}
+
+.explanation {
+  margin: 0;
+  font-size: var(--font-size-md);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+  margin-top: var(--gap-block);
+}
+
+.feedback svg {
+  flex: none;
+  margin-top: var(--space-1);
+  color: var(--color-primary);
+}

@@ -1,0 +1,129 @@
+{
+  "id": "echinodon",
+  "name": "Echinodon",
+  "pronunciation": {
+    "text": "ee-KY-noh-don",
+    "audio": "audio/names/echinodon.mp3"
+  },
+  "meaning": "Hedgehog tooth",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 145,
+    "to": 140
+  },
+  "regions": ["Europe"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 0.6,
+    "heightM": 0.2,
+    "weightKg": 0.5
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Echinodon was one of the smallest dinosaurs, with a skull only about 6 cm long.",
+      "Its name means \"hedgehog tooth\", because of the tiny prickly bumps on the edges of its teeth.",
+      "It was found on the Isle of Purbeck in Dorset, England, by Samuel Beckles.",
+      "Richard Owen named it in 1861, but he thought it was a lizard."
+    ],
+    "expert": [
+      "It had long, fang-like teeth near the front of its jaws, which is unusual for a plant-eater.",
+      "It is a heterodontosaur, and the youngest and smallest one known.",
+      "It mostly ate plants, using a horny beak and sharp cheek teeth. Some scientists think its family may also have eaten small animals.",
+      "Only pieces of its jaws and teeth have ever been found, so the rest of its body is based on its relatives."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/echinodon.svg",
+    "alt": "A drawing of Echinodon standing side-on on two long legs, a tiny plant-eater with a short head, small fang-like teeth, short arms and a long tail.",
+    "credit": "dinoverse-echinodon-image"
+  },
+  "footprint": {
+    "file": "images/footprints/echinodon.svg",
+    "alt": "A tiny footprint with three thin toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/echinodon-life.glb",
+      "lod": "models/echinodon-life-lod.glb",
+      "print": "models/print/echinodon-life.stl",
+      "credit": "dinoverse-echinodon-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.23, 0.26],
+      "fact": "Its whole skull was only about 6 cm long, about as long as your little finger."
+    },
+    {
+      "id": "tusks",
+      "label": "Fangs",
+      "view": "life",
+      "position": [-0.01, 0.17, 0.28],
+      "fact": "It had long, fang-like teeth in both its upper and lower jaws."
+    },
+    {
+      "id": "mouth",
+      "label": "Cheek teeth",
+      "view": "life",
+      "position": [-0.01, 0.18, 0.28],
+      "fact": "Its cheek teeth sliced past each other, wearing on their sides."
+    },
+    {
+      "id": "snout",
+      "label": "Beak",
+      "view": "life",
+      "position": [0, 0.19, 0.3],
+      "fact": "A horny beak probably covered the toothless front of its lower jaw."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.04, 0.12, 0.09],
+      "fact": "Its legs are not known, but its relatives were quick runners on two legs."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.02, 0.15, -0.1],
+      "fact": "Like its relatives, it probably had a long tail for balance."
+    }
+  ],
+  "quiz": ["q-echinodon-001", "q-echinodon-002", "q-echinodon-003"],
+  "tags": [],
+  "ar": {
+    "life": {
+      "glb": "models/ar/echinodon-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/echinodon.json), a simplified reconstruction. 0.6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/echinodon.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/echinodon-call.mp3",
+      "description": "Tiny, squeaky chirps.",
+      "credit": "dinoverse-echinodon-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/echinodon-footsteps.mp3",
+      "description": "Very light, quick pitter-patter steps.",
+      "credit": "dinoverse-echinodon-sounds"
+    }
+  }
+}

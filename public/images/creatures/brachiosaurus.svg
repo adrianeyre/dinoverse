@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Brachiosaurus, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="300" cy="332" rx="260" ry="14" fill="#d9c9a3"/>
+  <g fill="#6b7a5a" stroke="#3d4733" stroke-width="3" stroke-linejoin="round">
+    <!-- tail -->
+    <path d="M210 205 C160 210 100 225 30 250 C100 250 170 240 225 232 Z"/>
+    <!-- back legs -->
+    <path d="M225 225 C222 260 225 290 222 325 L252 325 C252 295 256 262 258 230 Z"/>
+    <path d="M255 228 C258 262 262 292 262 325 L290 325 C288 292 290 262 288 232 Z"/>
+    <!-- body, sloping up to the shoulders -->
+    <path d="M205 205 C215 170 300 135 380 125 C420 120 440 150 430 185 C420 220 380 240 320 245 C260 250 210 240 205 205 Z"/>
+    <!-- front legs (longer) -->
+    <path d="M355 215 C352 255 356 290 352 325 L382 325 C382 290 388 255 390 218 Z"/>
+    <path d="M392 205 C396 250 400 290 400 325 L428 325 C426 290 430 250 426 200 Z"/>
+    <!-- neck and head -->
+    <path d="M385 150 C410 110 440 70 470 40 C478 30 492 26 505 30 L540 38 C552 42 552 56 540 60 L505 62 C490 64 482 72 476 82 C455 115 438 150 425 180 Z"/>
+  </g>
+  <!-- nose bump and eye -->
+  <path d="M488 30 C492 18 506 18 510 30" fill="#6b7a5a" stroke="#3d4733" stroke-width="3"/>
+  <circle cx="512" cy="44" r="5" fill="#1b1b1b"/>
+  <circle cx="513" cy="42" r="1.6" fill="#ffffff"/>
+</svg>

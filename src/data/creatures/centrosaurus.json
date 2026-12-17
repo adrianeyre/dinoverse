@@ -1,0 +1,122 @@
+{
+  "id": "centrosaurus",
+  "name": "Centrosaurus",
+  "pronunciation": {
+    "text": "SEN-troh-SOR-us",
+    "audio": "audio/names/centrosaurus.mp3"
+  },
+  "meaning": "Pointed lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 76.5,
+    "to": 75.5
+  },
+  "regions": ["North America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 6,
+    "heightM": 2.1,
+    "weightKg": 2000
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 2,
+    "armour": 2
+  },
+  "facts": {
+    "easy": [
+      "Centrosaurus was a horned plant-eater with one big horn on its nose.",
+      "It had two hooks on top of its frill that curled forwards.",
+      "Huge bone beds show that it lived in big herds.",
+      "It was about 5 to 6 m long, and lived in Alberta, Canada."
+    ],
+    "expert": [
+      "Its name means \"pointed lizard\", after the small points on its frill, not its nose horn, which was found later.",
+      "The Hilda mega-bonebed holds thousands of Centrosaurus. One idea is that a herd drowned crossing a flooded river.",
+      "One Centrosaurus had bone cancer in its leg. Living in a herd may have helped it survive for longer.",
+      "Skull injuries suggest they fought each other with their horns, and the thin frill was probably for display."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/centrosaurus.svg",
+    "alt": "A drawing of Centrosaurus standing side-on on four sturdy legs, a horned plant-eater with a big head, one large horn on its nose, a frill with hooks on top, a bulky body and a short tail.",
+    "credit": "dinoverse-centrosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/centrosaurus.svg",
+    "alt": "A wide footprint with four short, blunt toes, and a smaller, rounded hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/centrosaurus-life.glb",
+      "lod": "models/centrosaurus-life-lod.glb",
+      "print": "models/print/centrosaurus-life.stl",
+      "credit": "dinoverse-centrosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "nose-horn",
+      "label": "Nose horn",
+      "view": "life",
+      "position": [0.05, 1.7, 2.77],
+      "fact": "Its one big nose horn could curve forwards or backwards."
+    },
+    {
+      "id": "frill",
+      "label": "Frill",
+      "view": "life",
+      "position": [-0.33, 1.92, 1.12],
+      "fact": "Two hooks on top of its frill curled forwards."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.73, 2.16],
+      "fact": "It had small horns above its eyes."
+    },
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.21, 0.98, 2.54],
+      "fact": "It snipped tough plants with its horny beak."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.7, 1, -0.51],
+      "fact": "One Centrosaurus had bone cancer in its lower leg, which made it limp."
+    }
+  ],
+  "quiz": ["q-centrosaurus-001", "q-centrosaurus-002", "q-centrosaurus-003"],
+  "tags": ["ceratopsian"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/centrosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/centrosaurus.json), a simplified reconstruction. 6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/centrosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/centrosaurus-call.mp3",
+      "description": "Deep grunts and snorts.",
+      "credit": "dinoverse-centrosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/centrosaurus-footsteps.mp3",
+      "description": "Heavy, thudding steps on four feet.",
+      "credit": "dinoverse-centrosaurus-sounds"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "utahraptor",
+  "name": "Utahraptor",
+  "pronunciation": {
+    "text": "YOO-tah-RAP-tor",
+    "audio": "audio/names/utahraptor.mp3"
+  },
+  "meaning": "Utah's plunderer",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 139,
+    "to": 135
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 6,
+    "heightM": 1.5,
+    "weightKg": 350
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Utahraptor was the biggest raptor we know of, longer than a car.",
+      "It had a huge curved claw on each foot.",
+      "It almost certainly had feathers, like its cousin Velociraptor.",
+      "It is the official state dinosaur of Utah, in the USA."
+    ],
+    "expert": [
+      "It is the largest known dromaeosaur (\"raptor\"). It was heavy and stocky, unlike slim relatives such as Velociraptor, and probably hunted by ambush rather than by chasing.",
+      "The sickle-shaped claw on its second toe was about 22 cm around its outer curve, and about 24 cm long with its horny covering: about the length of a pencil.",
+      "It was named in 1993 by James Kirkland and colleagues. Its species name, ostrommaysi, honours John Ostrom, who studied Deinonychus, and Chris Mays, who helped pay for the research.",
+      "A nine-tonne block of sandstone from Utah holds at least seven Utahraptors, from an adult to a tiny hatchling, possibly trapped while trying to feed."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/utahraptor.svg",
+    "alt": "A drawing of Utahraptor standing side-on, with a big toothy head, feathered arms, a feathered back and tail, and a large raised claw on its foot.",
+    "credit": "dinoverse-utahraptor-image"
+  },
+  "footprint": {
+    "file": "images/footprints/utahraptor.svg",
+    "alt": "A big footprint with only two thick toes, a wide heel, and a round dot beside them where a huge raised claw was held off the ground.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/utahraptor-life.glb",
+      "lod": "models/utahraptor-life-lod.glb",
+      "print": "models/print/utahraptor-life.stl",
+      "credit": "skinnydoesmodels-utahraptor"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [0, 1.86, 3.06],
+      "fact": "Its mouth was full of sharp, pointed teeth for eating other animals, even quite big plant-eating dinosaurs."
+    },
+    {
+      "id": "eyes",
+      "label": "Eyes",
+      "view": "life",
+      "position": [0.2, 2.23, 2.49],
+      "fact": "Its brain was big for a dinosaur's. That may mean it had sharp senses, such as good eyesight, rather than great cleverness."
+    },
+    {
+      "id": "crest",
+      "label": "Head feathers",
+      "view": "life",
+      "position": [0.01, 2.47, 2.28],
+      "fact": "No Utahraptor feathers have been found, but all its close relatives were feathered, so it almost certainly was too. The crest is the artist's idea."
+    },
+    {
+      "id": "arm-feathers",
+      "label": "Arms",
+      "view": "life",
+      "position": [0.56, 1.33, 1.41],
+      "fact": "Few arm bones have been found, but its hand claws were narrow and blade-like. Relatives had big feathers on their arms, like small wings."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.56, 1.33, 0.52],
+      "fact": "Its legs were thick and strong. It was probably not a fast runner, so it may have hunted by surprise."
+    },
+    {
+      "id": "sickle-claw",
+      "label": "Sickle claw",
+      "view": "life",
+      "position": [0.28, 0.25, 0.47],
+      "fact": "The big curved claw on each foot was about 24 cm long, as long as a pencil. It was held up off the ground."
+    },
+    {
+      "id": "plumage",
+      "label": "Feather coat",
+      "view": "life",
+      "position": [0.02, 2, -0.47],
+      "fact": "This feather coat was added to the model by the Dinoverse team, because scientists think Utahraptor was feathered. Its colours are a guess."
+    }
+  ],
+  "quiz": ["q-utah-001", "q-utah-002", "q-utah-003"],
+  "tags": ["popular", "theropod", "feathered"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/utahraptor-life-ar.glb"
+    },
+    "notes": "Life: Skinny's (SkinnyDoesModels) model (CC BY 4.0), 6 m long along +Z, feet on y=0, origin at ground centre, with a self-made feather coat of 7,000 cards (alpha cut-out) and a self-made wing feather picture. No Fossil model. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/utahraptor-call.mp3",
+      "description": "A deep, rattling hiss that rises into a throaty growl, like a big bird of prey.",
+      "credit": "dinoverse-utahraptor-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/utahraptor-footsteps.mp3",
+      "description": "Heavy, careful steps on two feet, with a scrape of claws.",
+      "credit": "dinoverse-utahraptor-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/utahraptor.webp"
+}

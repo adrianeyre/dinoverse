@@ -1,0 +1,129 @@
+{
+  "id": "hypselospinus",
+  "name": "Hypselospinus",
+  "pronunciation": {
+    "text": "HIP-sel-oh-SPY-nus",
+    "audio": "audio/names/hypselospinus.mp3"
+  },
+  "meaning": "High spine",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 141,
+    "to": 137
+  },
+  "regions": ["Europe"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 6,
+    "heightM": 2.2,
+    "weightKg": 700
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Hypselospinus was a plant-eater about 6 m long, from East Sussex in England.",
+      "Its name means \"high spine\", because of the tall spines on its backbone.",
+      "It was lightly built and could walk on two legs or on all four.",
+      "It lived at the same time and place as a bigger, heavier cousin, Barilium."
+    ],
+    "expert": [
+      "Its bones were collected near Hastings by Charles Dawson and bought by the Natural History Museum in London.",
+      "Richard Lydekker named it Iguanodon fittoni in 1889. It got its own name, Hypselospinus, in 2010.",
+      "In the same year, another team named it Wadhurstia, but Hypselospinus came first, so that name is used.",
+      "It and Barilium probably ate slightly different plants, so they could live side by side."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/hypselospinus.svg",
+    "alt": "A drawing of Hypselospinus standing side-on on four legs, a lightly built plant-eater with a long, beaked head, a ridge of tall spines along its back and a long tail.",
+    "credit": "dinoverse-hypselospinus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/hypselospinus.svg",
+    "alt": "A three-toed footprint with broad, rounded toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/hypselospinus-life.glb",
+      "lod": "models/hypselospinus-life-lod.glb",
+      "print": "models/print/hypselospinus-life.stl",
+      "credit": "dinoverse-hypselospinus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "sail",
+      "label": "High spines",
+      "view": "life",
+      "position": [-0.04, 2.08, -0.36],
+      "fact": "Long, narrow spines on its backbone leaned steeply backwards, giving it its name."
+    },
+    {
+      "id": "mouth",
+      "label": "Beak and teeth",
+      "view": "life",
+      "position": [-0.12, 1.11, 2.74],
+      "fact": "A broad beak scooped up plants, and shield-shaped cheek teeth chewed them."
+    },
+    {
+      "id": "hand",
+      "label": "Thumb spike",
+      "view": "life",
+      "position": [-0.34, 0.08, 1.64],
+      "fact": "Scientists think it had a thumb spike, like Iguanodon."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.4, 1.75, -0.11],
+      "fact": "Its hip bones were among the first parts of it to be found and named."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.47, 1.08, -0.03],
+      "fact": "It probably walked on two legs much of the time."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.17, 1.43, -1.41],
+      "fact": "Some of its tail bones were found with its hips."
+    }
+  ],
+  "quiz": ["q-hypselospinus-001", "q-hypselospinus-002", "q-hypselospinus-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/hypselospinus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/hypselospinus.json), a simplified reconstruction. 6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/hypselospinus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/hypselospinus-call.mp3",
+      "description": "Honking calls and low grunts.",
+      "credit": "dinoverse-hypselospinus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/hypselospinus-footsteps.mp3",
+      "description": "Steady, medium-heavy steps on two or four feet.",
+      "credit": "dinoverse-hypselospinus-sounds"
+    }
+  }
+}

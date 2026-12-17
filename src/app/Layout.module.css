@@ -1,0 +1,219 @@
+.shell {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.skip {
+  position: absolute;
+  left: var(--space-4);
+  top: -100px;
+  z-index: 40;
+}
+
+.skip:focus {
+  top: var(--space-4);
+}
+
+/* Header: brand, the main navigation and the mute button on one line where they fit. */
+.header {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+  padding: var(--space-3) var(--gutter);
+  padding-top: max(var(--space-3), env(safe-area-inset-top));
+  /* Frosted glass over the valley picture, so the scene runs right up under it. */
+  background: color-mix(in srgb, var(--color-surface) 78%, transparent);
+  border-bottom: 2px solid color-mix(in srgb, var(--color-border-subtle) 70%, transparent);
+  backdrop-filter: blur(14px) saturate(1.3);
+  -webkit-backdrop-filter: blur(14px) saturate(1.3);
+}
+
+/* Browsers without backdrop-filter get a solid header, never text on a busy picture. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .header {
+    background: var(--color-surface);
+  }
+}
+
+.brand {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--tap-target);
+  padding-inline-end: var(--space-2);
+  border-radius: var(--radius-md);
+  color: var(--color-primary-strong);
+  text-decoration: none;
+}
+
+.brand :global(.logo-mark) {
+  flex: none;
+  transition: transform var(--motion-normal) var(--motion-spring);
+}
+
+.brand:hover :global(.logo-mark) {
+  transform: rotate(-6deg) scale(1.05);
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-heavy);
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+
+.navWrap {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.menuButton {
+  display: none;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navLink {
+  gap: var(--space-2);
+  padding: 0 var(--space-3);
+  border: 2px solid transparent;
+  border-radius: var(--radius-pill);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color var(--motion-fast) var(--motion-ease),
+    color var(--motion-fast) var(--motion-ease);
+}
+
+.navLink svg {
+  flex: none;
+  color: var(--color-primary);
+}
+
+.navLink:hover {
+  background: var(--color-primary-soft);
+}
+
+/* The current page: filled, and not by colour alone (it is also bold and outlined). */
+.navLink[aria-current='page'] {
+  border-color: var(--color-primary-strong);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-weight: var(--font-weight-heavy);
+}
+
+.navLink[aria-current='page'] svg {
+  color: currentColor;
+}
+
+/*
+ * Narrower screens: the links fold away behind a Menu button and open as a panel under the
+ * header, so the page starts near the top of the screen. The Menu button reports whether it is
+ * open (aria-expanded), and Escape closes it.
+ */
+@media (max-width: 68rem) {
+  .navWrap {
+    justify-content: flex-end;
+  }
+
+  .menuButton {
+    display: inline-flex;
+    padding-inline: var(--space-4);
+    font-size: var(--font-size-sm);
+  }
+
+  .nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+    gap: var(--space-2);
+    padding: var(--space-3) var(--gutter) var(--space-4);
+    border-bottom: 2px solid var(--color-border-subtle);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-float);
+  }
+
+  .nav:not([data-open='true']) {
+    display: none;
+  }
+
+  .nav .navLink {
+    width: 100%;
+    justify-content: flex-start;
+    padding-inline: var(--space-4);
+    border-color: var(--color-border-subtle);
+    font-size: var(--font-size-md);
+  }
+}
+
+@media (max-width: 30rem) {
+  .header {
+    gap: var(--space-2);
+  }
+
+  .wordmark {
+    font-size: var(--font-size-md);
+  }
+
+  .brand :global(.logo-mark) {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+.main {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  width: 100%;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: var(--space-6) var(--gutter) var(--gap-section);
+}
+
+.main:focus {
+  outline: none;
+}
+
+@media (forced-colors: active) {
+  .navLink[aria-current='page'] {
+    border-color: Highlight;
+  }
+}
+
+/* Paper has no navigation (C7). */
+@media print {
+  .skip,
+  .header,
+  .footer {
+    display: none;
+  }
+
+  .main {
+    max-width: none;
+    padding: 0;
+  }
+}

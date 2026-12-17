@@ -1,0 +1,105 @@
+# Builds, checks and deploys Dinoverse to GitHub Pages (PRD §12.3, ADR 0001, ADR 0005).
+# Every CI gate must pass before Pages deploys. Pull requests run the same checks without deploying.
+name: CI and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-deploy-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  ci:
+    name: Lint, type-check, test, gates and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      # Full history without old file contents, so the sitemap's lastmod dates come from git (ADR 0009).
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          filter: blob:none
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Lint and formatting
+        run: npm run lint
+
+      - name: Type-check
+        run: npm run typecheck
+
+      # CI gates 1–3, 5 and 6 run before the build (PRD §9.2b).
+      - name: 'Gate 1: content schema validation'
+        run: npm run validate:content
+
+      - name: 'Gate 2: credit coverage'
+        run: npm run check:credits
+
+      - name: 'Gate 3: AR scale check (±5%)'
+        run: npm run check:ar-scale
+
+      - name: 'Gate 5: 3D-print files are solid and manifold'
+        run: npm run check:print
+
+      - name: 'Gate 6: audio files are small and CC0 or self-made'
+        run: npm run check:audio
+
+      - name: Unit and component tests
+        run: npm test
+
+      - name: Build
+        run: npm run build
+
+      # Warns at 700 MB (still deploys), fails at 900 MB, and lists the 10 largest files.
+      - name: 'Gate 4: published size budget'
+        run: npm run check:size
+
+      - name: Install Playwright browser
+        run: npx playwright install --with-deps chromium
+
+      - name: End-to-end tests against the built site
+        run: npm run test:e2e
+
+      - name: Upload Playwright report
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report
+          path: |
+            playwright-report
+            test-results
+          retention-days: 7
+
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: ci
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

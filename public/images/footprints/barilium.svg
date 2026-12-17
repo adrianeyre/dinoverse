@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A broad, three-toed footprint with thick, rounded toes.">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="176" rx="35" ry="26"/>
+    <path d="M115.3 161.2 L90.4 118.0 A17.6 17.6 0 0 0 59.8 135.7 L84.7 178.8 Z"/>
+    <path d="M116.7 170.0 L116.7 112.0 A16.7 16.7 0 0 0 83.3 112.0 L83.3 170.0 Z"/>
+    <path d="M113.9 178.0 L138.9 134.7 A16.0 16.0 0 0 0 111.1 118.7 L86.1 162.0 Z"/>
+    <path d="M74 64 C78 46 122 46 126 64 C118 74 82 74 74 64 Z"/>
+  </g>
+</svg>

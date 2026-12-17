@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 664 384" role="img" aria-label="Brachiosaurus colouring page"><title>Brachiosaurus colouring page</title>
+  <g fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M210 205 C160 210 100 225 30 250 C100 250 170 240 225 232 Z"/>
+  <path d="M225 225 C222 260 225 290 222 325 L252 325 C252 295 256 262 258 230 Z"/>
+  <path d="M255 228 C258 262 262 292 262 325 L290 325 C288 292 290 262 288 232 Z"/>
+  <path d="M205 205 C215 170 300 135 380 125 C420 120 440 150 430 185 C420 220 380 240 320 245 C260 250 210 240 205 205 Z"/>
+  <path d="M355 215 C352 255 356 290 352 325 L382 325 C382 290 388 255 390 218 Z"/>
+  <path d="M392 205 C396 250 400 290 400 325 L428 325 C426 290 430 250 426 200 Z"/>
+  <path d="M385 150 C410 110 440 70 470 40 C478 30 492 26 505 30 L540 38 C552 42 552 56 540 60 L505 62 C490 64 482 72 476 82 C455 115 438 150 425 180 Z"/>
+  </g>
+  <path d="M488 30 C492 18 506 18 510 30" fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="512" cy="44" r="5" fill="#000000"/>
+  <circle cx="513" cy="42" r="1.6" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,77 @@
+{
+  "id": "bajadasaurus",
+  "name": "Bajadasaurus",
+  "length": 9.0,
+  "plan": "quad",
+  "foot": "sauropod",
+  "call": "bellow",
+  "body": {
+    "hip": 2.0,
+    "shoulder": 2.1,
+    "torso": 2.2,
+    "bulk": 0.95,
+    "depth": 1.0,
+    "neck": 2.6,
+    "neck_angle": 12,
+    "neck_r": 0.4,
+    "head": 0.8,
+    "head_h": 0.38,
+    "head_w": 0.31,
+    "snout": 0.75,
+    "head_tilt": -30,
+    "tail": 4.8,
+    "tail_r": 0.55,
+    "tail_droop": 0.5,
+    "feet": "column",
+    "leg_r": 0.32,
+    "arm_r": 0.29,
+    "toes": 3,
+    "front_toes": 1,
+    "knee": 0.04,
+    "elbow": 0.03,
+    "belly": 0.1
+  },
+  "extras": [
+    {
+      "kind": "spikes",
+      "anchor": "spikes",
+      "list": [
+        {
+          "at": [0.14, 2.45, 4.6],
+          "dir": [0.15, 1, 1.0],
+          "len": 1.25,
+          "r": 0.06,
+          "part": "spike"
+        },
+        {
+          "at": [0.14, 2.35, 4.0],
+          "dir": [0.15, 1, 0.85],
+          "len": 1.07,
+          "r": 0.06,
+          "part": "spike"
+        },
+        {
+          "at": [0.14, 2.3, 3.4],
+          "dir": [0.15, 1, 0.7],
+          "len": 0.89,
+          "r": 0.06,
+          "part": "spike"
+        },
+        {
+          "at": [0.14, 2.25, 2.8],
+          "dir": [0.15, 1, 0.55],
+          "len": 0.71,
+          "r": 0.06,
+          "part": "spike"
+        }
+      ]
+    }
+  ],
+  "colours": {
+    "back": "#7d4e3a",
+    "side": "#b07a5c",
+    "belly": "#ecd6bc",
+    "mottle": 0.28,
+    "horn": "#3b2a20"
+  }
+}

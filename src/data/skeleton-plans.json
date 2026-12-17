@@ -1,0 +1,5208 @@
+{
+  "abrictosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 1.0,
+      "head_h": 0.48,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.5,
+      "tail_droop": 0.35,
+      "arm": 0.9,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.68,
+        "len": 0.2,
+        "up": -1.0,
+        "dir": [0.25, -1.0]
+      }
+    ]
+  },
+  "abydosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.8,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 3.6,
+      "neck_angle": 45.0,
+      "head": 0.9,
+      "head_h": 0.42,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.2,
+      "tail": 3.8,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "acrocanthosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.1,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.65,
+      "head_h": 0.64,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "sail",
+        "z0": -3.2,
+        "z1": 3.2,
+        "h": 0.55,
+        "peak": 0.45,
+        "hump": false
+      }
+    ]
+  },
+  "afrovenator": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.55,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 1.0,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "agilisaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 1.0,
+      "head_h": 0.44,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.8,
+      "tail_droop": 0.35,
+      "arm": 0.7,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "albertosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.92,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.55,
+      "head_h": 0.64,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.45,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.22,
+        "len": 0.14,
+        "up": 1.0,
+        "dir": [0.1, 1.0]
+      }
+    ]
+  },
+  "allosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.55,
+      "head_h": 0.64,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.95,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.25,
+        "len": 0.12,
+        "up": 1.0,
+        "dir": [0.3, 1.0]
+      }
+    ]
+  },
+  "altirhinus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.6,
+      "shoulder": 1.7,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.3,
+      "neck_angle": 30.0,
+      "head": 1.5,
+      "head_h": 0.5,
+      "head_tilt": -25.0,
+      "snout": 0.55,
+      "skull_hump": 0.3,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.8
+    },
+    "features": []
+  },
+  "amargasaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 2.4,
+      "neck_angle": 15.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "spikes",
+        "points": [
+          [3.0, 2.5, 2.85, 3.49],
+          [3.45, 2.8, 3.32, 3.69],
+          [3.9, 3.1, 3.78, 3.89],
+          [4.35, 3.4, 4.25, 4.09],
+          [4.8, 3.7, 4.71, 4.29]
+        ]
+      }
+    ]
+  },
+  "anchiornis": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.7,
+      "torso": 1.7,
+      "torso_tilt": 0.0,
+      "bulk": 0.75,
+      "neck": 1.3,
+      "neck_angle": 45.0,
+      "head": 1.1,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.32,
+      "skull_hump": 0.0,
+      "tail": 5.2,
+      "tail_droop": 0.35,
+      "arm": 1.6,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.05, 0.0],
+          [0.0, 0.6],
+          [0.25, 0.75],
+          [0.5, 0.3],
+          [0.6, 0.0]
+        ]
+      }
+    ]
+  },
+  "anchisaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 0.8,
+      "neck": 2.0,
+      "neck_angle": 28.0,
+      "head": 0.85,
+      "head_h": 0.36,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.55
+    },
+    "features": []
+  },
+  "ankylosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.6,
+      "shoulder": 1.45,
+      "torso": 3.2,
+      "bulk": 1.25,
+      "depth": 0.78,
+      "back_arch": 0.3,
+      "neck": 0.6,
+      "neck_angle": 5.0,
+      "head": 0.95,
+      "head_h": 0.42,
+      "head_tilt": -15.0,
+      "snout": 0.7,
+      "skull_hump": 0.0,
+      "tail": 3.7,
+      "tail_droop": 0.35,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": 2.8,
+        "z1": -3.0,
+        "spiky": false
+      },
+      {
+        "kind": "club",
+        "t": 0.95,
+        "w": 0.5
+      }
+    ]
+  },
+  "apatosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 1.1,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 4.2,
+      "neck_angle": 18.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -20.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 6.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "aquilops": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 1.1,
+      "head_h": 0.55,
+      "head_tilt": -8.0,
+      "snout": 0.4,
+      "skull_hump": 0.0,
+      "tail": 5.5,
+      "tail_droop": 0.35,
+      "arm": 0.6,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "frill",
+        "w": 0.3,
+        "h": 0.22,
+        "angle": 40.0
+      },
+      {
+        "kind": "horn",
+        "a": 0.95,
+        "len": 0.12,
+        "up": -0.3,
+        "dir": [1.0, -0.2]
+      }
+    ]
+  },
+  "archaeopteryx": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.7,
+      "torso": 1.7,
+      "torso_tilt": 0.0,
+      "bulk": 0.75,
+      "neck": 1.3,
+      "neck_angle": 45.0,
+      "head": 1.0,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.32,
+      "skull_hump": 0.0,
+      "tail": 5.2,
+      "tail_droop": 0.35,
+      "arm": 1.7,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "argentinosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 1.2,
+      "depth": 1.15,
+      "back_arch": 0.25,
+      "neck": 3.6,
+      "neck_angle": 28.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 4.2,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "atlasaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.6,
+      "shoulder": 2.9,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 3.3,
+      "neck_angle": 36.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 4.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "aucasaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.7,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.2,
+      "head_h": 0.58,
+      "head_tilt": -8.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.3,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.35,
+        "len": 0.06,
+        "up": 1.0,
+        "dir": [0.1, 1.0]
+      }
+    ]
+  },
+  "australovenator": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.82,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.45,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 1.35,
+      "hand_claw": 1.8,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "bajadasaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 2.6,
+      "neck_angle": 12.0,
+      "head": 0.8,
+      "head_h": 0.38,
+      "head_tilt": -30.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "spikes",
+        "points": [
+          [4.6, 2.45, 5.48, 3.33],
+          [4.0, 2.35, 4.69, 3.16],
+          [3.4, 2.3, 3.91, 3.02],
+          [2.8, 2.25, 3.14, 2.87]
+        ]
+      }
+    ]
+  },
+  "barapasaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 3.6,
+      "neck_angle": 32.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "barilium": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.6,
+      "shoulder": 1.8,
+      "torso": 3.0,
+      "bulk": 1.12,
+      "depth": 1.1,
+      "back_arch": 0.25,
+      "neck": 1.3,
+      "neck_angle": 30.0,
+      "head": 1.4,
+      "head_h": 0.5,
+      "head_tilt": -25.0,
+      "snout": 0.55,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.8
+    },
+    "features": []
+  },
+  "barosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 5.6,
+      "neck_angle": 30.0,
+      "head": 0.8,
+      "head_h": 0.38,
+      "head_tilt": -22.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 6.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "baryonyx": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 2.0,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 1.3,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "beipiaosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 22.0,
+      "bulk": 1.0,
+      "neck": 1.5,
+      "neck_angle": 55.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -8.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 3.4,
+      "tail_droop": 0.35,
+      "arm": 1.5,
+      "hand_claw": 2.6,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "borealopelta": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.6,
+      "shoulder": 1.45,
+      "torso": 3.2,
+      "bulk": 1.25,
+      "depth": 0.78,
+      "back_arch": 0.3,
+      "neck": 0.6,
+      "neck_angle": 5.0,
+      "head": 0.95,
+      "head_h": 0.42,
+      "head_tilt": -15.0,
+      "snout": 0.7,
+      "skull_hump": 0.0,
+      "tail": 3.2,
+      "tail_droop": 0.35,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": 3.0,
+        "z1": -3.0,
+        "spiky": false
+      },
+      {
+        "kind": "spikes",
+        "points": [
+          [3.2, 1.55, 3.34, 1.92],
+          [2.6, 1.5, 2.53, 1.71]
+        ]
+      }
+    ]
+  },
+  "brontosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 1.1,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 4.2,
+      "neck_angle": 20.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 6.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "buriolestes": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 0.75,
+      "neck": 1.6,
+      "neck_angle": 28.0,
+      "head": 1.0,
+      "head_h": 0.4,
+      "head_tilt": -8.0,
+      "snout": 0.4,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.25
+    },
+    "features": []
+  },
+  "camarasaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.3,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 2.9,
+      "neck_angle": 38.0,
+      "head": 0.85,
+      "head_h": 0.45,
+      "head_tilt": -18.0,
+      "snout": 0.85,
+      "skull_hump": 0.0,
+      "tail": 3.8,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "camptosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.6,
+      "shoulder": 1.6,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.3,
+      "neck_angle": 30.0,
+      "head": 1.3,
+      "head_h": 0.5,
+      "head_tilt": -25.0,
+      "snout": 0.55,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "carcharodontosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.08,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.8,
+      "head_h": 0.62,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "carnotaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.15,
+      "head_h": 0.6,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.3,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.35,
+        "len": 0.35,
+        "up": 1.0,
+        "dir": [-0.2, 1.0]
+      }
+    ]
+  },
+  "caudipteryx": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.7,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.85,
+      "neck": 1.6,
+      "neck_angle": 50.0,
+      "head": 0.85,
+      "head_h": 0.48,
+      "head_tilt": -8.0,
+      "snout": 0.35,
+      "skull_hump": 0.0,
+      "tail": 2.6,
+      "tail_droop": 0.35,
+      "arm": 1.0,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "cedarosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.7,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 3.6,
+      "neck_angle": 44.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 3.8,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "centrosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.9,
+      "shoulder": 1.6,
+      "torso": 2.6,
+      "bulk": 1.15,
+      "depth": 0.95,
+      "back_arch": 0.25,
+      "neck": 0.6,
+      "neck_angle": 12.0,
+      "head": 1.9,
+      "head_h": 0.72,
+      "head_tilt": -12.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 3.3,
+      "tail_droop": 0.4,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.8,
+        "len": 0.75,
+        "up": 1.0,
+        "dir": [0.45, 1.0]
+      },
+      {
+        "kind": "frill",
+        "w": 1.0,
+        "h": 1.0,
+        "angle": 50.0
+      }
+    ]
+  },
+  "ceratosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.6,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.95,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.8,
+        "len": 0.3,
+        "up": 1.0,
+        "dir": [0.3, 1.0]
+      },
+      {
+        "kind": "horn",
+        "a": 0.3,
+        "len": 0.15,
+        "up": 1.0,
+        "dir": [0.3, 1.0]
+      }
+    ]
+  },
+  "cetiosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 1.05,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 3.0,
+      "neck_angle": 20.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "chasmosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.9,
+      "shoulder": 1.6,
+      "torso": 2.6,
+      "bulk": 1.15,
+      "depth": 0.95,
+      "back_arch": 0.25,
+      "neck": 0.6,
+      "neck_angle": 12.0,
+      "head": 2.2,
+      "head_h": 0.7,
+      "head_tilt": -12.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 3.3,
+      "tail_droop": 0.4,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.35,
+        "len": 0.25,
+        "up": 0.9,
+        "dir": [0.4, 1.0]
+      },
+      {
+        "kind": "horn",
+        "a": 0.8,
+        "len": 0.18,
+        "up": 1.0,
+        "dir": [0.3, 1.0]
+      },
+      {
+        "kind": "frill",
+        "w": 1.2,
+        "h": 1.6,
+        "angle": 42.0
+      }
+    ]
+  },
+  "chindesaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.9,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.78,
+      "neck": 1.5,
+      "neck_angle": 40.0,
+      "head": 1.25,
+      "head_h": 0.44,
+      "head_tilt": -8.0,
+      "snout": 0.36,
+      "skull_hump": 0.0,
+      "tail": 5.4,
+      "tail_droop": 0.35,
+      "arm": 1.05,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "coelophysis": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.72,
+      "neck": 1.7,
+      "neck_angle": 45.0,
+      "head": 1.3,
+      "head_h": 0.38,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 1.1,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "coloradisaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 0.9,
+      "neck": 2.2,
+      "neck_angle": 28.0,
+      "head": 0.85,
+      "head_h": 0.4,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.55
+    },
+    "features": []
+  },
+  "compsognathus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.72,
+      "neck": 1.7,
+      "neck_angle": 45.0,
+      "head": 1.2,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 0.8,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "concavenator": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.85,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.45,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.95,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "sail",
+        "z0": -1.2,
+        "z1": 0.6,
+        "h": 0.95,
+        "peak": 0.45,
+        "hump": true
+      }
+    ]
+  },
+  "corythosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.7,
+      "shoulder": 1.9,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.35,
+      "neck_angle": 35.0,
+      "head": 1.45,
+      "head_h": 0.5,
+      "head_tilt": -28.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [-0.1, 0.0],
+          [0.0, 0.7],
+          [0.15, 1.1],
+          [0.35, 1.15],
+          [0.5, 0.8],
+          [0.55, 0.0]
+        ]
+      }
+    ]
+  },
+  "cryolophosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.5,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.95,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.3, 0.0],
+          [0.3, 0.75],
+          [0.3, 0.0]
+        ]
+      }
+    ]
+  },
+  "daemonosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.78,
+      "neck": 1.3,
+      "neck_angle": 40.0,
+      "head": 1.0,
+      "head_h": 0.5,
+      "head_tilt": -8.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 5.4,
+      "tail_droop": 0.35,
+      "arm": 1.05,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "daspletosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.12,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.7,
+      "head_h": 0.7,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.45,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.22,
+        "len": 0.12,
+        "up": 1.0,
+        "dir": [0.1, 1.0]
+      }
+    ]
+  },
+  "datousaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 3.2,
+      "neck_angle": 26.0,
+      "head": 1.0,
+      "head_h": 0.46,
+      "head_tilt": -18.0,
+      "snout": 0.8,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "deinocheirus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 2.0,
+      "neck_angle": 50.0,
+      "head": 1.5,
+      "head_h": 0.4,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 4.2,
+      "tail_droop": 0.35,
+      "arm": 2.2,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "sail",
+        "z0": -0.6,
+        "z1": 1.4,
+        "h": 1.1,
+        "peak": 0.5,
+        "hump": false
+      }
+    ]
+  },
+  "deinonychus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.7,
+      "torso": 1.7,
+      "torso_tilt": 0.0,
+      "bulk": 0.75,
+      "neck": 1.3,
+      "neck_angle": 45.0,
+      "head": 1.35,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.32,
+      "skull_hump": 0.0,
+      "tail": 5.2,
+      "tail_droop": 0.35,
+      "arm": 1.5,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "deltadromeus": {
+    "plan": "biped",
+    "body": {
+      "hip": 3.0,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.78,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.35,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 1.0,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "diamantinasaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 1.25,
+      "depth": 1.1,
+      "back_arch": 0.25,
+      "neck": 3.0,
+      "neck_angle": 26.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 4.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "dilong": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.72,
+      "neck": 1.7,
+      "neck_angle": 45.0,
+      "head": 1.35,
+      "head_h": 0.44,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 1.0,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.25, 0.0],
+          [0.35, 0.12],
+          [0.7, 0.14],
+          [0.85, 0.0]
+        ]
+      }
+    ]
+  },
+  "dilophosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.85,
+      "neck": 1.7,
+      "neck_angle": 45.0,
+      "head": 1.45,
+      "head_h": 0.38,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 1.1,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.2, 0.0],
+          [0.3, 0.5],
+          [0.5, 0.7],
+          [0.7, 0.5],
+          [0.85, 0.0]
+        ]
+      }
+    ]
+  },
+  "diplodocus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 4.8,
+      "neck_angle": 18.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -25.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 7.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "dracovenator": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.85,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.5,
+      "head_h": 0.46,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.95,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.2, 0.0],
+          [0.3, 0.35],
+          [0.5, 0.5],
+          [0.7, 0.35],
+          [0.85, 0.02]
+        ]
+      }
+    ]
+  },
+  "dryosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 1.1,
+      "neck_angle": 32.0,
+      "head": 1.0,
+      "head_h": 0.44,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.5,
+      "tail_droop": 0.35,
+      "arm": 0.7,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "dubreuillosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.9,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.75,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.36,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.95,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "duriavenator": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.92,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.6,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.95,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "echinodon": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 0.95,
+      "head_h": 0.46,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.68,
+        "len": 0.16,
+        "up": -1.0,
+        "dir": [0.25, -1.0]
+      }
+    ]
+  },
+  "edmontosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.7,
+      "shoulder": 1.9,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.35,
+      "neck_angle": 35.0,
+      "head": 1.6,
+      "head_h": 0.5,
+      "head_tilt": -28.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.0, 0.0],
+          [0.05, 0.3],
+          [0.25, 0.32],
+          [0.4, 0.0]
+        ]
+      }
+    ]
+  },
+  "efraasia": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 0.9,
+      "neck": 2.3,
+      "neck_angle": 28.0,
+      "head": 0.85,
+      "head_h": 0.36,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.55
+    },
+    "features": []
+  },
+  "emausaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 1.55,
+      "torso": 3.2,
+      "bulk": 0.9,
+      "depth": 0.85,
+      "back_arch": 0.3,
+      "neck": 0.8,
+      "neck_angle": 5.0,
+      "head": 0.85,
+      "head_h": 0.33,
+      "head_tilt": -15.0,
+      "snout": 0.45,
+      "skull_hump": 0.0,
+      "tail": 4.4,
+      "tail_droop": 0.35,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": 2.4,
+        "z1": -3.4,
+        "spiky": true
+      }
+    ]
+  },
+  "eocarcharia": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.6,
+      "head_h": 0.64,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.3,
+        "len": 0.1,
+        "up": 1.0,
+        "dir": [0.1, 1.0]
+      }
+    ]
+  },
+  "eodromaeus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.72,
+      "neck": 1.4,
+      "neck_angle": 45.0,
+      "head": 1.15,
+      "head_h": 0.38,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 1.1,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "eolambia": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.7,
+      "shoulder": 1.9,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.35,
+      "neck_angle": 35.0,
+      "head": 1.45,
+      "head_h": 0.5,
+      "head_tilt": -28.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.3
+    },
+    "features": []
+  },
+  "eoraptor": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.78,
+      "neck": 1.35,
+      "neck_angle": 40.0,
+      "head": 1.1,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.36,
+      "skull_hump": 0.0,
+      "tail": 5.4,
+      "tail_droop": 0.35,
+      "arm": 1.0,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "eotyrannus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.85,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.45,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "euoplocephalus": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.6,
+      "shoulder": 1.45,
+      "torso": 3.2,
+      "bulk": 1.25,
+      "depth": 0.78,
+      "back_arch": 0.3,
+      "neck": 0.6,
+      "neck_angle": 5.0,
+      "head": 0.95,
+      "head_h": 0.42,
+      "head_tilt": -15.0,
+      "snout": 0.7,
+      "skull_hump": 0.0,
+      "tail": 3.7,
+      "tail_droop": 0.35,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": 2.8,
+        "z1": -3.0,
+        "spiky": false
+      },
+      {
+        "kind": "club",
+        "t": 0.95,
+        "w": 0.45
+      }
+    ]
+  },
+  "eustreptospondylus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.5,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.95,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "falcarius": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 12.0,
+      "bulk": 1.0,
+      "neck": 1.6,
+      "neck_angle": 55.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -8.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 4.5,
+      "tail_droop": 0.35,
+      "arm": 1.5,
+      "hand_claw": 1.6,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "fukuiraptor": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.45,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 1.3,
+      "hand_claw": 1.9,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "fukuisaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.5,
+      "shoulder": 1.6,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.3,
+      "neck_angle": 30.0,
+      "head": 1.4,
+      "head_h": 0.5,
+      "head_tilt": -25.0,
+      "snout": 0.55,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.6
+    },
+    "features": []
+  },
+  "futalognkosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 1.15,
+      "depth": 1.1,
+      "back_arch": 0.25,
+      "neck": 4.2,
+      "neck_angle": 30.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 4.6,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "gallimimus": {
+    "plan": "biped",
+    "body": {
+      "hip": 3.0,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.72,
+      "neck": 2.0,
+      "neck_angle": 50.0,
+      "head": 1.0,
+      "head_h": 0.34,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 1.1,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "gasosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.9,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.45,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.95,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "giganotosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.12,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.75,
+      "head_h": 0.66,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.4, 0.0],
+          [0.55, 0.12],
+          [0.85, 0.12],
+          [1.0, 0.0]
+        ]
+      }
+    ]
+  },
+  "gigantoraptor": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.7,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.6,
+      "neck_angle": 50.0,
+      "head": 1.0,
+      "head_h": 0.62,
+      "head_tilt": -8.0,
+      "snout": 0.35,
+      "skull_hump": 0.05,
+      "tail": 3.8,
+      "tail_droop": 0.35,
+      "arm": 1.3,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "giraffatitan": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.9,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 3.5,
+      "neck_angle": 46.0,
+      "head": 0.85,
+      "head_h": 0.4,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.2,
+      "tail": 3.8,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "glacialisaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.1,
+      "shoulder": 1.8,
+      "torso": 2.4,
+      "bulk": 1.05,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 2.4,
+      "neck_angle": 22.0,
+      "head": 0.85,
+      "head_h": 0.36,
+      "head_tilt": -15.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.6,
+      "thumb_spike": 0.4
+    },
+    "features": []
+  },
+  "gnathovorax": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.85,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.5,
+      "head_h": 0.5,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 1.0,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "gorgosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.94,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.55,
+      "head_h": 0.64,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.45,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.22,
+        "len": 0.15,
+        "up": 1.0,
+        "dir": [0.1, 1.0]
+      }
+    ]
+  },
+  "gryposaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.7,
+      "shoulder": 1.9,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.35,
+      "neck_angle": 35.0,
+      "head": 1.45,
+      "head_h": 0.5,
+      "head_tilt": -28.0,
+      "snout": 0.6,
+      "skull_hump": 0.3,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "guaibasaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 3.0,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 0.75,
+      "neck": 1.6,
+      "neck_angle": 28.0,
+      "head": 1.05,
+      "head_h": 0.4,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.25
+    },
+    "features": []
+  },
+  "guanlong": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.75,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.35,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 1.2,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.05, 0.0],
+          [0.1, 0.9],
+          [0.3, 1.25],
+          [0.6, 1.05],
+          [0.85, 0.6],
+          [1.0, 0.0]
+        ]
+      }
+    ]
+  },
+  "hadrosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.7,
+      "shoulder": 1.9,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.35,
+      "neck_angle": 35.0,
+      "head": 1.45,
+      "head_h": 0.5,
+      "head_tilt": -28.0,
+      "snout": 0.6,
+      "skull_hump": 0.12,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "herrerasaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.9,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.55,
+      "head_h": 0.5,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 1.0,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "heterodontosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 1.0,
+      "head_h": 0.48,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.5,
+      "tail_droop": 0.35,
+      "arm": 0.95,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.68,
+        "len": 0.22,
+        "up": -1.0,
+        "dir": [0.25, -1.0]
+      }
+    ]
+  },
+  "huayangosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.1,
+      "shoulder": 1.6,
+      "torso": 2.6,
+      "bulk": 1.0,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 0.9,
+      "neck_angle": 0.0,
+      "head": 1.0,
+      "head_h": 0.35,
+      "head_tilt": -25.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 4.6,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "plates",
+        "z0": 3.2,
+        "z1": 0.0,
+        "n": 6,
+        "h": 0.45,
+        "profile": "up",
+        "spike": true
+      },
+      {
+        "kind": "plates",
+        "z0": -0.2,
+        "z1": -3.8,
+        "n": 6,
+        "h": 0.55,
+        "profile": "down",
+        "spike": true
+      },
+      {
+        "kind": "spikes",
+        "points": [[2.4, 1.6, 2.18, 1.82]]
+      },
+      {
+        "kind": "tail_spikes",
+        "t0": 0.8,
+        "dt": 0.09,
+        "pairs": 2,
+        "len": 0.6
+      }
+    ]
+  },
+  "hungarosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.8,
+      "shoulder": 1.6,
+      "torso": 3.2,
+      "bulk": 1.25,
+      "depth": 0.78,
+      "back_arch": 0.3,
+      "neck": 0.6,
+      "neck_angle": 5.0,
+      "head": 0.95,
+      "head_h": 0.42,
+      "head_tilt": -15.0,
+      "snout": 0.7,
+      "skull_hump": 0.0,
+      "tail": 3.7,
+      "tail_droop": 0.35,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": 2.9,
+        "z1": -3.2,
+        "spiky": false
+      },
+      {
+        "kind": "spikes",
+        "points": [
+          [2.9, 1.75, 2.82, 2.13],
+          [2.3, 1.75, 2.22, 2.13],
+          [1.7, 1.75, 1.62, 2.13]
+        ]
+      }
+    ]
+  },
+  "hylaeosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.6,
+      "shoulder": 1.45,
+      "torso": 3.2,
+      "bulk": 1.25,
+      "depth": 0.78,
+      "back_arch": 0.3,
+      "neck": 0.6,
+      "neck_angle": 5.0,
+      "head": 0.95,
+      "head_h": 0.42,
+      "head_tilt": -15.0,
+      "snout": 0.7,
+      "skull_hump": 0.0,
+      "tail": 3.7,
+      "tail_droop": 0.35,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": 2.9,
+        "z1": -3.2,
+        "spiky": false
+      },
+      {
+        "kind": "spikes",
+        "points": [
+          [2.8, 1.3, 2.87, 1.5],
+          [2.2, 1.25, 2.14, 1.39],
+          [1.6, 1.3, 1.5, 1.42]
+        ]
+      }
+    ]
+  },
+  "hypselospinus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.6,
+      "shoulder": 1.7,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.3,
+      "neck_angle": 30.0,
+      "head": 1.35,
+      "head_h": 0.5,
+      "head_tilt": -25.0,
+      "snout": 0.55,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.7
+    },
+    "features": [
+      {
+        "kind": "sail",
+        "z0": -2.2,
+        "z1": 1.8,
+        "h": 0.45,
+        "peak": 0.45,
+        "hump": false
+      }
+    ]
+  },
+  "hypsilophodon": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 1.0,
+      "head_h": 0.44,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.5,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "iguanacolossus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.7,
+      "shoulder": 1.9,
+      "torso": 3.0,
+      "bulk": 1.15,
+      "depth": 1.1,
+      "back_arch": 0.25,
+      "neck": 1.3,
+      "neck_angle": 30.0,
+      "head": 1.5,
+      "head_h": 0.5,
+      "head_tilt": -25.0,
+      "snout": 0.55,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.8
+    },
+    "features": []
+  },
+  "iguanodon": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.7,
+      "shoulder": 1.9,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.3,
+      "neck_angle": 30.0,
+      "head": 1.4,
+      "head_h": 0.5,
+      "head_tilt": -25.0,
+      "snout": 0.55,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.9
+    },
+    "features": []
+  },
+  "ingentia": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.3,
+      "shoulder": 2.1,
+      "torso": 2.4,
+      "bulk": 1.3,
+      "depth": 1.2,
+      "back_arch": 0.45,
+      "neck": 2.7,
+      "neck_angle": 22.0,
+      "head": 0.85,
+      "head_h": 0.36,
+      "head_tilt": -15.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.6,
+      "thumb_spike": 0.4
+    },
+    "features": []
+  },
+  "irritator": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 2.0,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 1.1,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.1, 0.0],
+          [0.2, 0.35],
+          [0.35, 0.3],
+          [0.45, 0.0]
+        ]
+      }
+    ]
+  },
+  "jobaria": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 3.0,
+      "neck_angle": 30.0,
+      "head": 0.95,
+      "head_h": 0.45,
+      "head_tilt": -18.0,
+      "snout": 0.8,
+      "skull_hump": 0.0,
+      "tail": 4.3,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "kentrosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.4,
+      "shoulder": 1.5,
+      "torso": 2.6,
+      "bulk": 1.0,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 0.9,
+      "neck_angle": 0.0,
+      "head": 0.9,
+      "head_h": 0.35,
+      "head_tilt": -25.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 4.6,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "plates",
+        "z0": 3.0,
+        "z1": 0.1,
+        "n": 6,
+        "h": 0.6,
+        "profile": "up",
+        "spike": false
+      },
+      {
+        "kind": "plates",
+        "z0": -0.2,
+        "z1": -4.0,
+        "n": 7,
+        "h": 0.85,
+        "profile": "up",
+        "spike": true
+      },
+      {
+        "kind": "spikes",
+        "points": [[0.2, 1.9, -0.29, 1.95]]
+      }
+    ]
+  },
+  "kryptops": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.0,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.2,
+      "head_h": 0.6,
+      "head_tilt": -8.0,
+      "snout": 0.55,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.4,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "kulindadromeus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 1.0,
+      "head_h": 0.44,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.8,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "kunbarrasaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.6,
+      "shoulder": 1.45,
+      "torso": 3.2,
+      "bulk": 1.25,
+      "depth": 0.78,
+      "back_arch": 0.3,
+      "neck": 0.6,
+      "neck_angle": 5.0,
+      "head": 0.95,
+      "head_h": 0.42,
+      "head_tilt": -15.0,
+      "snout": 0.7,
+      "skull_hump": 0.0,
+      "tail": 3.6,
+      "tail_droop": 0.35,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": 2.8,
+        "z1": -3.0,
+        "spiky": false
+      },
+      {
+        "kind": "osteoderms",
+        "z0": -1.0,
+        "z1": -3.4,
+        "spiky": true
+      }
+    ]
+  },
+  "lambeosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.7,
+      "shoulder": 1.9,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.35,
+      "neck_angle": 35.0,
+      "head": 1.45,
+      "head_h": 0.5,
+      "head_tilt": -28.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.18, 0.0],
+          [0.2, 0.55],
+          [0.32, 1.0],
+          [0.42, 0.95],
+          [0.5, 0.5],
+          [0.48, 0.0]
+        ]
+      },
+      {
+        "kind": "crest",
+        "outline": [
+          [-0.05, 0.25],
+          [-0.2, 0.55],
+          [0.0, 0.75],
+          [0.15, 0.45]
+        ]
+      }
+    ]
+  },
+  "leaellynasaura": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 0.95,
+      "head_h": 0.48,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 8.0,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "ledumahadi": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.2,
+      "shoulder": 2.0,
+      "torso": 2.4,
+      "bulk": 1.3,
+      "depth": 1.2,
+      "back_arch": 0.5,
+      "neck": 2.2,
+      "neck_angle": 22.0,
+      "head": 0.85,
+      "head_h": 0.36,
+      "head_tilt": -15.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.6,
+      "thumb_spike": 0.4
+    },
+    "features": []
+  },
+  "leinkupal": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 2.9,
+      "neck_angle": 20.0,
+      "head": 0.8,
+      "head_h": 0.38,
+      "head_tilt": -28.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "lesothosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 0.9,
+      "head_h": 0.44,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.5,
+      "tail_droop": 0.35,
+      "arm": 0.65,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "lessemsaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.3,
+      "shoulder": 2.2,
+      "torso": 2.4,
+      "bulk": 1.2,
+      "depth": 1.15,
+      "back_arch": 0.4,
+      "neck": 2.5,
+      "neck_angle": 22.0,
+      "head": 0.85,
+      "head_h": 0.36,
+      "head_tilt": -15.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.6,
+      "thumb_spike": 0.4
+    },
+    "features": []
+  },
+  "liliensternus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.82,
+      "neck": 1.7,
+      "neck_angle": 45.0,
+      "head": 1.4,
+      "head_h": 0.44,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 1.1,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.25, 0.0],
+          [0.35, 0.3],
+          [0.55, 0.42],
+          [0.75, 0.28],
+          [0.92, 0.03]
+        ]
+      }
+    ]
+  },
+  "limusaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.72,
+      "neck": 1.8,
+      "neck_angle": 45.0,
+      "head": 1.1,
+      "head_h": 0.38,
+      "head_tilt": -8.0,
+      "snout": 0.32,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 0.55,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "lufengosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 1.0,
+      "neck": 2.3,
+      "neck_angle": 28.0,
+      "head": 0.9,
+      "head_h": 0.36,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.55
+    },
+    "features": []
+  },
+  "lythronax": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.0,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.6,
+      "head_h": 0.64,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.45,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.22,
+        "len": 0.12,
+        "up": 1.0,
+        "dir": [0.1, 1.0]
+      }
+    ]
+  },
+  "maiasaura": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.7,
+      "shoulder": 1.9,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.35,
+      "neck_angle": 35.0,
+      "head": 1.45,
+      "head_h": 0.5,
+      "head_tilt": -28.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.4, 0.0],
+          [0.55, 0.15],
+          [0.7, 0.0]
+        ]
+      }
+    ]
+  },
+  "majungasaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.3,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.05,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.25,
+      "head_h": 0.6,
+      "head_tilt": -8.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.35,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.28,
+        "len": 0.16,
+        "up": 1.0,
+        "dir": [0.2, 1.0]
+      }
+    ]
+  },
+  "mamenchisaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 6.2,
+      "neck_angle": 24.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 4.6,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "mantellisaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.6,
+      "shoulder": 1.6,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.3,
+      "neck_angle": 30.0,
+      "head": 1.4,
+      "head_h": 0.5,
+      "head_tilt": -25.0,
+      "snout": 0.55,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.9
+    },
+    "features": []
+  },
+  "mapusaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.08,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.75,
+      "head_h": 0.64,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "massospondylus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 1.0,
+      "neck": 2.4,
+      "neck_angle": 28.0,
+      "head": 0.8,
+      "head_h": 0.36,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.55
+    },
+    "features": []
+  },
+  "megalosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.0,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.6,
+      "head_h": 0.64,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "megapnosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.72,
+      "neck": 1.7,
+      "neck_angle": 45.0,
+      "head": 1.2,
+      "head_h": 0.38,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 1.1,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "megaraptor": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.6,
+      "head_h": 0.46,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 1.35,
+      "hand_claw": 2.4,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "microraptor": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.7,
+      "torso": 1.7,
+      "torso_tilt": 0.0,
+      "bulk": 0.75,
+      "neck": 1.3,
+      "neck_angle": 45.0,
+      "head": 1.1,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.32,
+      "skull_hump": 0.0,
+      "tail": 5.2,
+      "tail_droop": 0.35,
+      "arm": 1.6,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "minmi": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.9,
+      "shoulder": 1.6,
+      "torso": 3.2,
+      "bulk": 1.25,
+      "depth": 0.78,
+      "back_arch": 0.3,
+      "neck": 0.6,
+      "neck_angle": 5.0,
+      "head": 0.95,
+      "head_h": 0.42,
+      "head_tilt": -15.0,
+      "snout": 0.7,
+      "skull_hump": 0.0,
+      "tail": 3.7,
+      "tail_droop": 0.35,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": 2.6,
+        "z1": -3.2,
+        "spiky": false
+      }
+    ]
+  },
+  "miragaia": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.4,
+      "shoulder": 1.5,
+      "torso": 2.6,
+      "bulk": 1.0,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 2.2,
+      "neck_angle": 12.0,
+      "head": 0.85,
+      "head_h": 0.35,
+      "head_tilt": -25.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 4.6,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "plates",
+        "z0": 4.2,
+        "z1": 0.3,
+        "n": 8,
+        "h": 0.55,
+        "profile": "up",
+        "spike": false
+      },
+      {
+        "kind": "plates",
+        "z0": 0.0,
+        "z1": -3.2,
+        "n": 4,
+        "h": 0.7,
+        "profile": "down",
+        "spike": false
+      },
+      {
+        "kind": "tail_spikes",
+        "t0": 0.8,
+        "dt": 0.09,
+        "pairs": 2,
+        "len": 0.8
+      }
+    ]
+  },
+  "monolophosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.55,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.95,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.05, 0.0],
+          [0.2, 0.5],
+          [0.5, 0.62],
+          [0.8, 0.45],
+          [0.98, 0.0]
+        ]
+      }
+    ]
+  },
+  "mussaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 1.05,
+      "neck": 2.2,
+      "neck_angle": 28.0,
+      "head": 0.85,
+      "head_h": 0.36,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.55
+    },
+    "features": []
+  },
+  "muttaburrasaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.7,
+      "shoulder": 1.9,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.3,
+      "neck_angle": 30.0,
+      "head": 1.45,
+      "head_h": 0.55,
+      "head_tilt": -25.0,
+      "snout": 0.55,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.2
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.35, 0.0],
+          [0.5, 0.3],
+          [0.7, 0.35],
+          [0.85, 0.15],
+          [0.95, 0.0]
+        ]
+      }
+    ]
+  },
+  "neovenator": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.92,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.6,
+      "head_h": 0.64,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "nigersaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.1,
+      "shoulder": 1.8,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 2.4,
+      "neck_angle": 0.0,
+      "head": 0.8,
+      "head_h": 0.28,
+      "head_tilt": -55.0,
+      "snout": 0.9,
+      "skull_hump": 0.0,
+      "tail": 4.6,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "nothronychus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 22.0,
+      "bulk": 1.0,
+      "neck": 1.5,
+      "neck_angle": 55.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -8.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 3.4,
+      "tail_droop": 0.35,
+      "arm": 1.5,
+      "hand_claw": 2.6,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "nqwebasaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.72,
+      "neck": 1.9,
+      "neck_angle": 45.0,
+      "head": 1.0,
+      "head_h": 0.36,
+      "head_tilt": -8.0,
+      "snout": 0.36,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 1.2,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "nyasasaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.78,
+      "neck": 1.6,
+      "neck_angle": 40.0,
+      "head": 1.1,
+      "head_h": 0.44,
+      "head_tilt": -8.0,
+      "snout": 0.36,
+      "skull_hump": 0.0,
+      "tail": 5.4,
+      "tail_droop": 0.35,
+      "arm": 1.05,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "ohmdenosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.1,
+      "shoulder": 1.9,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 2.6,
+      "neck_angle": 20.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "omeisaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 4.8,
+      "neck_angle": 28.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 4.5,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "ornitholestes": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.72,
+      "neck": 1.7,
+      "neck_angle": 45.0,
+      "head": 1.25,
+      "head_h": 0.44,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 1.3,
+      "hand_claw": 1.2,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "ouranosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.6,
+      "shoulder": 1.7,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.3,
+      "neck_angle": 30.0,
+      "head": 1.45,
+      "head_h": 0.5,
+      "head_tilt": -25.0,
+      "snout": 0.55,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.8
+    },
+    "features": [
+      {
+        "kind": "sail",
+        "z0": -2.0,
+        "z1": 2.8,
+        "h": 1.45,
+        "peak": 0.5,
+        "hump": false
+      }
+    ]
+  },
+  "oviraptor": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.7,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.85,
+      "neck": 1.6,
+      "neck_angle": 50.0,
+      "head": 0.95,
+      "head_h": 0.62,
+      "head_tilt": -8.0,
+      "snout": 0.35,
+      "skull_hump": 0.15,
+      "tail": 3.8,
+      "tail_droop": 0.35,
+      "arm": 1.3,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.25, 0.0],
+          [0.35, 0.3],
+          [0.55, 0.4],
+          [0.8, 0.18],
+          [0.9, 0.0]
+        ]
+      }
+    ]
+  },
+  "pachycephalosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 1.1,
+      "head_h": 0.75,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.4,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.0, 0.0],
+          [0.15, 0.5],
+          [0.45, 0.6],
+          [0.7, 0.3],
+          [0.8, 0.0]
+        ]
+      }
+    ]
+  },
+  "pampadromaeus": {
+    "plan": "biped",
+    "body": {
+      "hip": 3.0,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 0.72,
+      "neck": 1.5,
+      "neck_angle": 28.0,
+      "head": 1.05,
+      "head_h": 0.38,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.2
+    },
+    "features": []
+  },
+  "panphagia": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 0.75,
+      "neck": 1.5,
+      "neck_angle": 28.0,
+      "head": 1.0,
+      "head_h": 0.4,
+      "head_tilt": -8.0,
+      "snout": 0.4,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.25
+    },
+    "features": []
+  },
+  "pantydraco": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 0.8,
+      "neck": 1.8,
+      "neck_angle": 28.0,
+      "head": 0.95,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.35
+    },
+    "features": []
+  },
+  "parasaurolophus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.7,
+      "shoulder": 1.9,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.35,
+      "neck_angle": 35.0,
+      "head": 1.45,
+      "head_h": 0.5,
+      "head_tilt": -28.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.9,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.4, 0.0],
+          [0.1, 0.5],
+          [-0.6, 0.9],
+          [-0.65, 0.75],
+          [0.15, 0.25],
+          [0.3, 0.0]
+        ]
+      }
+    ]
+  },
+  "patagosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 3.4,
+      "neck_angle": 32.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "patagotitan": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 1.1,
+      "depth": 1.1,
+      "back_arch": 0.25,
+      "neck": 4.2,
+      "neck_angle": 30.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 4.5,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "piatnitzkysaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.85,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.45,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 1.05,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "pisanosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 0.9,
+      "head_h": 0.44,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.2,
+      "tail_droop": 0.35,
+      "arm": 0.6,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "plateosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 1.0,
+      "neck": 2.5,
+      "neck_angle": 28.0,
+      "head": 0.85,
+      "head_h": 0.36,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.55
+    },
+    "features": []
+  },
+  "polacanthus": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.6,
+      "shoulder": 1.45,
+      "torso": 3.2,
+      "bulk": 1.25,
+      "depth": 0.78,
+      "back_arch": 0.3,
+      "neck": 0.6,
+      "neck_angle": 5.0,
+      "head": 0.95,
+      "head_h": 0.42,
+      "head_tilt": -15.0,
+      "snout": 0.7,
+      "skull_hump": 0.0,
+      "tail": 3.7,
+      "tail_droop": 0.35,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": 0.4,
+        "z1": -1.4,
+        "spiky": false
+      },
+      {
+        "kind": "spikes",
+        "points": [
+          [3.0, 1.75, 2.87, 2.38],
+          [2.5, 1.75, 2.38, 2.34],
+          [2.0, 1.75, 1.89, 2.3],
+          [1.5, 1.75, 1.4, 2.26],
+          [1.0, 1.75, 0.91, 2.21]
+        ]
+      },
+      {
+        "kind": "osteoderms",
+        "z0": -1.8,
+        "z1": -3.4,
+        "spiky": true
+      }
+    ]
+  },
+  "proceratosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.45,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.95,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.45, 0.0],
+          [0.6, 0.35],
+          [0.8, 0.5],
+          [0.95, 0.15],
+          [1.0, 0.0]
+        ]
+      }
+    ]
+  },
+  "procompsognathus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.72,
+      "neck": 1.7,
+      "neck_angle": 45.0,
+      "head": 1.2,
+      "head_h": 0.4,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 1.1,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "protoceratops": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.9,
+      "shoulder": 1.6,
+      "torso": 2.6,
+      "bulk": 1.15,
+      "depth": 0.95,
+      "back_arch": 0.25,
+      "neck": 0.6,
+      "neck_angle": 12.0,
+      "head": 1.5,
+      "head_h": 0.65,
+      "head_tilt": -12.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 3.6,
+      "tail_droop": 0.4,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "frill",
+        "w": 0.75,
+        "h": 1.25,
+        "angle": 50.0
+      }
+    ]
+  },
+  "psittacosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 1.1,
+      "head_h": 0.6,
+      "head_tilt": -8.0,
+      "snout": 0.4,
+      "skull_hump": 0.0,
+      "tail": 5.5,
+      "tail_droop": 0.35,
+      "arm": 0.7,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.3,
+        "len": 0.15,
+        "up": 0.2,
+        "dir": [-0.2, 0.0]
+      }
+    ]
+  },
+  "pteranodon": {
+    "plan": "pterosaur",
+    "body": {
+      "hip": 1.3,
+      "shoulder": 1.6,
+      "torso": 1.2,
+      "torso_tilt": 0.0,
+      "bulk": 1.0,
+      "neck": 1.4,
+      "neck_angle": 40.0,
+      "head": 2.4,
+      "head_h": 0.35,
+      "head_tilt": -5.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 0.4,
+      "tail_droop": 0.35,
+      "arm": 3.2,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.1, 0.0],
+          [-0.4, 0.7],
+          [-0.6, 0.6],
+          [0.2, 0.0]
+        ]
+      }
+    ]
+  },
+  "regaliceratops": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.9,
+      "shoulder": 1.6,
+      "torso": 2.6,
+      "bulk": 1.15,
+      "depth": 0.95,
+      "back_arch": 0.25,
+      "neck": 0.6,
+      "neck_angle": 12.0,
+      "head": 2.1,
+      "head_h": 0.78,
+      "head_tilt": -12.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 3.3,
+      "tail_droop": 0.4,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.8,
+        "len": 0.45,
+        "up": 1.0,
+        "dir": [0.3, 1.0]
+      },
+      {
+        "kind": "frill",
+        "w": 1.1,
+        "h": 1.2,
+        "angle": 55.0
+      }
+    ]
+  },
+  "riojasaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.1,
+      "shoulder": 1.8,
+      "torso": 2.4,
+      "bulk": 1.1,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 2.4,
+      "neck_angle": 22.0,
+      "head": 0.85,
+      "head_h": 0.36,
+      "head_tilt": -15.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.6,
+      "thumb_spike": 0.4
+    },
+    "features": []
+  },
+  "rugops": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.0,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.2,
+      "head_h": 0.6,
+      "head_tilt": -8.0,
+      "snout": 0.55,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.4,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.55,
+        "len": 0.12,
+        "up": 1.0,
+        "dir": [0.2, 1.0]
+      },
+      {
+        "kind": "horn",
+        "a": 0.75,
+        "len": 0.1,
+        "up": 1.0,
+        "dir": [0.2, 1.0]
+      }
+    ]
+  },
+  "saltasaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.7,
+      "shoulder": 1.7,
+      "torso": 2.2,
+      "bulk": 1.35,
+      "depth": 1.05,
+      "back_arch": 0.25,
+      "neck": 2.1,
+      "neck_angle": 25.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 4.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": 1.8,
+        "z1": -2.4,
+        "spiky": false
+      }
+    ]
+  },
+  "sarahsaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 0.9,
+      "neck": 2.1,
+      "neck_angle": 28.0,
+      "head": 0.85,
+      "head_h": 0.36,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.3,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.6
+    },
+    "features": []
+  },
+  "saturnalia": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 0.8,
+      "neck": 1.9,
+      "neck_angle": 28.0,
+      "head": 0.8,
+      "head_h": 0.36,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.1,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.3
+    },
+    "features": []
+  },
+  "sauropelta": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.6,
+      "shoulder": 1.45,
+      "torso": 3.2,
+      "bulk": 1.25,
+      "depth": 0.78,
+      "back_arch": 0.3,
+      "neck": 0.8,
+      "neck_angle": 5.0,
+      "head": 0.95,
+      "head_h": 0.42,
+      "head_tilt": -15.0,
+      "snout": 0.7,
+      "skull_hump": 0.0,
+      "tail": 4.2,
+      "tail_droop": 0.35,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": 2.7,
+        "z1": -3.6,
+        "spiky": false
+      },
+      {
+        "kind": "spikes",
+        "points": [
+          [3.5, 1.6, 3.66, 1.86],
+          [3.9, 1.75, 3.99, 2.1]
+        ]
+      }
+    ]
+  },
+  "sauroposeidon": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.6,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 5.6,
+      "neck_angle": 50.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 4.2,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "scelidosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 1.5,
+      "torso": 3.2,
+      "bulk": 0.95,
+      "depth": 0.85,
+      "back_arch": 0.3,
+      "neck": 0.8,
+      "neck_angle": 5.0,
+      "head": 0.8,
+      "head_h": 0.33,
+      "head_tilt": -15.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 4.6,
+      "tail_droop": 0.35,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": 2.6,
+        "z1": -3.6,
+        "spiky": true
+      },
+      {
+        "kind": "horn",
+        "a": 0.05,
+        "len": 0.12,
+        "up": 0.9,
+        "dir": [-0.6, 0.6]
+      }
+    ]
+  },
+  "scutellosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 1.0,
+      "head_h": 0.44,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 6.3,
+      "tail_droop": 0.35,
+      "arm": 0.85,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": 1.6,
+        "z1": -4.5,
+        "spiky": true
+      }
+    ]
+  },
+  "segisaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.72,
+      "neck": 1.7,
+      "neck_angle": 45.0,
+      "head": 1.15,
+      "head_h": 0.38,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 1.0,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "seitaad": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 0.88,
+      "neck": 2.1,
+      "neck_angle": 28.0,
+      "head": 0.85,
+      "head_h": 0.36,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.55
+    },
+    "features": []
+  },
+  "shunosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 2.7,
+      "neck_angle": 22.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 4.6,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "club",
+        "t": 0.95,
+        "w": 0.32
+      },
+      {
+        "kind": "tail_spikes",
+        "t0": 0.9,
+        "dt": 0.05,
+        "pairs": 2,
+        "len": 0.3
+      }
+    ]
+  },
+  "sinornithosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.7,
+      "torso": 1.7,
+      "torso_tilt": 0.0,
+      "bulk": 0.75,
+      "neck": 1.3,
+      "neck_angle": 45.0,
+      "head": 1.1,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.32,
+      "skull_hump": 0.0,
+      "tail": 5.2,
+      "tail_droop": 0.35,
+      "arm": 1.5,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "sinosauropteryx": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.72,
+      "neck": 1.7,
+      "neck_angle": 45.0,
+      "head": 1.3,
+      "head_h": 0.38,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 6.2,
+      "tail_droop": 0.35,
+      "arm": 0.6,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "sinosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.5,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.95,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.15, 0.0],
+          [0.25, 0.6],
+          [0.45, 0.85],
+          [0.65, 0.55],
+          [0.85, 0.05]
+        ]
+      }
+    ]
+  },
+  "sinraptor": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.6,
+      "head_h": 0.64,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.2, 0.0],
+          [0.4, 0.18],
+          [0.7, 0.18],
+          [0.95, 0.0]
+        ]
+      }
+    ]
+  },
+  "skorpiovenator": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.0,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.2,
+      "head_h": 0.6,
+      "head_tilt": -8.0,
+      "snout": 0.55,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.35,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "osteoderms",
+        "z0": -0.4,
+        "z1": 0.4,
+        "spiky": false
+      }
+    ]
+  },
+  "spinophorosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.0,
+      "shoulder": 2.1,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 3.4,
+      "neck_angle": 35.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "tail_spikes",
+        "t0": 0.88,
+        "dt": 0.05,
+        "pairs": 2,
+        "len": 0.35
+      }
+    ]
+  },
+  "spinosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.2,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 2.0,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 1.2,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "sail",
+        "z0": -1.6,
+        "z1": 2.0,
+        "h": 2.0,
+        "peak": 0.45,
+        "hump": false
+      }
+    ]
+  },
+  "staurikosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.78,
+      "neck": 1.35,
+      "neck_angle": 40.0,
+      "head": 1.35,
+      "head_h": 0.46,
+      "head_tilt": -8.0,
+      "snout": 0.36,
+      "skull_hump": 0.0,
+      "tail": 5.4,
+      "tail_droop": 0.35,
+      "arm": 1.05,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "styracosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.9,
+      "shoulder": 1.6,
+      "torso": 2.6,
+      "bulk": 1.15,
+      "depth": 0.95,
+      "back_arch": 0.25,
+      "neck": 0.6,
+      "neck_angle": 12.0,
+      "head": 2.1,
+      "head_h": 0.78,
+      "head_tilt": -12.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 3.3,
+      "tail_droop": 0.4,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.8,
+        "len": 0.7,
+        "up": 1.0,
+        "dir": [0.3, 1.0]
+      },
+      {
+        "kind": "frill",
+        "w": 1.0,
+        "h": 1.1,
+        "angle": 50.0
+      }
+    ]
+  },
+  "suchomimus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.95,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 2.0,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 1.3,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "sail",
+        "z0": -1.4,
+        "z1": 1.6,
+        "h": 0.5,
+        "peak": 0.5,
+        "hump": false
+      }
+    ]
+  },
+  "tarbosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.08,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.7,
+      "head_h": 0.68,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.38,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.22,
+        "len": 0.1,
+        "up": 1.0,
+        "dir": [0.1, 1.0]
+      }
+    ]
+  },
+  "tawa": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.78,
+      "neck": 1.45,
+      "neck_angle": 45.0,
+      "head": 1.25,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.3,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 1.1,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "tazoudasaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.1,
+      "shoulder": 1.95,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 3.2,
+      "neck_angle": 22.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "tenontosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.4,
+      "shoulder": 1.6,
+      "torso": 3.0,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 1.3,
+      "neck_angle": 30.0,
+      "head": 1.4,
+      "head_h": 0.5,
+      "head_tilt": -25.0,
+      "snout": 0.55,
+      "skull_hump": 0.0,
+      "tail": 6.5,
+      "tail_droop": 0.55,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "thecodontosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 0.85,
+      "neck": 1.3,
+      "neck_angle": 28.0,
+      "head": 1.05,
+      "head_h": 0.45,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.4
+    },
+    "features": []
+  },
+  "therizinosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 22.0,
+      "bulk": 1.0,
+      "neck": 1.5,
+      "neck_angle": 55.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -8.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 3.4,
+      "tail_droop": 0.35,
+      "arm": 1.5,
+      "hand_claw": 3.2,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "timurlengia": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 0.75,
+      "neck": 1.3,
+      "neck_angle": 38.0,
+      "head": 1.4,
+      "head_h": 0.52,
+      "head_tilt": -8.0,
+      "snout": 0.38,
+      "skull_hump": 0.0,
+      "tail": 5.3,
+      "tail_droop": 0.35,
+      "arm": 0.8,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "torvosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.1,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.75,
+      "head_h": 0.64,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.6,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "tuojiangosaurus": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.5,
+      "shoulder": 1.6,
+      "torso": 2.6,
+      "bulk": 1.0,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 0.9,
+      "neck_angle": 0.0,
+      "head": 0.9,
+      "head_h": 0.35,
+      "head_tilt": -25.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 4.6,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "plates",
+        "z0": 3.0,
+        "z1": -0.6,
+        "n": 8,
+        "h": 0.75,
+        "profile": "up",
+        "spike": false
+      },
+      {
+        "kind": "plates",
+        "z0": -0.8,
+        "z1": -3.4,
+        "n": 5,
+        "h": 0.7,
+        "profile": "down",
+        "spike": false
+      },
+      {
+        "kind": "spikes",
+        "points": [[2.3, 1.7, 2.11, 1.89]]
+      },
+      {
+        "kind": "tail_spikes",
+        "t0": 0.82,
+        "dt": 0.08,
+        "pairs": 2,
+        "len": 0.7
+      }
+    ]
+  },
+  "unaysaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 0.85,
+      "neck": 2.0,
+      "neck_angle": 28.0,
+      "head": 0.85,
+      "head_h": 0.36,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.55
+    },
+    "features": []
+  },
+  "unenlagia": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.9,
+      "torso": 1.7,
+      "torso_tilt": 0.0,
+      "bulk": 0.75,
+      "neck": 1.3,
+      "neck_angle": 45.0,
+      "head": 1.1,
+      "head_h": 0.42,
+      "head_tilt": -8.0,
+      "snout": 0.32,
+      "skull_hump": 0.0,
+      "tail": 5.2,
+      "tail_droop": 0.35,
+      "arm": 1.5,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "utahraptor": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.7,
+      "torso": 1.7,
+      "torso_tilt": 0.0,
+      "bulk": 1.0,
+      "neck": 1.3,
+      "neck_angle": 45.0,
+      "head": 1.4,
+      "head_h": 0.5,
+      "head_tilt": -8.0,
+      "snout": 0.32,
+      "skull_hump": 0.0,
+      "tail": 5.2,
+      "tail_droop": 0.35,
+      "arm": 1.3,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "velociraptor": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.7,
+      "torso": 1.7,
+      "torso_tilt": 0.0,
+      "bulk": 0.75,
+      "neck": 1.3,
+      "neck_angle": 45.0,
+      "head": 1.3,
+      "head_h": 0.38,
+      "head_tilt": -8.0,
+      "snout": 0.32,
+      "skull_hump": 0.0,
+      "tail": 5.2,
+      "tail_droop": 0.35,
+      "arm": 1.5,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "vulcanodon": {
+    "plan": "quad",
+    "body": {
+      "hip": 2.1,
+      "shoulder": 1.9,
+      "torso": 2.2,
+      "bulk": 0.95,
+      "depth": 1.0,
+      "back_arch": 0.25,
+      "neck": 3.0,
+      "neck_angle": 18.0,
+      "head": 0.85,
+      "head_h": 0.38,
+      "head_tilt": -18.0,
+      "snout": 0.75,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.5,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "xiaosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 1.0,
+      "head_h": 0.44,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.6,
+      "tail_droop": 0.35,
+      "arm": 0.7,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": []
+  },
+  "yangchuanosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.1,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.7,
+      "head_h": 0.64,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.75,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.35, 0.0],
+          [0.55, 0.2],
+          [0.85, 0.22],
+          [1.0, 0.0]
+        ]
+      }
+    ]
+  },
+  "yinlong": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.45,
+      "torso": 1.8,
+      "torso_tilt": 0.0,
+      "bulk": 0.8,
+      "neck": 0.95,
+      "neck_angle": 32.0,
+      "head": 1.1,
+      "head_h": 0.55,
+      "head_tilt": -8.0,
+      "snout": 0.4,
+      "skull_hump": 0.0,
+      "tail": 5.5,
+      "tail_droop": 0.35,
+      "arm": 0.6,
+      "hand_claw": 0.6,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "frill",
+        "w": 0.32,
+        "h": 0.25,
+        "angle": 40.0
+      }
+    ]
+  },
+  "yunnanosaurus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.8,
+      "torso": 2.3,
+      "torso_tilt": 8.0,
+      "bulk": 1.05,
+      "neck": 2.3,
+      "neck_angle": 28.0,
+      "head": 0.85,
+      "head_h": 0.36,
+      "head_tilt": -8.0,
+      "snout": 0.6,
+      "skull_hump": 0.0,
+      "tail": 4.8,
+      "tail_droop": 0.35,
+      "arm": 1.25,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.55
+    },
+    "features": []
+  },
+  "yutyrannus": {
+    "plan": "biped",
+    "body": {
+      "hip": 2.6,
+      "torso": 1.9,
+      "torso_tilt": 0.0,
+      "bulk": 1.0,
+      "neck": 1.15,
+      "neck_angle": 32.0,
+      "head": 1.65,
+      "head_h": 0.64,
+      "head_tilt": -8.0,
+      "snout": 0.42,
+      "skull_hump": 0.0,
+      "tail": 5.0,
+      "tail_droop": 0.35,
+      "arm": 0.85,
+      "hand_claw": 1.0,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "crest",
+        "outline": [
+          [0.4, 0.0],
+          [0.55, 0.25],
+          [0.85, 0.3],
+          [1.0, 0.0]
+        ]
+      }
+    ]
+  },
+  "zuniceratops": {
+    "plan": "quad",
+    "body": {
+      "hip": 1.9,
+      "shoulder": 1.6,
+      "torso": 2.6,
+      "bulk": 1.15,
+      "depth": 0.95,
+      "back_arch": 0.25,
+      "neck": 0.6,
+      "neck_angle": 12.0,
+      "head": 1.5,
+      "head_h": 0.6,
+      "head_tilt": -12.0,
+      "snout": 0.5,
+      "skull_hump": 0.0,
+      "tail": 3.3,
+      "tail_droop": 0.4,
+      "thumb_spike": 0.0
+    },
+    "features": [
+      {
+        "kind": "horn",
+        "a": 0.32,
+        "len": 0.65,
+        "up": 0.9,
+        "dir": [0.5, 1.0]
+      },
+      {
+        "kind": "frill",
+        "w": 0.8,
+        "h": 1.1,
+        "angle": 48.0
+      }
+    ]
+  }
+}

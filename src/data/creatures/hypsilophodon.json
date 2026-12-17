@@ -1,0 +1,122 @@
+{
+  "id": "hypsilophodon",
+  "name": "Hypsilophodon",
+  "pronunciation": {
+    "text": "hip-sih-LOH-foh-don",
+    "audio": "audio/names/hypsilophodon.mp3"
+  },
+  "meaning": "Hypsilophus tooth (named after a lizard)",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 130,
+    "to": 125
+  },
+  "regions": ["Europe"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 1.8,
+    "heightM": 0.7,
+    "weightKg": 20
+  },
+  "stats": {
+    "speedKph": 40,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Hypsilophodon was a small, fast plant-eater, about as heavy as a big dog.",
+      "It ran on two long legs.",
+      "People once thought it lived in trees, but it lived on the ground.",
+      "Lots of them were found together, so they may have lived in groups."
+    ],
+    "expert": [
+      "Its name means \"Hypsilophus tooth\". Thomas Huxley named it in 1869 after a lizard, Hypsilophus, just as Iguanodon was named after the iguana.",
+      "It had a horny beak and five small pointed teeth at the front of its upper jaw, a primitive (early-type) feature.",
+      "Its teeth were set far back in the jaw, so it probably had cheeks to hold food while chewing.",
+      "In the 1970s Peter Galton showed its big toe had been put together wrongly, which ended the idea that it climbed trees."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/hypsilophodon.svg",
+    "alt": "A drawing of Hypsilophodon standing side-on on two long, slim legs, with a small head, a short beak, big eyes, short arms and a long, stiff tail held out behind.",
+    "credit": "dinoverse-hypsilophodon-image"
+  },
+  "footprint": {
+    "file": "images/footprints/hypsilophodon.svg",
+    "alt": "A small, narrow footprint with four slim toes; three point forwards and a short one points to the side.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/hypsilophodon-life.glb",
+      "lod": "models/hypsilophodon-life-lod.glb",
+      "print": "models/print/hypsilophodon-life.stl",
+      "credit": "dinoverse-hypsilophodon-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.04, 0.56, 0.83],
+      "fact": "It snipped plants with a sharp beak, a bit like a parrot's."
+    },
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.06, 0.64, 0.73],
+      "fact": "It had very big eyes, with a ring of small bones inside each one."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.08, 0.32, 0.59],
+      "fact": "Each hand had five fingers for grabbing plants."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.11, 0.37, 0.27],
+      "fact": "Its long legs made it one of the best runners among plant-eating dinosaurs."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.05, 0.47, -0.3],
+      "fact": "Bony tendons made its tail stiff, so it could hold it straight out for balance."
+    }
+  ],
+  "quiz": ["q-hypsilophodon-001", "q-hypsilophodon-002", "q-hypsilophodon-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/hypsilophodon-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/hypsilophodon.json), a simplified reconstruction. 1.8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/hypsilophodon-call.mp3",
+      "description": "Quick, high chirps and squeaks, like a nervous bird.",
+      "credit": "dinoverse-hypsilophodon-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/hypsilophodon-footsteps.mp3",
+      "description": "Very light, fast, pattering steps on two feet.",
+      "credit": "dinoverse-hypsilophodon-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/hypsilophodon.webp"
+}

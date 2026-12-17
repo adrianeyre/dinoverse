@@ -1,0 +1,50 @@
+{
+  "id": "majungasaurus",
+  "name": "Majungasaurus",
+  "length": 7.0,
+  "plan": "biped",
+  "foot": "theropod",
+  "call": "rumble",
+  "body": {
+    "bulk": 1.05,
+    "hip": 2.3,
+    "head": 1.25,
+    "head_h": 0.6,
+    "head_w": 0.38,
+    "snout": 0.5,
+    "arm": 0.35,
+    "neck": 1.3,
+    "neck_angle": 38,
+    "neck_r": 0.32,
+    "tail": 5.3,
+    "tail_r": 0.48
+  },
+  "extras": [
+    {
+      "kind": "horn",
+      "a": 0.28,
+      "len": 0.16,
+      "r": 0.12,
+      "up": 1.0,
+      "pair": false,
+      "x": 0.5,
+      "dir": [0, 1, 0.2],
+      "name": "horn"
+    }
+  ],
+  "colours": {
+    "back": "#4b3a2a",
+    "side": "#7a6146",
+    "belly": "#d9c6a2",
+    "mottle": 0.28,
+    "horn": "#3a2a1e",
+    "bands": {
+      "colour": "#2e2318",
+      "period": 0.6,
+      "width": 0.25,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

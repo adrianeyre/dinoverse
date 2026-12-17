@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A small, slim footprint with three narrow, clawed toes.">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="168" rx="21" ry="18"/>
+    <path d="M108.6 163.6 Q87.1 121.5 68.5 95.5 L56.4 82.3 L59.9 99.9 Q70.0 130.2 91.4 172.4 Z"/>
+    <path d="M109.6 168.0 Q109.6 110.3 104.8 71.8 L100.0 54.5 L95.2 71.8 Q90.4 110.3 90.4 168.0 Z"/>
+    <path d="M108.6 172.4 Q130.0 130.2 140.1 99.9 L143.6 82.3 L131.5 95.5 Q112.9 121.5 91.4 163.6 Z"/>
+  </g>
+</svg>

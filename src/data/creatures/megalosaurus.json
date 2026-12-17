@@ -1,0 +1,122 @@
+{
+  "id": "megalosaurus",
+  "name": "Megalosaurus",
+  "pronunciation": {
+    "text": "MEG-a-loh-SOR-us",
+    "audio": "audio/names/megalosaurus.mp3"
+  },
+  "meaning": "Great lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 168,
+    "to": 165
+  },
+  "regions": ["Europe"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 6,
+    "heightM": 2.5,
+    "weightKg": 700
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 3,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Megalosaurus was the first dinosaur ever to be given a scientific name, in 1824.",
+      "It was a big meat-eater from England, about 6 m long.",
+      "At first, scientists thought it walked on four legs like a giant lizard. It really walked on two.",
+      "It never met Iguanodon: they lived millions of years apart."
+    ],
+    "expert": [
+      "William Buckland named it in 1824, nearly 20 years before the word 'dinosaur' was invented. In 1842 Richard Owen made it one of the first three members of Dinosauria.",
+      "A bone from it drawn by Robert Plot in 1677 was the first dinosaur bone ever illustrated. Plot thought it came from a giant human!",
+      "Its short arms were extremely robust (thick and strong). Its ulna (forearm bone) is the sturdiest for its size of any known tetanuran (a large group of meat-eating dinosaurs).",
+      "It lived on an island in a warm, shallow sea that covered much of Europe, where it was probably the top predator."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/megalosaurus.svg",
+    "alt": "A drawing of Megalosaurus standing side-on on two strong legs, a big meat-eater with a large head, short strong arms, a level back and a long tail.",
+    "credit": "dinoverse-megalosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/megalosaurus.svg",
+    "alt": "A big footprint with three thick toes pointing forward, each ending in a claw mark.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/megalosaurus-life.glb",
+      "lod": "models/megalosaurus-life-lod.glb",
+      "print": "models/print/megalosaurus-life.stl",
+      "credit": "dinoverse-megalosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.16, 1.89, 2.66],
+      "fact": "Its long, dagger-like teeth were curved and saw-edged, perfect for slicing meat."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.31, 1.21, 1.2],
+      "fact": "Its arms were short but very strong, and probably had three fingers."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.44, 1.26, 0.44],
+      "fact": "It walked on two strong legs. Victorian scientists wrongly built it on four."
+    },
+    {
+      "id": "foot",
+      "label": "Footprints",
+      "view": "life",
+      "position": [-0.38, 0.1, 0.51],
+      "fact": "Footprints found near Oxford may be from Megalosaurus. One trackway shows it speeding up from a walk to a run."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.19, 1.59, -1.25],
+      "fact": "Its long tail balanced its body, which it held level with the ground."
+    }
+  ],
+  "quiz": ["q-megalosaurus-001", "q-megalosaurus-002", "q-megalosaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/megalosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/megalosaurus.json), a simplified reconstruction. 6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/megalosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/megalosaurus-call.mp3",
+      "description": "A deep, grumbling roar that ends in a snort.",
+      "credit": "dinoverse-megalosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/megalosaurus-footsteps.mp3",
+      "description": "Heavy, steady steps on two big feet.",
+      "credit": "dinoverse-megalosaurus-sounds"
+    }
+  }
+}

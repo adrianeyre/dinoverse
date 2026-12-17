@@ -1,0 +1,122 @@
+{
+  "id": "giraffatitan",
+  "name": "Giraffatitan",
+  "pronunciation": {
+    "text": "jih-RAF-uh-TY-tan",
+    "audio": "audio/names/giraffatitan.mp3"
+  },
+  "meaning": "Titanic giraffe",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 154,
+    "to": 148
+  },
+  "regions": ["Africa"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 22,
+    "heightM": 14.1,
+    "weightKg": 30000
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Giraffatitan was a giant plant-eater built like a giraffe, with long front legs and a very long neck.",
+      "Its skeleton in a Berlin museum is about 22 m long and about 12 m tall, as tall as a four-storey building.",
+      "It lived in Tanzania, in Africa.",
+      "It used to be called Brachiosaurus brancai, but many scientists now think it is a different dinosaur."
+    ],
+    "expert": [
+      "Its tall, arched skull had huge bony nasal openings (nose holes), but its fleshy nostrils were probably near the tip of its snout (Witmer 2001).",
+      "Weight estimates have varied hugely, from 15 to 78 tonnes; modern models suggest about 23 to 40 tonnes.",
+      "The mounted skeleton is mostly from HMN SII, a subadult (not fully grown) animal; a bigger fibula (lower leg bone) suggests adults reached about 25 m.",
+      "Attachment areas for its neck muscles suggest it was a high browser (eating leaves from treetops)."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/giraffatitan.svg",
+    "alt": "A drawing of Giraffatitan standing side-on, a gigantic four-legged plant-eater with long front legs, a back sloping down to the hips, a very long upright neck, a small head with an arched nose bump and a fairly short tail.",
+    "credit": "dinoverse-giraffatitan-image"
+  },
+  "footprint": {
+    "file": "images/footprints/giraffatitan.svg",
+    "alt": "A huge, deep, rounded footprint with three claw marks, and a smaller horseshoe-shaped hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/giraffatitan-life.glb",
+      "lod": "models/giraffatitan-life-lod.glb",
+      "print": "models/print/giraffatitan-life.stl",
+      "credit": "dinoverse-giraffatitan-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [-0.01, 14, 9.63],
+      "fact": "Its head had a tall, arched bump over the nose. Its nostrils were probably near the tip of its snout."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-1.02, 9.96, 6.16],
+      "fact": "Its very long neck helped it eat leaves from the tops of trees."
+    },
+    {
+      "id": "leg",
+      "label": "Front legs",
+      "view": "life",
+      "position": [-1.8, 3.38, -1.85],
+      "fact": "Its front legs were longer than its back legs, so its back sloped down like a giraffe's."
+    },
+    {
+      "id": "hand",
+      "label": "Thumb claw",
+      "view": "life",
+      "position": [-1.64, 0.58, 3.48],
+      "fact": "Only the first toe on each front foot had a claw."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.72, 4.38, -5.99],
+      "fact": "Its tail was fairly short for a sauropod, only about a quarter of its length."
+    }
+  ],
+  "quiz": ["q-giraffatitan-001", "q-giraffatitan-002", "q-giraffatitan-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/giraffatitan-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/giraffatitan.json), a simplified reconstruction. 22 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/giraffatitan-call.mp3",
+      "description": "Deep, echoing trumpets, like a huge horn.",
+      "credit": "dinoverse-giraffatitan-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/giraffatitan-footsteps.mp3",
+      "description": "Slow, enormous, ground-shaking thuds.",
+      "credit": "dinoverse-giraffatitan-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/giraffatitan.webp"
+}

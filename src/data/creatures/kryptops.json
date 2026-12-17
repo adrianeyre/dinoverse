@@ -1,0 +1,122 @@
+{
+  "id": "kryptops",
+  "name": "Kryptops",
+  "pronunciation": {
+    "text": "KRIP-tops",
+    "audio": "audio/names/kryptops.mp3"
+  },
+  "meaning": "Covered face",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 115,
+    "to": 110
+  },
+  "regions": ["Africa"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 6.5,
+    "heightM": 2.8,
+    "weightKg": 800
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Kryptops was a meat-eating dinosaur from Niger, in Africa, about 6.5 m long.",
+      "Its name means \"covered face\", because its face may have had a tough covering.",
+      "It lived by rivers, alongside the fish-eater Suchomimus and the giant crocodile relative Sarcosuchus.",
+      "It was found in the Sahara Desert in 2000."
+    ],
+    "expert": [
+      "Pits and grooves on its upper jaw bone suggest a tough covering, possibly keratin (the material in your fingernails).",
+      "It is one of the oldest known abelisaurids, a family that later included Carnotaurus.",
+      "Its describers compared it to a hyena: its short snout and small teeth suited gnawing at carcasses.",
+      "Hip and back bones found 15 m from its jaw may belong to a different dinosaur, so Kryptops may be known only from its upper jaw."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/kryptops.svg",
+    "alt": "A drawing of Kryptops standing side-on on two legs, a meat-eater with a short, deep head, small arms, strong legs and a long tail.",
+    "credit": "dinoverse-kryptops-image"
+  },
+  "footprint": {
+    "file": "images/footprints/kryptops.svg",
+    "alt": "A footprint with three thick toes and claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/kryptops-life.glb",
+      "lod": "models/kryptops-life-lod.glb",
+      "print": "models/print/kryptops-life.stl",
+      "credit": "dinoverse-kryptops-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "snout",
+      "label": "Face",
+      "view": "life",
+      "position": [0, 2.28, 3.25],
+      "fact": "Its upper jaw bone was rough and pitted, perhaps under a tough covering."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.16, 2.21, 2.95],
+      "fact": "Its teeth were small and flat, with tiny saw-like bumps."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 2.77, 2.71],
+      "fact": "Its skull was short and broad."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.38, 2.02, 0.4],
+      "fact": "Hip bones once thought to be its own may come from another meat-eater."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.48, 1.37, 0.69],
+      "fact": "Like other theropods, it walked on two legs."
+    }
+  ],
+  "quiz": ["q-kryptops-001", "q-kryptops-002", "q-kryptops-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/kryptops-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/kryptops.json), a simplified reconstruction. 6.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/kryptops.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/kryptops-call.mp3",
+      "description": "Deep growls and snorts.",
+      "credit": "dinoverse-kryptops-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/kryptops-footsteps.mp3",
+      "description": "Heavy, steady steps on two feet.",
+      "credit": "dinoverse-kryptops-sounds"
+    }
+  }
+}

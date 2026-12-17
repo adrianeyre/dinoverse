@@ -1,0 +1,89 @@
+[
+  {
+    "id": "q-fixture",
+    "creatures": ["credit-rex"],
+    "easy": {
+      "text": "Who made this footprint?",
+      "options": ["Rex", "Not Rex"],
+      "answer": "Rex"
+    },
+    "expert": {
+      "text": "Who made this footprint?",
+      "options": ["Rex", "Not Rex"],
+      "answer": "Rex"
+    },
+    "hint": "Three toes.",
+    "picture": {
+      "file": "images/footprint.svg",
+      "alt": "A footprint",
+      "credit": "fixture-credit"
+    }
+  },
+  {
+    "id": "q-no-credit",
+    "creatures": ["credit-rex"],
+    "easy": {
+      "text": "Whose arm?",
+      "options": ["Rex", "Not Rex"],
+      "answer": "Rex"
+    },
+    "expert": {
+      "text": "Whose arm?",
+      "options": ["Rex", "Not Rex"],
+      "answer": "Rex"
+    },
+    "hint": "Tiny.",
+    "picture": {
+      "file": "images/arm.svg",
+      "alt": "An arm",
+      "credit": "no-such-credit"
+    }
+  },
+  {
+    "id": "q-unlisted",
+    "creatures": ["credit-rex"],
+    "easy": {
+      "text": "Whose tail?",
+      "options": ["Rex", "Not Rex"],
+      "answer": "Rex"
+    },
+    "expert": {
+      "text": "Whose tail?",
+      "options": ["Rex", "Not Rex"],
+      "answer": "Rex"
+    },
+    "hint": "Long.",
+    "picture": {
+      "file": "images/tail.svg",
+      "alt": "A tail",
+      "credit": "fixture-credit"
+    }
+  },
+  {
+    "id": "q-missing-file",
+    "creatures": ["credit-rex"],
+    "easy": {
+      "text": "Which footprint?",
+      "options": ["Rex", "Not Rex"],
+      "answer": "Rex"
+    },
+    "expert": {
+      "text": "Which footprint?",
+      "options": ["Rex", "Not Rex"],
+      "answer": "Rex"
+    },
+    "hint": "Three toes.",
+    "optionPictures": [
+      {
+        "file": "images/footprint.svg",
+        "alt": "Three toes",
+        "credit": "fixture-credit"
+      },
+      {
+        "file": "images/listed-but-missing.svg",
+        "alt": "Round",
+        "credit": "fixture-credit"
+      }
+    ]
+  }
+]

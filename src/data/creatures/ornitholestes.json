@@ -1,0 +1,129 @@
+{
+  "id": "ornitholestes",
+  "name": "Ornitholestes",
+  "pronunciation": {
+    "text": "or-NITH-oh-LES-teez",
+    "audio": "audio/names/ornitholestes.mp3"
+  },
+  "meaning": "Bird robber",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 155,
+    "to": 152
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 2,
+    "heightM": 0.9,
+    "weightKg": 13
+  },
+  "stats": {
+    "speedKph": 40,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Ornitholestes was a small, quick meat-eater about 2 m long.",
+      "Its name means \"bird robber\".",
+      "Its skeleton was dug up in 1900 at Bone Cabin Quarry in Wyoming, USA.",
+      "A famous old painting shows it catching the early bird Archaeopteryx, but the two never met."
+    ],
+    "expert": [
+      "Scientists once thought it hunted birds. Now most think it ate small animals such as lizards, frogs, mammals and baby dinosaurs.",
+      "Its eye sockets were more than a quarter of the length of its skull, so it had big eyes.",
+      "Its arms were almost two-thirds as long as its legs, and it may have grabbed prey with both hands.",
+      "Some artists gave it a small horn on its nose, but scientists now think the bump was caused by crushing after it died."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/ornitholestes.svg",
+    "alt": "A drawing of Ornitholestes standing side-on on two long legs, a small, slim meat-eater with a short, deep head, long arms with clawed hands and a very long tail.",
+    "credit": "dinoverse-ornitholestes-image"
+  },
+  "footprint": {
+    "file": "images/footprints/ornitholestes.svg",
+    "alt": "A small, slender footprint with three thin toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/ornitholestes-life.glb",
+      "lod": "models/ornitholestes-life-lod.glb",
+      "print": "models/print/ornitholestes-life.stl",
+      "credit": "dinoverse-ornitholestes-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.05, 0.86, 0.8],
+      "fact": "It had big eyes. Some scientists think it may have hunted at night."
+    },
+    {
+      "id": "snout",
+      "label": "Nose",
+      "view": "life",
+      "position": [0, 0.79, 1],
+      "fact": "A bump on its nose was once drawn as a horn, but it was probably crushing."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.03, 0.78, 0.93],
+      "fact": "Its front teeth were cone-shaped and its back teeth curved and saw-edged."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.08, 0.27, 0.64],
+      "fact": "Its long arms and clawed hands were good for grabbing small animals."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.1, 0.43, 0.23],
+      "fact": "It ran on three toes of each foot."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.04, 0.55, -0.37],
+      "fact": "Its whip-like tail was more than half its whole length."
+    }
+  ],
+  "quiz": ["q-ornitholestes-001", "q-ornitholestes-002", "q-ornitholestes-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/ornitholestes-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/ornitholestes.json), a simplified reconstruction. 2 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/ornitholestes.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/ornitholestes-call.mp3",
+      "description": "Sharp, high chirps and hisses.",
+      "credit": "dinoverse-ornitholestes-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/ornitholestes-footsteps.mp3",
+      "description": "Light, fast, skittering steps on two feet.",
+      "credit": "dinoverse-ornitholestes-sounds"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "mapusaurus",
+  "name": "Mapusaurus",
+  "length": 11.5,
+  "plan": "biped",
+  "foot": "theropod",
+  "call": "rumble",
+  "body": {
+    "bulk": 1.08,
+    "hip": 2.6,
+    "head": 1.75,
+    "head_h": 0.64,
+    "head_w": 0.46,
+    "snout": 0.42,
+    "arm": 0.75,
+    "neck": 1.15,
+    "neck_angle": 32,
+    "neck_r": 0.38,
+    "tail": 5.0,
+    "tail_r": 0.55
+  },
+  "extras": [],
+  "colours": {
+    "back": "#6a3b26",
+    "side": "#a0603a",
+    "belly": "#e2c49c",
+    "mottle": 0.28,
+    "bands": {
+      "colour": "#4a2618",
+      "period": 0.75,
+      "width": 0.25,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

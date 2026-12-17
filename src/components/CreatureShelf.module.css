@@ -1,0 +1,122 @@
+/*
+ * A shelf of Creature cards (DESIGN.md, Shelves). The row bleeds to the page's edge on phones so
+ * the next card peeks in, which says "swipe me" without a word.
+ */
+.shelf {
+  margin-bottom: var(--gap-section);
+}
+
+.top {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--gap-controls) var(--space-4);
+  margin-bottom: var(--gap-block);
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-soft);
+  color: var(--color-primary-strong);
+}
+
+.titles {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-pair);
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  font-size: var(--font-size-lg);
+}
+
+.blurb {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.35;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-inline);
+}
+
+.arrow {
+  width: var(--tap-target);
+  padding: 0;
+}
+
+.seeAll {
+  margin-inline-start: var(--space-2);
+  padding-inline: var(--space-4);
+  font-size: var(--font-size-sm);
+  white-space: nowrap;
+}
+
+.row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(15rem, calc((100% - 3 * var(--gap-grid)) / 4));
+  gap: var(--gap-grid);
+  margin: 0;
+  /* Room for the cards' hover lift and shadow, so the scroller never clips them. */
+  padding: var(--space-2) var(--space-1) var(--space-5);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--space-1);
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-subtle) transparent;
+  list-style: none;
+}
+
+.item {
+  scroll-snap-align: start;
+}
+
+/* A pointer without hover (touch) swipes; the arrow buttons are only for mice. */
+@media (hover: none) {
+  .arrow {
+    display: none;
+  }
+}
+
+@media (max-width: 52rem) {
+  .row {
+    grid-auto-columns: minmax(14rem, calc((100% - var(--gap-grid)) / 2.3));
+  }
+}
+
+/*
+ * Phones: the title and "See all" share the top row; the row runs to the screen's edges so the
+ * next card peeks in from the right.
+ */
+@media (max-width: 40rem) {
+  .top {
+    grid-template-columns: auto 1fr;
+  }
+
+  .controls {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+  }
+
+  .seeAll {
+    margin-inline-start: 0;
+  }
+
+  .row {
+    grid-auto-columns: 72%;
+    margin-inline: calc(-1 * var(--gutter));
+    padding-inline: var(--gutter);
+    scroll-padding-inline: var(--gutter);
+  }
+}

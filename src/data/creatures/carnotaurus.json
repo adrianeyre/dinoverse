@@ -1,0 +1,314 @@
+{
+  "id": "carnotaurus",
+  "name": "Carnotaurus",
+  "pronunciation": {
+    "text": "KAR-noh-TOR-us",
+    "audio": "audio/names/carnotaurus.mp3"
+  },
+  "meaning": "Meat-eating bull",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 71,
+    "to": 66
+  },
+  "regions": ["South America"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 7.8,
+    "heightM": 3.3,
+    "weightKg": 1500
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Carnotaurus was a meat-eater with two short horns above its eyes, like a bull.",
+      "Its arms were tiny, even smaller for its size than T. rex's.",
+      "Fossil skin shows it was covered in small scales with bigger bumps.",
+      "It lived in South America near the end of the age of dinosaurs."
+    ],
+    "expert": [
+      "Its name means \"meat-eating bull\", after its horns. José Bonaparte named it in 1985 from one skeleton found in Argentina.",
+      "It is the only abelisaur (a group of short-snouted meat-eaters) known to have two horns.",
+      "Its skull was short and deep, and its lower jaw was loosely jointed and flexible, so it may have opened wide to gulp big mouthfuls.",
+      "It was the first theropod (meat-eating dinosaur) found with lots of skin impressions: small scales with bigger bumps, and no feathers."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/carnotaurus.svg",
+    "alt": "A drawing of Carnotaurus standing side-on, with a short, deep head, two horns above its eyes, tiny arms and a long tail.",
+    "credit": "dinoverse-carnotaurus-image"
+  },
+  "models": {
+    "life": {
+      "file": "models/carnotaurus-life.glb",
+      "lod": "models/carnotaurus-life-lod.glb",
+      "print": "models/print/carnotaurus-life.stl",
+      "credit": "cenkerturhan1-carnotaurus"
+    },
+    "fossil": {
+      "file": "models/carnotaurus-fossil.glb",
+      "lod": "models/carnotaurus-fossil-lod.glb",
+      "print": "models/print/carnotaurus-fossil.stl",
+      "credit": "magorius-carnotaurus-skeleton"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "horns",
+      "label": "Horns",
+      "view": "life",
+      "position": [0.37, 3.32, 3.41],
+      "fact": "Two thick, cone-shaped horns stuck out above its eyes. Nobody knows if they were for fighting, showing off or recognising each other."
+    },
+    {
+      "id": "jaws",
+      "label": "Jaws",
+      "view": "life",
+      "position": [0.2, 2.43, 3.57],
+      "fact": "Its lower jaw was loosely jointed and bendy, so it may have opened very wide to swallow big chunks of meat."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [0.61, 1.9, 2.17],
+      "fact": "Its arms were tiny. The forearm was only a quarter as long as the upper arm, and it had no wrist bones."
+    },
+    {
+      "id": "skin",
+      "label": "Skin",
+      "view": "life",
+      "position": [0.01, 2.89, 1.42],
+      "fact": "Fossil skin shows small scales with bigger bumps dotted over its body. No feathers have ever been found on it."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.83, 1.67, 0.93],
+      "fact": "Its long, slim legs suggest it was good at speeding up quickly, but not so good at tight turns."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [1, 0.05, 0.62],
+      "fact": "Its feet have never been found! The real skeleton's lower legs and feet had weathered away, so they are modelled on close relatives."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [0.17, 2.12, -2.51],
+      "fact": "Its tail anchored the biggest leg-pulling muscles of any known theropod, which helped power its running."
+    },
+    {
+      "id": "fossil-found",
+      "label": "One skeleton",
+      "view": "fossil",
+      "position": [-0.01, 2.5, 1.38],
+      "fact": "Only one Carnotaurus skeleton has been found, in Argentina in 1984. This model is a reconstruction of the whole animal."
+    },
+    {
+      "id": "fossil-skull",
+      "label": "Short skull",
+      "view": "fossil",
+      "position": [0.16, 1.92, 3.65],
+      "fact": "Its short, deep skull had horns made from the frontal bones above its eyes."
+    },
+    {
+      "id": "fossil-arm",
+      "label": "Tiny arm",
+      "view": "fossil",
+      "position": [0.41, 1.8, 1.79],
+      "fact": "Look how tiny the arm is! It had no wrist bones, and the fingers could hardly move."
+    },
+    {
+      "id": "fossil-tail",
+      "label": "Stiff tail",
+      "view": "fossil",
+      "position": [0, 2.33, -1.59],
+      "fact": "Weathering destroyed the back two-thirds of the real tail, so most of these tail bones are a reconstruction."
+    }
+  ],
+  "bones": [
+    {
+      "id": "skull",
+      "name": "Skull",
+      "position": [0.16, 1.92, 3.65],
+      "fact": "The real skull is about 60 cm long: shorter and deeper than that of any other big meat-eating dinosaur."
+    },
+    {
+      "id": "horn",
+      "name": "Horn core",
+      "common": "Horn",
+      "position": [0.2, 2.41, 3.43],
+      "fact": "Each horn grew from the frontal bone above the eye. The bony core was about 15 cm long and solid inside."
+    },
+    {
+      "id": "dentary",
+      "name": "Dentary",
+      "common": "Lower jaw",
+      "position": [0.17, 1.66, 3.6],
+      "fact": "The dentary held 15 teeth on each side, and its loose joints made the lower jaw very flexible."
+    },
+    {
+      "id": "cervical-vertebrae",
+      "name": "Cervical vertebrae",
+      "common": "Neck bones",
+      "position": [0.15, 2.12, 2.58],
+      "fact": "Carnotaurus had 10 neck bones, making a nearly straight, wide neck."
+    },
+    {
+      "id": "dorsal-vertebrae",
+      "name": "Dorsal vertebrae",
+      "common": "Back bones",
+      "position": [-0.01, 2.5, 1.38],
+      "fact": "Twelve back bones ran between the neck and the hips."
+    },
+    {
+      "id": "ribs",
+      "name": "Dorsal ribs",
+      "common": "Ribs",
+      "position": [0.33, 1.8, 1.1],
+      "fact": "Fossil skin was found over the rib cage of the real skeleton, showing small scales and bigger bumps."
+    },
+    {
+      "id": "scapula",
+      "name": "Scapula",
+      "common": "Shoulder blade",
+      "position": [0.36, 1.95, 1.87],
+      "fact": "The shoulder blade held the tiny arm. Skin impressions were found over the shoulders too."
+    },
+    {
+      "id": "coracoid",
+      "name": "Coracoid",
+      "common": "Shoulder plate",
+      "position": [0.26, 1.73, 2.07],
+      "fact": "This rounded plate joins the shoulder blade and forms the front of the shoulder joint."
+    },
+    {
+      "id": "humerus",
+      "name": "Humerus",
+      "common": "Upper arm bone",
+      "position": [0.41, 1.8, 1.79],
+      "fact": "The forearm was only a quarter as long as this upper arm bone."
+    },
+    {
+      "id": "hand",
+      "name": "Manus",
+      "common": "Hand",
+      "position": [0.53, 1.74, 1.47],
+      "fact": "The hand had four digits but no wrist bones, and only the middle two had finger bones."
+    },
+    {
+      "id": "ilium",
+      "name": "Ilium",
+      "common": "Hip bone",
+      "position": [0.24, 2.51, 0.05],
+      "fact": "Six fused vertebrae (the sacrum) were locked between the two hip bones, carrying the weight of the body."
+    },
+    {
+      "id": "pubis",
+      "name": "Pubis",
+      "common": "Front hip bone",
+      "position": [0.12, 1.39, 0.86],
+      "fact": "The pubis points down and forwards. Like the other lower hip bone, it was long and slender."
+    },
+    {
+      "id": "ischium",
+      "name": "Ischium",
+      "common": "Back hip bone",
+      "position": [0.06, 1.78, -0.32],
+      "fact": "The ischium points down and backwards, forming the long, slender back of the hips."
+    },
+    {
+      "id": "femur",
+      "name": "Femur",
+      "common": "Thigh bone",
+      "position": [0.49, 1.64, 0.45],
+      "fact": "The real thigh bone is 103 cm long but only about 11 cm thick."
+    },
+    {
+      "id": "tibia",
+      "name": "Tibia",
+      "common": "Shin bone",
+      "position": [0.6, 0.89, 0.27],
+      "fact": "A big ridge at the top of the shin bone (the cnemial crest) anchored strong leg muscles, a sign of a quick runner."
+    },
+    {
+      "id": "fibula",
+      "name": "Fibula",
+      "common": "Calf bone",
+      "position": [0.62, 0.6, 0.1],
+      "fact": "Most of the real skeleton's lower legs had weathered away, so this thin calf bone is a reconstruction."
+    },
+    {
+      "id": "metatarsals",
+      "name": "Metatarsals",
+      "common": "Foot bones",
+      "position": [0.63, 0.19, 0.27],
+      "fact": "The hind feet of the real fossil were never found. These are modelled on close relatives."
+    },
+    {
+      "id": "toes",
+      "name": "Phalanges",
+      "common": "Toe bones",
+      "position": [0.65, 0.02, 0.66],
+      "fact": "Like most theropods, it walked on three main toes; a small first toe did not touch the ground."
+    },
+    {
+      "id": "caudal-vertebrae",
+      "name": "Caudal vertebrae",
+      "common": "Tail bones",
+      "position": [0, 2.33, -1.59],
+      "fact": "Prongs on the tail bones angled up in a V and hooked onto each other, stiffening the tail."
+    },
+    {
+      "id": "chevrons",
+      "name": "Chevrons",
+      "common": "Under-tail bones",
+      "position": [0.04, 2.03, -1.14],
+      "fact": "Chevrons hang under the tail bones. Blood vessels ran through them, and big leg muscles attached to them."
+    }
+  ],
+  "quiz": ["q-carno-001", "q-carno-002", "q-carno-003"],
+  "tags": ["popular", "theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/carnotaurus-life-ar.glb"
+    },
+    "fossil": {
+      "glb": "models/ar/carnotaurus-fossil-ar.glb"
+    },
+    "notes": "Life: Cenker Turhan's (cenkerturhan1) sculpt (CC BY 4.0), 7.8 m long along +Z, feet on y=0, origin at ground centre. Fossil: Magorius' skeleton (CC BY 4.0), rescaled to the same 7.8 m, feet on y=0, facing +Z; not aligned to the Life pose. AR files use no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "footprint": {
+    "file": "images/footprints/carnotaurus.svg",
+    "alt": "A long, narrow footprint with three slim toes; the middle toe is the longest.",
+    "credit": "dinoverse-footprints"
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/carnotaurus-call.mp3",
+      "description": "A deep, snorting growl in short bursts, like a big bull huffing.",
+      "credit": "dinoverse-carnotaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/carnotaurus-footsteps.mp3",
+      "description": "Fast, heavy steps on two long legs.",
+      "credit": "dinoverse-carnotaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/carnotaurus.webp"
+}

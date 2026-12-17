@@ -1,0 +1,65 @@
+/* The Parent gate: a panel with a lock badge, the question, and the answer with its button. */
+.gate {
+  margin-bottom: var(--gap-block);
+  padding: var(--inset-panel);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-controls);
+}
+
+/* An icon chip: Lucide's lock on a soft fill, the size of the heading's line. */
+.badge {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: var(--tap-target);
+  height: var(--tap-target);
+  border-radius: var(--radius-md);
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.reason {
+  margin: 0 0 var(--gap-block);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-controls);
+}
+
+.label {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-heavy);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+}
+
+.input {
+  width: 8rem;
+  padding: 0 var(--space-3);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: var(--font-size-lg);
+}
+
+.status {
+  margin: 0;
+  color: var(--color-text-muted);
+}

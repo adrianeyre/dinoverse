@@ -1,0 +1,213 @@
+.game {
+  display: grid;
+  gap: var(--gap-controls);
+}
+
+.instructions {
+  margin: 0;
+  font-size: var(--font-size-md);
+}
+
+.progress {
+  margin: calc(var(--gap-pair) - var(--gap-controls)) 0 0;
+  color: var(--color-text-muted);
+  font-weight: var(--font-weight-bold);
+}
+
+.bins {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap-controls);
+  margin-top: var(--gap-controls);
+}
+
+/* A basket is a drop zone: a dashed well, with its button inset concentrically. */
+/* Each basket's button, teeth and list share rows, so a label that wraps lines them all up. */
+.bin {
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  align-items: start;
+  row-gap: var(--gap-inline);
+  padding: var(--inset-tile);
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-alt);
+  transition: border-color var(--motion-fast) var(--motion-ease);
+}
+
+.binReady {
+  border-color: var(--color-primary);
+}
+
+.binButton {
+  align-self: stretch;
+  flex-direction: column;
+  gap: var(--gap-pair);
+  min-width: 0;
+  max-width: 100%;
+  padding: var(--inset-tile);
+  border-radius: calc(var(--radius-lg) - var(--space-3));
+  line-height: var(--line-height-heading);
+  text-align: center;
+  white-space: normal;
+}
+
+.term {
+  max-width: 100%;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  overflow-wrap: anywhere;
+}
+
+/* Three baskets side by side on a 360px phone leave little room for the science words. */
+@media (max-width: 30rem) {
+  .bins {
+    gap: var(--gap-inline);
+  }
+
+  .bin {
+    padding: var(--space-2);
+    border-radius: var(--radius-md);
+  }
+
+  .binButton {
+    padding: var(--space-2) var(--space-1);
+    border-radius: calc(var(--radius-md) - var(--space-2));
+    font-size: var(--font-size-sm);
+  }
+
+  .term {
+    font-size: 0.8rem;
+  }
+}
+
+.binTeeth {
+  width: 100%;
+  max-width: 8rem;
+  margin: 0 auto;
+}
+
+.sortedList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  text-align: center;
+}
+
+.empty {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+
+.feedback {
+  min-height: 1.6em;
+  margin: 0;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+}
+
+.cards {
+  display: grid;
+  /* Wide enough for the longest name (Pachycephalosaurus) on one line on a desk. */
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: var(--gap-controls);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* A card holds the Creature (a button to drag or tap) and its Teeth toggle, 8px inset. */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-2);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.pick {
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: var(--gap-pair);
+  min-width: 0;
+  padding: var(--space-2);
+  border-radius: calc(var(--radius-md) - var(--space-2));
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-border);
+  cursor: grab;
+  user-select: none;
+}
+
+.pick:hover {
+  background: var(--color-surface-alt);
+}
+
+.pick[aria-pressed='true'] {
+  border-color: var(--color-primary);
+  background: var(--color-surface-alt);
+  box-shadow: var(--ring-selected);
+}
+
+.pick img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+/* Long names (Pachycephalosaurus) break at a syllable with a hyphen, never past the card. */
+.name {
+  max-width: 100%;
+  font-size: var(--font-size-sm);
+  line-height: 1.2;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+/* Phones: two cards to a row; a long name breaks at a syllable where the browser can. */
+@media (max-width: 30rem) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.teethToggle {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--font-size-sm);
+}
+
+.teeth {
+  margin: 0;
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+
+.teeth img {
+  width: 100%;
+}
+
+/* A gentle wiggle when a card comes back from the wrong basket. */
+.nudge {
+  animation: nudge var(--motion-slow) var(--motion-ease);
+}
+
+@keyframes nudge {
+  25% {
+    transform: translateX(-6px);
+  }
+
+  75% {
+    transform: translateX(6px);
+  }
+}

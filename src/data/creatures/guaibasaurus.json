@@ -1,0 +1,122 @@
+{
+  "id": "guaibasaurus",
+  "name": "Guaibasaurus",
+  "pronunciation": {
+    "text": "GWY-bah-SORE-us",
+    "audio": "audio/names/guaibasaurus.mp3"
+  },
+  "meaning": "Guaíba lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 225,
+    "to": 221
+  },
+  "regions": ["South America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 1.8,
+    "heightM": 0.9,
+    "weightKg": 10
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Guaibasaurus was a small dinosaur about 2 m long, from southern Brazil.",
+      "It is named after the Rio Guaíba river basin, where its first bones were found.",
+      "One skeleton was found curled up with its legs tucked under its body, like a resting bird.",
+      "Scientists think it may have rested like this to keep warm, as birds do."
+    ],
+    "expert": [
+      "Scientists are not sure where it fits. Most think it was an early sauropodomorph, but some think it was a theropod.",
+      "Its curled-up resting pose is otherwise known mostly from dinosaurs that were close relatives of birds.",
+      "The bones at the base of its neck curve to the left, so its neck was probably curled to one side.",
+      "Size estimates range from about 2 m and 10 kg to 3 m and 35 kg."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/guaibasaurus.svg",
+    "alt": "A drawing of Guaibasaurus standing side-on on two slim legs, a small dinosaur with a small head, a slender neck, short arms and a long tail.",
+    "credit": "dinoverse-guaibasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/guaibasaurus.svg",
+    "alt": "A small, narrow footprint with three slim toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/guaibasaurus-life.glb",
+      "lod": "models/guaibasaurus-life-lod.glb",
+      "print": "models/print/guaibasaurus-life.stl",
+      "credit": "dinoverse-guaibasaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.85, 0.78],
+      "fact": "Its skull has not been found, so its head shape is a guess."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.05, 0.69, 0.58],
+      "fact": "In one skeleton its neck was curled to the left, like a sleeping bird's."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.08, 0.42, 0.35],
+      "fact": "In the resting skeleton, its arms were folded out to the side."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.08, 0.34, 0.56],
+      "fact": "Part of a hand was found in a block of rock that is still being cleaned."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.1, 0.43, 0.1],
+      "fact": "A nearly complete back leg was found, still joined together."
+    }
+  ],
+  "quiz": ["q-guaibasaurus-001", "q-guaibasaurus-002", "q-guaibasaurus-003"],
+  "tags": ["sauropodomorph", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/guaibasaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/guaibasaurus.json), a simplified reconstruction. 1.8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/guaibasaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/guaibasaurus-call.mp3",
+      "description": "Soft chirps and coos.",
+      "credit": "dinoverse-guaibasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/guaibasaurus-footsteps.mp3",
+      "description": "Light, quick steps on two feet.",
+      "credit": "dinoverse-guaibasaurus-sounds"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A broad footprint with three short, rounded toes like a big clover leaf.">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="176" rx="34" ry="26"/>
+    <path d="M115.0 161.3 L91.9 121.3 A17.4 17.4 0 0 0 61.8 138.7 L85.0 178.7 Z"/>
+    <path d="M116.6 170.0 L116.6 114.6 A16.6 16.6 0 0 0 83.4 114.6 L83.4 170.0 Z"/>
+    <path d="M115.5 178.9 L138.5 139.0 A17.9 17.9 0 0 0 107.6 121.1 L84.5 161.1 Z"/>
+    <path d="M74 64 C78 46 122 46 126 64 C118 74 82 74 74 64 Z"/>
+  </g>
+</svg>

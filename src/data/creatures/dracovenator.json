@@ -1,0 +1,129 @@
+{
+  "id": "dracovenator",
+  "name": "Dracovenator",
+  "pronunciation": {
+    "text": "DRAY-koh-VEN-ah-tor",
+    "audio": "audio/names/dracovenator.mp3"
+  },
+  "meaning": "Dragon hunter",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 201,
+    "to": 199
+  },
+  "regions": ["Africa"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 5.5,
+    "heightM": 2.3,
+    "weightKg": 250
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 3,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Dracovenator was a big meat-eater, about 5.5 to 6.5 m long, from South Africa.",
+      "Its name means \"dragon hunter\".",
+      "The \"dragon\" part comes from the Drakensberg, the \"Dragon's Mountains\", where it was found.",
+      "It probably hunted long-necked plant-eaters such as Massospondylus."
+    ],
+    "expert": [
+      "It is known only from pieces of its skull, jaws and teeth.",
+      "Its upper jaw had a kink between the front bone and the next one, as in its relative Dilophosaurus.",
+      "One study found it formed a group with the early meat-eaters Dilophosaurus and Zupaysaurus.",
+      "Skull bones from a young Dracovenator were stored in a museum but later lost."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/dracovenator.svg",
+    "alt": "A drawing of Dracovenator standing side-on on two strong legs, a big meat-eater with a long head topped by a crest, short arms and a long tail.",
+    "credit": "dinoverse-dracovenator-image"
+  },
+  "footprint": {
+    "file": "images/footprints/dracovenator.svg",
+    "alt": "A large footprint with three long, clawed toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/dracovenator-life.glb",
+      "lod": "models/dracovenator-life-lod.glb",
+      "print": "models/print/dracovenator-life.stl",
+      "credit": "dinoverse-dracovenator-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Crest",
+      "view": "life",
+      "position": [0.03, 2.27, 2.27],
+      "fact": "No crest bones have been found. Our model's crest is a guess based on its relative Dilophosaurus."
+    },
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [0, 1.85, 2.75],
+      "fact": "Its upper jaw had a kink near the front, like Dilophosaurus's."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.11, 1.82, 2.48],
+      "fact": "Several of its teeth were found with the skull pieces."
+    },
+    {
+      "id": "head",
+      "label": "Jaw",
+      "view": "life",
+      "position": [0, 2.18, 2.24],
+      "fact": "The back of its lower jaw had lumps and bumps, like Dilophosaurus's but smaller."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.34, 1.13, 0.49],
+      "fact": "It was a ground-dwelling hunter that walked on two legs."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.31, 0.09, 0.55],
+      "fact": "Some footprints hint that it could have grown up to 9 m long."
+    }
+  ],
+  "quiz": ["q-dracovenator-001", "q-dracovenator-002", "q-dracovenator-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/dracovenator-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/dracovenator.json), a simplified reconstruction. 5.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/dracovenator.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/dracovenator-call.mp3",
+      "description": "Deep, throaty roars and hisses.",
+      "credit": "dinoverse-dracovenator-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/dracovenator-footsteps.mp3",
+      "description": "Heavy, firm steps on two feet.",
+      "credit": "dinoverse-dracovenator-sounds"
+    }
+  }
+}

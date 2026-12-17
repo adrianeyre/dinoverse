@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 664 384" role="img" aria-label="Styracosaurus colouring page"><title>Styracosaurus colouring page</title>
+  <g fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M190 175 C140 180 90 195 45 222 C100 220 150 212 200 208 Z"/>
+  <path d="M240 215 L236 322 L262 322 L266 222 Z" fill="#ffffff"/>
+  <path d="M385 222 L388 322 L412 322 L410 226 Z" fill="#ffffff"/>
+  <path d="M210 200 C205 240 212 280 206 322 L246 322 C246 285 252 250 252 215 Z"/>
+  <path d="M180 188 C190 132 262 108 340 112 C400 116 440 140 445 186 C445 226 400 246 320 246 C250 246 185 232 180 188 Z"/>
+  <path d="M365 225 C370 255 366 290 368 322 L404 322 C402 290 406 255 401 225 Z"/>
+  <path d="M432 180 C428 140 448 112 476 104 C494 128 500 162 490 196 Z"/>
+  <path d="M450 165 C480 148 528 152 556 176 C574 190 584 208 580 224 C562 232 538 230 518 224 C488 216 456 202 450 165 Z"/>
+  <path d="M562 198 C582 202 596 214 594 232 C584 234 576 230 570 224 Z"/>
+  </g>
+  <g fill="#ffffff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M452 118 C440 90 428 66 412 44 C436 60 456 84 468 110 Z"/>
+  <path d="M466 106 C462 76 462 50 468 24 C478 50 482 78 480 106 Z"/>
+  <path d="M482 108 C490 82 502 60 518 42 C510 66 500 92 494 116 Z"/>
+  <path d="M494 132 C508 116 524 104 542 96 C530 112 516 128 500 144 Z"/>
+  <path d="M538 168 C556 140 578 116 606 96 C590 124 570 152 552 180 Z"/>
+  </g>
+  <circle cx="512" cy="176" r="6" fill="#000000"/>
+  <circle cx="514" cy="174" r="2" fill="#ffffff"/>
+</svg>

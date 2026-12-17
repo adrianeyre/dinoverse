@@ -1,0 +1,122 @@
+{
+  "id": "kentrosaurus",
+  "name": "Kentrosaurus",
+  "pronunciation": {
+    "text": "KEN-troh-SOR-us",
+    "audio": "audio/names/kentrosaurus.mp3"
+  },
+  "meaning": "Spiky lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 155,
+    "to": 150
+  },
+  "regions": ["Africa"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 4.5,
+    "heightM": 1.8,
+    "weightKg": 1100
+  },
+  "stats": {
+    "speedKph": 8,
+    "biteForce": 1,
+    "armour": 3
+  },
+  "facts": {
+    "easy": [
+      "Kentrosaurus was a smaller cousin of Stegosaurus that lived in Africa.",
+      "It had small plates on its neck and back, and long spikes further back and on its tail.",
+      "It was about 4.5 m long, about as long as a car.",
+      "It ate low-growing plants, nipping them off with a beak."
+    ],
+    "expert": [
+      "Its plates and spikes were osteoderms (bones that grow in the skin), probably arranged in two rows down its back.",
+      "A large spike on each shoulder is used in many modern reconstructions; older ones put it on the hips.",
+      "Computer studies suggest its tail could swing through a half circle, with the tip moving at up to 50 km/h.",
+      "Two kinds of femur (thigh bone), one stout and one slender, suggest sexual dimorphism (males and females were built differently)."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/kentrosaurus.svg",
+    "alt": "A drawing of Kentrosaurus standing side-on, a four-legged plant-eater with a small low head, short front legs, a row of small plates on its neck and back, long spikes on its hips and tail, and a long spike on each shoulder.",
+    "credit": "dinoverse-kentrosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/kentrosaurus.svg",
+    "alt": "A rounded footprint with three short, blunt toes, and a small hand print with stubby fingers in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/kentrosaurus-life.glb",
+      "lod": "models/kentrosaurus-life-lod.glb",
+      "print": "models/print/kentrosaurus-life.stl",
+      "credit": "dinoverse-kentrosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.92, 2],
+      "fact": "Its small, narrow head had a beak for nipping off low plants."
+    },
+    {
+      "id": "plates",
+      "label": "Plates",
+      "view": "life",
+      "position": [-0.07, 1.51, 0.88],
+      "fact": "Small, flat plates ran down its neck and front of its back, slowly turning into spikes further back."
+    },
+    {
+      "id": "spikes",
+      "label": "Shoulder spike",
+      "view": "life",
+      "position": [-0.41, 1, 0.22],
+      "fact": "A long spike stuck out from each shoulder. Some older models put it on the hips instead."
+    },
+    {
+      "id": "tail-spikes",
+      "label": "Tail spikes",
+      "view": "life",
+      "position": [-0.07, 1.51, -0.9],
+      "fact": "The longest spikes were on its tail. It could swing its tail fast to keep hunters away."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.35, 1.42, 0.1],
+      "fact": "Most of its weight sat near its hips, so it may have reared up on its back legs to reach higher plants."
+    }
+  ],
+  "quiz": ["q-kentrosaurus-001", "q-kentrosaurus-002", "q-kentrosaurus-003"],
+  "tags": ["stegosaur", "armoured", "popular"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/kentrosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/kentrosaurus.json), a simplified reconstruction. 4.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/kentrosaurus-call.mp3",
+      "description": "Low, grumbling snorts and huffs.",
+      "credit": "dinoverse-kentrosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/kentrosaurus-footsteps.mp3",
+      "description": "Slow, steady plods on four short legs.",
+      "credit": "dinoverse-kentrosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/kentrosaurus.webp"
+}

@@ -1,0 +1,122 @@
+{
+  "id": "dilong",
+  "name": "Dilong",
+  "pronunciation": {
+    "text": "DIE-long",
+    "audio": "audio/names/dilong.mp3"
+  },
+  "meaning": "Emperor dragon",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 127,
+    "to": 125
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 1.6,
+    "heightM": 0.7,
+    "weightKg": 10
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Dilong was a small, feathered meat-eater from China, about 1.6 m long.",
+      "Its name means \"emperor dragon\" in Chinese.",
+      "It was an early relative of T. rex, but much smaller: about 10 kg.",
+      "It had fluffy, hair-like feathers that probably kept it warm."
+    ],
+    "expert": [
+      "It was the first tyrannosaur found with direct evidence of feathers (protofeathers).",
+      "Two low ridges along its snout met to form a Y-shaped crest.",
+      "Brain scans suggest it had good balance, but a weaker sense of smell than T. rex.",
+      "Scientists still argue about where it sits on the family tree. Many studies place it among the early tyrannosauroids."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/dilong.svg",
+    "alt": "A drawing of Dilong standing side-on on two legs, a small, feathered meat-eater with a low crest along its snout, long three-fingered arms and a long tail.",
+    "credit": "dinoverse-dilong-image"
+  },
+  "footprint": {
+    "file": "images/footprints/dilong.svg",
+    "alt": "A small, slender footprint with three narrow toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/dilong-life.glb",
+      "lod": "models/dilong-life-lod.glb",
+      "print": "models/print/dilong-life.stl",
+      "credit": "dinoverse-dilong-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Crest",
+      "view": "life",
+      "position": [0, 0.72, 0.66],
+      "fact": "Two low ridges along its snout joined to make a Y-shaped crest."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.71, 0.68],
+      "fact": "The shape of its brain suggests it had good balance and was nimble."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.02, 0.61, 0.74],
+      "fact": "Its front teeth were closely packed and D-shaped, good for gripping prey."
+    },
+    {
+      "id": "hands",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.06, 0.26, 0.47],
+      "fact": "Its long hands had three fingers for grabbing food."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.03, 0.43, -0.3],
+      "fact": "Fluffy protofeathers were found near its jaw and its tail."
+    }
+  ],
+  "quiz": ["q-dilong-001", "q-dilong-002", "q-dilong-003"],
+  "tags": ["theropod", "feathered", "crested"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/dilong-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/dilong.json), a simplified reconstruction. 1.6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/dilong.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/dilong-call.mp3",
+      "description": "Sharp chirps and short hisses.",
+      "credit": "dinoverse-dilong-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/dilong-footsteps.mp3",
+      "description": "Quick, light steps on two feet.",
+      "credit": "dinoverse-dilong-sounds"
+    }
+  }
+}

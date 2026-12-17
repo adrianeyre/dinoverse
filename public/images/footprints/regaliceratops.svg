@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A rounded footprint with four short, blunt toes in a fan and a broad heel">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="158" rx="58" ry="44"/>
+    <ellipse cx="38" cy="104" rx="16" ry="26" transform="rotate(-35 38 104)"/>
+    <ellipse cx="76" cy="80" rx="17" ry="28" transform="rotate(-12 76 80)"/>
+    <ellipse cx="124" cy="80" rx="17" ry="28" transform="rotate(12 124 80)"/>
+    <ellipse cx="162" cy="104" rx="16" ry="26" transform="rotate(35 162 104)"/>
+  </g>
+</svg>

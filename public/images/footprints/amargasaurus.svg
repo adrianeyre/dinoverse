@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A big oval footprint with three short claw marks at the front, and a small horseshoe-shaped hand print in front of it">
+  <g fill="#6b4f2e">
+    <path d="M100 22 C124 22 136 32 136 44 C136 52 128 54 120 48 C114 44 106 42 100 42 C94 42 86 44 80 48 C72 54 64 52 64 44 C64 32 76 22 100 22 Z"/>
+    <ellipse cx="100" cy="146" rx="52" ry="64"/>
+    <path d="M60 104 L42 82 L70 96 Z"/>
+    <path d="M76 90 L66 62 L88 84 Z"/>
+    <path d="M96 84 L94 54 L108 82 Z"/>
+  </g>
+</svg>

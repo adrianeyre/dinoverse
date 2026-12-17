@@ -1,0 +1,122 @@
+{
+  "id": "pampadromaeus",
+  "name": "Pampadromaeus",
+  "pronunciation": {
+    "text": "PAM-pah-DROH-mee-us",
+    "audio": "audio/names/pampadromaeus.mp3"
+  },
+  "meaning": "Plains runner",
+  "group": "dinosaur",
+  "diet": "omnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 233,
+    "to": 228
+  },
+  "regions": ["South America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 1.2,
+    "heightM": 0.6,
+    "weightKg": 5
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Pampadromaeus was a small dinosaur that walked on two legs, from southern Brazil.",
+      "Its name means \"plains runner\". \"Pampa\" is a word for a wide, flat plain.",
+      "Its long lower legs show it was a good runner.",
+      "It had about 88 teeth."
+    ],
+    "expert": [
+      "It is an early sauropodomorph, a relative of the later long-necked giants, but scientists say this placing is not certain.",
+      "It mixed old and new features. A gap at the front of its upper jaw is also seen in meat-eating theropods.",
+      "Its teeth were long, leaf-shaped, slightly curved and coarsely saw-edged.",
+      "Scans showed its bones had no air spaces. Air-filled bones seem to have evolved separately in different groups."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/pampadromaeus.svg",
+    "alt": "A drawing of Pampadromaeus standing side-on on two long legs, a small dinosaur with a large head, a slim neck, short arms and a long tail.",
+    "credit": "dinoverse-pampadromaeus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/pampadromaeus.svg",
+    "alt": "A small, slender footprint with three narrow toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/pampadromaeus-life.glb",
+      "lod": "models/pampadromaeus-life-lod.glb",
+      "print": "models/print/pampadromaeus-life.stl",
+      "credit": "dinoverse-pampadromaeus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.56, 0.52],
+      "fact": "Its skull was large for its body, an old-fashioned feature."
+    },
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [0, 0.5, 0.6],
+      "fact": "The front of its upper jaw pointed down, leaving a gap like a meat-eater's."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.02, 0.5, 0.56],
+      "fact": "Its long, leaf-shaped teeth were slightly curved and saw-edged."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.05, 0.42, 0.01],
+      "fact": "Only two backbones joined its hips, fewer than in later dinosaurs."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.07, 0.29, 0.07],
+      "fact": "Its shin was much longer than its thigh, so it was a good runner."
+    }
+  ],
+  "quiz": ["q-pampadromaeus-001", "q-pampadromaeus-002", "q-pampadromaeus-003"],
+  "tags": ["sauropodomorph", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/pampadromaeus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/pampadromaeus.json), a simplified reconstruction. 1.2 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/pampadromaeus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/pampadromaeus-call.mp3",
+      "description": "High chirps and short trills.",
+      "credit": "dinoverse-pampadromaeus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/pampadromaeus-footsteps.mp3",
+      "description": "Light, fast steps on two feet.",
+      "credit": "dinoverse-pampadromaeus-sounds"
+    }
+  }
+}

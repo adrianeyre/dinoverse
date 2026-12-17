@@ -1,0 +1,129 @@
+{
+  "id": "anchiornis",
+  "name": "Anchiornis",
+  "pronunciation": {
+    "text": "an-kee-OR-nis",
+    "audio": "audio/names/anchiornis.mp3"
+  },
+  "meaning": "Near bird",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 161,
+    "to": 159
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 0.6,
+    "heightM": 0.3,
+    "weightKg": 0.7
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 0,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Anchiornis was a feathered dinosaur about the size of a crow.",
+      "It had feathery wings on its arms and long feathers on its legs, almost like four wings.",
+      "Scientists have worked out its colours: mostly black and grey, with white wings tipped in black.",
+      "One fossil shows a crest of red-brown feathers on its head and speckles on its face."
+    ],
+    "expert": [
+      "Melanosomes (tiny pigment packets in feathers) let scientists map its colours, the first time this was done for almost a whole Mesozoic dinosaur.",
+      "It brought up gastric pellets (balls of bones and scales it could not digest), which contain lizard bones and fish scales.",
+      "Its rounded wings and symmetrical feathers suggest it could not truly fly; at most it may have glided, or flapped to help it run and leap.",
+      "It is a paravian (a member of the group that includes birds and their closest dinosaur relatives), probably a cousin of early birds rather than a direct ancestor."
+    ]
+  },
+  "confidence": {
+    "colour": "likely",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/anchiornis.svg",
+    "alt": "A drawing of Anchiornis standing side-on, a crow-sized feathered dinosaur with a small head and crest, long feathered wings, long feathered legs and feet, and a long feathered tail.",
+    "credit": "dinoverse-anchiornis-image"
+  },
+  "footprint": {
+    "file": "images/footprints/anchiornis.svg",
+    "alt": "A tiny, delicate footprint with three thin toes and a little back toe.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/anchiornis-life.glb",
+      "lod": "models/anchiornis-life-lod.glb",
+      "print": "models/print/anchiornis-life.stl",
+      "credit": "dinoverse-anchiornis-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Head feathers",
+      "view": "life",
+      "position": [0, 0.29, 0.24],
+      "fact": "Long feathers on its head formed a crest. One fossil shows they were red-brown."
+    },
+    {
+      "id": "wings",
+      "label": "Wings",
+      "view": "life",
+      "position": [-0.03, 0.08, 0.12],
+      "fact": "Its white wing feathers had black tips, and darker spots made rows across the wing."
+    },
+    {
+      "id": "leg",
+      "label": "Leg wings",
+      "view": "life",
+      "position": [-0.03, 0.14, 0.09],
+      "fact": "Long feathers on its legs made 'back wings', probably more for showing off than flying."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.03, 0.01, 0.09],
+      "fact": "Even its feet were covered in short feathers, and its toes were black."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.01, 0.23, 0.28],
+      "fact": "Many small, curved teeth helped it eat lizards and fish."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.01, 0.17, -0.09],
+      "fact": "Its long, bony tail had feathers along it, unlike the short tail of birds today."
+    }
+  ],
+  "quiz": ["q-anchiornis-001", "q-anchiornis-002", "q-anchiornis-003"],
+  "tags": ["theropod", "feathered"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/anchiornis-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/anchiornis.json), a simplified reconstruction. 0.6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/anchiornis-call.mp3",
+      "description": "Bright, scratchy chirps and trills, like a songbird.",
+      "credit": "dinoverse-anchiornis-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/anchiornis-footsteps.mp3",
+      "description": "Tiny, quick hops and taps.",
+      "credit": "dinoverse-anchiornis-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/anchiornis.webp"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "sauropelta",
+  "name": "Sauropelta",
+  "length": 5.0,
+  "plan": "quad",
+  "foot": "quad",
+  "call": "grunt",
+  "body": {
+    "hip": 1.6,
+    "shoulder": 1.45,
+    "torso": 3.2,
+    "bulk": 1.25,
+    "depth": 0.78,
+    "back_arch": 0.3,
+    "neck": 0.8,
+    "neck_angle": 5,
+    "neck_r": 0.42,
+    "head": 0.95,
+    "head_h": 0.42,
+    "head_w": 0.48,
+    "snout": 0.7,
+    "head_tilt": -15,
+    "tail": 4.2,
+    "tail_r": 0.45,
+    "tail_droop": 0.35,
+    "leg_r": 0.33,
+    "arm_r": 0.29,
+    "feet": "column",
+    "toes": 3,
+    "front_toes": 3,
+    "splay": 0.1
+  },
+  "extras": [
+    {
+      "kind": "osteoderms",
+      "z0": 2.7,
+      "z1": -3.6,
+      "rows": [0, 25, 50, 75],
+      "n": 15,
+      "h": 0.1,
+      "r": 0.1,
+      "spiky": false,
+      "grow": 0
+    },
+    {
+      "kind": "spikes",
+      "anchor": "spikes",
+      "list": [
+        {
+          "at": [0.4, 1.6, 3.5],
+          "dir": [1, 0.5, 0.3],
+          "len": 0.6,
+          "r": 0.09
+        },
+        {
+          "at": [0.4, 1.75, 3.9],
+          "dir": [0.8, 0.8, 0.2],
+          "len": 0.5,
+          "r": 0.08
+        }
+      ]
+    }
+  ],
+  "colours": {
+    "back": "#4d5631",
+    "side": "#7d8550",
+    "belly": "#d8d2a6",
+    "mottle": 0.28,
+    "armour": "#2f361c",
+    "horn": "#d8cbb0",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84
+  }
+}

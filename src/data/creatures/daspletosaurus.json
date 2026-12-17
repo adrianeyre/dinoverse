@@ -1,0 +1,129 @@
+{
+  "id": "daspletosaurus",
+  "name": "Daspletosaurus",
+  "pronunciation": {
+    "text": "dass-PLEE-toh-SOR-us",
+    "audio": "audio/names/daspletosaurus.mp3"
+  },
+  "meaning": "Frightful lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 77,
+    "to": 74
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 9,
+    "heightM": 3.8,
+    "weightKg": 2500
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 4,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Daspletosaurus was a big, heavy relative of T. rex from Canada and the USA.",
+      "Its name means \"frightful lizard\".",
+      "Its huge head was over 1 m long, with about 72 long teeth.",
+      "It had short arms with two fingers on each hand."
+    ],
+    "expert": [
+      "Its arms were the longest for its body size of any tyrannosaurid.",
+      "Bite marks on one skull show it fought with other tyrannosaurs, perhaps over food or territory.",
+      "Studies of Daspletosaurus horneri suggest a very sensitive face, perhaps covered in large, flat scales.",
+      "Some scientists think it may be a direct ancestor of Tyrannosaurus, but others disagree."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/daspletosaurus.svg",
+    "alt": "A drawing of Daspletosaurus standing side-on on two strong legs, a heavy meat-eater with a huge, deep head, small horn-like bumps in front of its eyes, tiny two-fingered arms and a long, thick tail.",
+    "credit": "dinoverse-daspletosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/daspletosaurus.svg",
+    "alt": "A large footprint with three thick toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/daspletosaurus-life.glb",
+      "lod": "models/daspletosaurus-life-lod.glb",
+      "print": "models/print/daspletosaurus-life.stl",
+      "credit": "dinoverse-daspletosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 3.69, 3.52],
+      "fact": "Its massive skull was over 1 m long."
+    },
+    {
+      "id": "eye-ridges",
+      "label": "Eye ridges",
+      "view": "life",
+      "position": [-0.27, 3.8, 3.14],
+      "fact": "It had rough ridges and bumps around its eyes."
+    },
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [0, 2.88, 4.49],
+      "fact": "Its snout may have been very sensitive to touch."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.24, 2.79, 3.97],
+      "fact": "It had about 72 long, strong teeth."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.49, 1.96, 1.8],
+      "fact": "Its two-fingered arms were longer, for its size, than any other tyrannosaurid's."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.29, 2.37, -1.89],
+      "fact": "Its heavy tail balanced its big head."
+    }
+  ],
+  "quiz": ["q-daspletosaurus-001", "q-daspletosaurus-002", "q-daspletosaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/daspletosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/daspletosaurus.json), a simplified reconstruction. 9 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/daspletosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/daspletosaurus-call.mp3",
+      "description": "Deep, booming roars.",
+      "credit": "dinoverse-daspletosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/daspletosaurus-footsteps.mp3",
+      "description": "Heavy, thudding steps on two big feet.",
+      "credit": "dinoverse-daspletosaurus-sounds"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "id": "shield",
+    "name": "Shield volcano",
+    "shortName": "shield volcano",
+    "easy": "A shield volcano is wide and gently sloping, like a giant warrior's shield lying on the ground. Its runny lava flows a long way before it cools.",
+    "expert": "Shield volcanoes are built from thousands of runny basalt lava flows that spread a long way before they cool, so their slopes are broad and gentle. Mauna Loa in Hawaiʻi is the largest active volcano on Earth.",
+    "example": { "name": "Mauna Loa", "place": "Hawaiʻi, USA" },
+    "defaults": {
+      "height": 30,
+      "slope": 15,
+      "craterSize": 25,
+      "vents": 2,
+      "rock": "basalt",
+      "lavaColour": "orange",
+      "runny": 90,
+      "amount": 70,
+      "eruption": "ooze"
+    }
+  },
+  {
+    "id": "stratovolcano",
+    "name": "Stratovolcano",
+    "shortName": "stratovolcano",
+    "easy": "A stratovolcano is tall and steep, built up from layers of lava and ash. Its eruptions can be very explosive.",
+    "expert": "Stratovolcanoes, or composite volcanoes, are built from layer upon layer of sticky lava, ash and rock. Sticky lava traps gas, so their eruptions can be explosive. Mount Fuji in Japan is a famous one.",
+    "example": { "name": "Mount Fuji", "place": "Japan" },
+    "defaults": {
+      "height": 85,
+      "slope": 70,
+      "craterSize": 20,
+      "vents": 1,
+      "rock": "ash",
+      "lavaColour": "orange",
+      "runny": 35,
+      "amount": 45,
+      "eruption": "explosive"
+    }
+  },
+  {
+    "id": "cinder-cone",
+    "name": "Cinder cone",
+    "shortName": "cinder cone",
+    "easy": "A cinder cone is a small, steep hill made of bits of lava that shot into the air, cooled and fell around the hole in the middle.",
+    "expert": "Cinder cones are the most common kind of volcano. Gassy blobs of lava are thrown into the air, cool into cinders and pile up around a single vent, making a steep cone with a bowl-shaped crater. Parícutin in Mexico grew out of a farmer's cornfield in 1943.",
+    "example": { "name": "Parícutin", "place": "Mexico" },
+    "defaults": {
+      "height": 35,
+      "slope": 80,
+      "craterSize": 55,
+      "vents": 1,
+      "rock": "red",
+      "lavaColour": "red",
+      "runny": 50,
+      "amount": 40,
+      "eruption": "fountain"
+    }
+  },
+  {
+    "id": "caldera",
+    "name": "Caldera",
+    "shortName": "caldera",
+    "easy": "A caldera is a huge hollow. It is left behind when a volcano empties out underneath and the top falls in.",
+    "expert": "A caldera forms when an eruption empties the magma chamber under a volcano and the ground above collapses, leaving a giant basin that can be many kilometres wide. Crater Lake in Oregon fills a caldera made about 7,700 years ago, when Mount Mazama collapsed.",
+    "example": { "name": "Crater Lake", "place": "Oregon, USA" },
+    "defaults": {
+      "height": 45,
+      "slope": 50,
+      "craterSize": 95,
+      "vents": 2,
+      "rock": "ash",
+      "lavaColour": "orange",
+      "runny": 55,
+      "amount": 40,
+      "eruption": "ooze"
+    }
+  },
+  {
+    "id": "lava-dome",
+    "name": "Lava dome",
+    "shortName": "lava dome",
+    "easy": "A lava dome is a round lump of lava so thick and sticky that it piles up over the hole instead of flowing away.",
+    "expert": "Lava domes form when very sticky (viscous) lava oozes out and piles up around the vent because it is too thick to flow far. A lava dome grew inside the crater of Mount St Helens after its huge eruption in 1980.",
+    "example": { "name": "Mount St Helens", "place": "Washington, USA" },
+    "defaults": {
+      "height": 40,
+      "slope": 85,
+      "craterSize": 0,
+      "vents": 1,
+      "rock": "basalt",
+      "lavaColour": "red",
+      "runny": 5,
+      "amount": 25,
+      "eruption": "ooze"
+    }
+  },
+  {
+    "id": "fissure",
+    "name": "Fissure volcano",
+    "shortName": "fissure volcano",
+    "easy": "A fissure volcano is a long crack in the ground. Lava pours out all along the crack, like a curtain of fire.",
+    "expert": "In a fissure eruption, lava comes out of a long crack instead of one central vent, often as a 'curtain of fire'. Iceland's Laki fissure, more than 25 km long, erupted in 1783 and 1784 and changed the weather across Europe.",
+    "example": { "name": "Laki", "place": "Iceland" },
+    "defaults": {
+      "height": 15,
+      "slope": 25,
+      "craterSize": 10,
+      "vents": 4,
+      "rock": "basalt",
+      "lavaColour": "yellow",
+      "runny": 85,
+      "amount": 85,
+      "eruption": "fountain"
+    }
+  }
+]

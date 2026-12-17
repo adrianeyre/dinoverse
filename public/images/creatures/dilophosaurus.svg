@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Dilophosaurus, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="250" ry="14" fill="#d9c9a3"/>
+  <!-- far crest -->
+  <path d="M500 112 C506 78 540 70 566 96 L560 104 C544 88 520 92 512 114 Z" fill="#c8a24a" stroke="#6b5222" stroke-width="2" stroke-linejoin="round"/>
+  <g fill="#5a6b45" stroke="#2f3a24" stroke-width="3" stroke-linejoin="round">
+    <!-- very long, slim tail -->
+    <path d="M262 178 C200 172 130 166 30 150 C96 178 176 202 262 216 Z"/>
+    <!-- far leg -->
+    <path d="M300 206 C312 240 304 272 318 320 L346 322 C340 298 340 270 332 250 C342 232 340 210 330 200 Z" fill="#4b5a39"/>
+    <!-- slim body -->
+    <path d="M250 178 C276 150 350 146 406 160 C432 168 436 200 414 218 C380 238 304 236 266 220 C248 208 242 190 250 178 Z"/>
+    <!-- near leg -->
+    <path d="M326 214 C340 246 332 280 344 322 L372 322 C364 294 368 262 362 230 Z"/>
+    <!-- long neck and narrow head -->
+    <path d="M396 164 C418 140 440 120 470 112 C500 106 548 108 584 122 C594 128 592 138 582 140 L524 146 C506 158 478 170 446 186 Z"/>
+    <!-- lower jaw -->
+    <path d="M514 146 L580 141 C580 152 566 160 546 160 C530 160 518 155 514 146 Z"/>
+    <!-- arm with clawed hand -->
+    <path d="M420 194 C440 198 456 212 458 230 L450 232 C446 218 436 208 418 204 Z" stroke-width="2"/>
+  </g>
+  <!-- near crest -->
+  <path d="M492 116 C496 80 532 70 560 98 L552 106 C536 90 512 94 504 118 Z" fill="#e0b85a" stroke="#6b5222" stroke-width="2" stroke-linejoin="round"/>
+  <!-- claws -->
+  <g fill="none" stroke="#2f3a24" stroke-width="2.5" stroke-linecap="round">
+    <path d="M450 232 q2 8 -4 12 M455 231 q4 7 0 12 M459 228 q6 5 4 11"/>
+  </g>
+  <!-- dark stripes -->
+  <g fill="none" stroke="#3e4a2e" stroke-width="4" stroke-linecap="round">
+    <path d="M300 156 l-6 20 M330 152 l-4 20 M360 152 l-2 20 M210 172 l-5 14 M170 168 l-4 12"/>
+  </g>
+  <!-- teeth, with the notch gap near the snout tip -->
+  <g fill="#fff8e6">
+    <path d="M526 146 l3 7 l3 -7 z"/><path d="M538 145 l3 7 l3 -7 z"/><path d="M550 144 l3 7 l3 -7 z"/><path d="M572 142 l3 6 l3 -6 z"/>
+  </g>
+  <circle cx="520" cy="122" r="5" fill="#1b1b1b"/>
+  <circle cx="521" cy="120" r="1.6" fill="#ffffff"/>
+</svg>

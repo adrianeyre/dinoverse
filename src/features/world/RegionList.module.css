@@ -1,0 +1,118 @@
+/* The continents beside the map: one full-width row each, keyed to the map by a colour swatch. */
+.list {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Wide screens: the rows share the map's height evenly, so the list ends where the map does. */
+@media (min-width: 52rem) {
+  .list {
+    grid-auto-rows: 1fr;
+  }
+
+  .list > li {
+    display: flex;
+  }
+
+  .item {
+    height: 100%;
+  }
+}
+
+/* Narrow screens: the list sits under the map, two or more to a row. */
+@media (max-width: 51.99rem) {
+  .list {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 10.5rem), 1fr));
+  }
+}
+
+.item {
+  justify-content: flex-start;
+  width: 100%;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  line-height: 1.2;
+  text-align: start;
+  box-shadow: var(--shadow-card);
+  transition:
+    background-color var(--motion-fast) var(--motion-ease),
+    border-color var(--motion-fast) var(--motion-ease);
+}
+
+/* Pointed at here or on the map: the same warm fill as a hovered card, and a darker edge. */
+.item:hover,
+.item[data-highlighted='true'] {
+  background: var(--color-surface-alt);
+  border-color: var(--color-text);
+}
+
+/* Chosen: fern, like every other selected thing. Blue is only ever the focus ring. */
+.item[aria-pressed='true'] {
+  border-color: var(--color-primary-strong);
+  background: var(--color-primary-soft);
+  box-shadow: var(--ring-selected);
+}
+
+.empty {
+  border-style: dashed;
+}
+
+/* The continent's colour on the map, with an edge so pale ones (Antarctica) still show. */
+.swatch {
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  border: 2px solid rgb(61 51 35 / 55%);
+  border-radius: var(--radius-sm);
+}
+
+.icon {
+  display: inline-flex;
+  flex: none;
+  color: var(--color-text);
+}
+
+.name {
+  flex: 1;
+  min-width: 0;
+}
+
+.count {
+  flex: none;
+  min-width: 1.75rem;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-weight: var(--font-weight-heavy);
+  line-height: 1.6rem;
+  text-align: center;
+}
+
+.empty .count {
+  background: var(--color-surface-alt);
+  color: var(--color-text);
+}
+
+/* High contrast: the swatches mean nothing on the plain dark map, so the edge carries the state. */
+:global(:root[data-contrast='high']) .swatch {
+  display: none;
+}
+
+:global(:root[data-contrast='high']) .item[data-highlighted='true'] {
+  border-color: var(--color-focus);
+}
+
+@media (forced-colors: active) {
+  .swatch {
+    forced-color-adjust: none;
+  }
+}

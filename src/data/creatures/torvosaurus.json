@@ -1,0 +1,122 @@
+{
+  "id": "torvosaurus",
+  "name": "Torvosaurus",
+  "pronunciation": {
+    "text": "TOR-voh-SOR-us",
+    "audio": "audio/names/torvosaurus.mp3"
+  },
+  "meaning": "Savage lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 165,
+    "to": 148
+  },
+  "regions": ["North America", "Europe"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 10,
+    "heightM": 4.1,
+    "weightKg": 3000
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 3,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Torvosaurus was one of the biggest meat-eaters of the Jurassic, about 10 m long.",
+      "It had a long, narrow snout full of big teeth.",
+      "One kind of Torvosaurus is named after James Gurney, who created the Dinotopia books.",
+      "Fossil eggs with tiny unhatched babies inside, thought to be Torvosaurus, were found in Portugal."
+    ],
+    "expert": [
+      "It was a megalosaurid (in the same family as Megalosaurus, the first dinosaur ever named).",
+      "Its teeth were huge: crowns (the part above the gum) about 10 cm tall in American fossils and up to 15 cm in fossils from Portugal.",
+      "Its lower body suited slowly stalking prey along rivers and through forests, unlike long-legged Allosaurus of the open plains.",
+      "The most complete skeleton, nicknamed \"Elvis\", was found in Colorado in 2012, but only about 55% of it is known."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/torvosaurus.svg",
+    "alt": "A drawing of Torvosaurus standing side-on, a huge two-legged meat-eater with a long, narrow head, a kinked snout, short strong arms, powerful legs and a long, thick tail.",
+    "credit": "dinoverse-torvosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/torvosaurus.svg",
+    "alt": "A very large footprint with three thick, short toes and sharp claw marks.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/torvosaurus-life.glb",
+      "lod": "models/torvosaurus-life-lod.glb",
+      "print": "models/print/torvosaurus-life.stl",
+      "credit": "dinoverse-torvosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [0, 3.17, 5],
+      "fact": "Its long, narrow snout had a kink just above its big nostrils."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.26, 3.08, 4.41],
+      "fact": "Its biggest teeth were about as long as a grown-up's finger."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.53, 2.07, 1.92],
+      "fact": "Its arms were short but very strong."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.66, 0.16, 0.76],
+      "fact": "Its toes were short and stout compared with other big meat-eaters."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.31, 2.61, -2.11],
+      "fact": "Tall spines on its tail bones made the base of its tail stiff and strong."
+    }
+  ],
+  "quiz": ["q-torvosaurus-001", "q-torvosaurus-002", "q-torvosaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/torvosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/torvosaurus.json), a simplified reconstruction. 10 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/torvosaurus-call.mp3",
+      "description": "A deep, crackling roar followed by low rumbles.",
+      "credit": "dinoverse-torvosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/torvosaurus-footsteps.mp3",
+      "description": "Heavy, slow, pounding steps on two big feet.",
+      "credit": "dinoverse-torvosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/torvosaurus.webp"
+}

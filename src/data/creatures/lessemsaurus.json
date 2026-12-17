@@ -1,0 +1,122 @@
+{
+  "id": "lessemsaurus",
+  "name": "Lessemsaurus",
+  "pronunciation": {
+    "text": "LESS-em-SOR-us",
+    "audio": "audio/names/lessemsaurus.mp3"
+  },
+  "meaning": "Named after Don Lessem, a writer of dinosaur books",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 214,
+    "to": 210
+  },
+  "regions": ["South America"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 10,
+    "heightM": 3.5,
+    "weightKg": 7000
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Lessemsaurus was one of the first giant dinosaurs, about 10 m long.",
+      "It weighed as much as an elephant, or more.",
+      "It was a plant-eater with a long neck that walked on four legs.",
+      "It is named after Don Lessem, who writes books about dinosaurs."
+    ],
+    "expert": [
+      "It shows that dinosaurs became giants more than 30 million years before the famous Jurassic sauropods like Brachiosaurus.",
+      "It gives its name to the Lessemsauridae, a family of early giants that includes Ingentia from Argentina and Antetonitrus from South Africa.",
+      "Unlike later sauropods with straight, pillar-like legs, it stood with its legs bent and its elbows turned slightly out.",
+      "Its bones show it grew in seasonal spurts of very fast growth, and its neck bones were full of air spaces, part of a bird-like breathing system."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/lessemsaurus.svg",
+    "alt": "A drawing of Lessemsaurus standing side-on on four bent, sturdy legs, a huge plant-eater with a long neck, a small head, a deep body and a long tail.",
+    "credit": "dinoverse-lessemsaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/lessemsaurus.svg",
+    "alt": "A big, rounded footprint with short, blunt toe marks, and a smaller hand print in front.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/lessemsaurus-life.glb",
+      "lod": "models/lessemsaurus-life-lod.glb",
+      "print": "models/print/lessemsaurus-life.stl",
+      "credit": "dinoverse-lessemsaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.31, 2.62, 3.09],
+      "fact": "Its neck bones were short and tall, and full of air spaces that made them lighter."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [0.03, 3.38, 0.57],
+      "fact": "Its back and neck had air sacs, like a bird's, helping it breathe."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.85, 1.49, 1.74],
+      "fact": "Its front legs were bent, with the elbows turned slightly out."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.91, 1.59, -0.2],
+      "fact": "Its back legs were crouched, not straight like a later sauropod's."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.28, 2.07, -2.43],
+      "fact": "A long tail balanced its long neck."
+    }
+  ],
+  "quiz": ["q-lessemsaurus-001", "q-lessemsaurus-002", "q-lessemsaurus-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/lessemsaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/lessemsaurus.json), a simplified reconstruction. 10 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/lessemsaurus-call.mp3",
+      "description": "A long, deep, booming rumble.",
+      "credit": "dinoverse-lessemsaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/lessemsaurus-footsteps.mp3",
+      "description": "Very slow, very heavy thuds.",
+      "credit": "dinoverse-lessemsaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/lessemsaurus.webp"
+}

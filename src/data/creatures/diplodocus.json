@@ -1,0 +1,143 @@
+{
+  "id": "diplodocus",
+  "name": "Diplodocus",
+  "pronunciation": {
+    "text": "DIP-low-DOCK-us",
+    "audio": "audio/names/diplodocus.mp3"
+  },
+  "meaning": "Double beam",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 152,
+    "to": 145
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 26,
+    "heightM": 4.5,
+    "weightKg": 15000
+  },
+  "stats": {
+    "speedKph": 5,
+    "biteForce": 1,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Diplodocus was longer than two buses parked end to end.",
+      "Its tail was longer than the rest of its body.",
+      "It ate plants. Its teeth were thin pegs, lined up like a comb.",
+      "It lived in the Jurassic, millions of years before T. rex."
+    ],
+    "expert": [
+      "Its name means \"double beam\". It comes from bones under its tail that have two prongs, a bit like an upside-down V.",
+      "Its tail had about 80 bones and ended in a long, thin whip. Some scientists think it could crack it like a whip.",
+      "Scientists now think it usually held its long neck fairly level, not straight up like a giraffe.",
+      "Copies of a skeleton nicknamed Dippy were sent to museums around the world. One stood in London's Natural History Museum for more than 100 years."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/diplodocus.svg",
+    "alt": "A drawing of Diplodocus standing side-on, with a small head, a very long neck and an even longer, whip-like tail.",
+    "credit": "dinoverse-diplodocus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/diplodocus.svg",
+    "alt": "A huge oval footprint with three claw marks along one side, and a small horseshoe-shaped hand print in front of it. It was made by an animal that walked on four big legs.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/diplodocus-life.glb",
+      "lod": "models/diplodocus-life-lod.glb",
+      "print": "models/print/diplodocus-life.stl",
+      "credit": "alejandrorg25-diplodocus-low"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.03, 5.7, 12.89],
+      "fact": "Its peg-like teeth were only at the front of its mouth. They wore down fast, so a new tooth grew in about once a month."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [0.73, 5.12, 8.05],
+      "fact": "Its long neck had at least 15 bones. It used it to reach plants high and low, and to drink water."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [1.69, 1.88, 1.67],
+      "fact": "Four thick, pillar-like legs held up a body as heavy as two elephants."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [0.02, 5, -8.06],
+      "fact": "More than half of Diplodocus was tail! It got thinner and thinner until it ended like a whip."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0.57, 6.24, 12.37],
+      "fact": "Its head was tiny compared with its body: only about 60 centimetres long."
+    },
+    {
+      "id": "belly",
+      "label": "Belly",
+      "view": "life",
+      "position": [1.88, 3.78, 0.17],
+      "fact": "Its huge gut probably worked like a giant compost heap, where tiny microbes helped break down tough plants."
+    },
+    {
+      "id": "back-legs",
+      "label": "Back legs",
+      "view": "life",
+      "position": [1.59, 1.92, -2.22],
+      "fact": "Its back legs were longer than its front legs, so its hips were the highest part of its body."
+    },
+    {
+      "id": "thumb-claws",
+      "label": "Thumb claws",
+      "view": "life",
+      "position": [1.69, 0.6, 1.31],
+      "fact": "Each front foot had one big claw, on the thumb."
+    }
+  ],
+  "quiz": ["q-diplo-001", "q-diplo-002", "q-diplo-003"],
+  "tags": ["popular", "sauropod", "hero"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/diplodocus-life-ar.glb"
+    },
+    "notes": "Life: AlejandroRG25's diplodocus_low (CC BY 4.0), neck lowered towards the level posture, smoothed. 26 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/diplodocus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/diplodocus-call.mp3",
+      "description": "A low, wobbling hum, like a big drum humming to itself.",
+      "credit": "dinoverse-diplodocus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/diplodocus-footsteps.mp3",
+      "description": "Very heavy, slow steps on four huge feet: boom-boom, boom-boom.",
+      "credit": "dinoverse-diplodocus-sounds"
+    }
+  }
+}

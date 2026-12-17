@@ -1,0 +1,122 @@
+{
+  "id": "herrerasaurus",
+  "name": "Herrerasaurus",
+  "pronunciation": {
+    "text": "herr-AIR-ah-SOR-us",
+    "audio": "audio/names/herrerasaurus.mp3"
+  },
+  "meaning": "Named after Victorino Herrera, who found it",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 231,
+    "to": 228
+  },
+  "regions": ["South America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 4.5,
+    "heightM": 1.8,
+    "weightKg": 200
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Herrerasaurus was one of the very first big meat-eating dinosaurs.",
+      "It is named after Victorino Herrera, a goat farmer who spotted its bones in Argentina.",
+      "It ran on two strong legs and grabbed food with clawed hands.",
+      "It lived about 230 million years ago, near the start of the age of dinosaurs."
+    ],
+    "expert": [
+      "Its lower jaw had a flexible joint in the middle that could slide back and forth, giving it a grasping bite.",
+      "Its long, narrow skull was up to 56 cm long and held large, serrated (saw-edged) teeth.",
+      "It was the most common meat-eater in the Ischigualasto Formation (a famous rock layer in Argentina), where dinosaurs made up only a small share of the animals.",
+      "Scientists still debate whether it was an early theropod (the meat-eating dinosaur group) or a cousin of both theropods and long-necked sauropodomorphs."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/herrerasaurus.svg",
+    "alt": "A drawing of Herrerasaurus standing side-on on two strong legs, with a long, narrow head, short arms with clawed hands and a long tail held out straight.",
+    "credit": "dinoverse-herrerasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/herrerasaurus.svg",
+    "alt": "A narrow footprint with three long, clawed toes; the middle toe is the longest.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/herrerasaurus-life.glb",
+      "lod": "models/herrerasaurus-life-lod.glb",
+      "print": "models/print/herrerasaurus-life.stl",
+      "credit": "dinoverse-herrerasaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.79, 1.82],
+      "fact": "Its head was long and narrow, up to 56 cm long."
+    },
+    {
+      "id": "mouth",
+      "label": "Jaws",
+      "view": "life",
+      "position": [-0.09, 1.48, 2.03],
+      "fact": "Its lower jaw could slide back and forth in the middle, to help grip its food."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.2, 0.67, 1.26],
+      "fact": "Three long fingers had sharp, curved claws for grabbing. The other two were tiny stubs."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.29, 0.92, 0.39],
+      "fact": "Its strong back legs and long feet suggest it was a fast runner."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.13, 1.16, -0.89],
+      "fact": "Part of its tail was stiff, which may have helped it balance when running."
+    }
+  ],
+  "quiz": ["q-herrerasaurus-001", "q-herrerasaurus-002", "q-herrerasaurus-003"],
+  "tags": ["theropod", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/herrerasaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/herrerasaurus.json), a simplified reconstruction. 4.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/herrerasaurus-call.mp3",
+      "description": "A rasping, hissing growl, rising and falling.",
+      "credit": "dinoverse-herrerasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/herrerasaurus-footsteps.mp3",
+      "description": "Quick, firm steps on two legs.",
+      "credit": "dinoverse-herrerasaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/herrerasaurus.webp"
+}

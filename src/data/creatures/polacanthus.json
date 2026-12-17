@@ -1,0 +1,122 @@
+{
+  "id": "polacanthus",
+  "name": "Polacanthus",
+  "pronunciation": {
+    "text": "pol-a-KAN-thus",
+    "audio": "audio/names/polacanthus.mp3"
+  },
+  "meaning": "Many spines",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 130,
+    "to": 125
+  },
+  "regions": ["Europe"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 5,
+    "heightM": 1.5,
+    "weightKg": 2000
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 4
+  },
+  "facts": {
+    "easy": [
+      "Polacanthus means \"many spines\". It was covered in spikes and bony plates.",
+      "A solid shield of bone covered its hips.",
+      "It was about 5 m long and ate plants.",
+      "It was found on the Isle of Wight in England."
+    ],
+    "expert": [
+      "William Fox found the first skeleton in 1865. It had no head, neck or front legs.",
+      "Over its hips was a sacral shield (a single sheet of fused bony armour), more than a metre wide.",
+      "Its armour was made of osteoderms (bones that grow in the skin), including tall spikes along its neck and back and flat-based spines along its tail.",
+      "It is an ankylosaur (armoured dinosaur). It had no tail club."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/polacanthus.svg",
+    "alt": "A drawing of Polacanthus standing side-on on four sturdy legs, a low armoured dinosaur with tall spikes along its neck and shoulders, a rounded shield over its hips and flat pointed plates along its tail.",
+    "credit": "dinoverse-polacanthus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/polacanthus.svg",
+    "alt": "A broad, rounded footprint with three short, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/polacanthus-life.glb",
+      "lod": "models/polacanthus-life-lod.glb",
+      "print": "models/print/polacanthus-life.stl",
+      "credit": "dinoverse-polacanthus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "spikes",
+      "label": "Spikes",
+      "view": "life",
+      "position": [-0.22, 1.22, 1.48],
+      "fact": "Tall bony spikes stuck up along its neck, shoulders and sides."
+    },
+    {
+      "id": "hips",
+      "label": "Hip shield",
+      "view": "life",
+      "position": [-0.5, 1.28, -0.33],
+      "fact": "A solid shield of bone, wider than a door, protected its hips."
+    },
+    {
+      "id": "armour",
+      "label": "Armour",
+      "view": "life",
+      "position": [-0.17, 0.99, -1.84],
+      "fact": "Small bony studs and plates covered its back."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.14, 0.87, -1.29],
+      "fact": "Its tail had pairs of flat, pointed plates down each side, but no club."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.15, 2.11],
+      "fact": "The first skeleton had no head, so its head is drawn from close relatives."
+    }
+  ],
+  "quiz": ["q-polacanthus-001", "q-polacanthus-002", "q-polacanthus-003"],
+  "tags": ["armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/polacanthus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/polacanthus.json), a simplified reconstruction. 5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/polacanthus-call.mp3",
+      "description": "Deep, huffing grunts, like a large pig.",
+      "credit": "dinoverse-polacanthus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/polacanthus-footsteps.mp3",
+      "description": "Slow, heavy steps on four sturdy legs.",
+      "credit": "dinoverse-polacanthus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/polacanthus.webp"
+}

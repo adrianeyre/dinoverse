@@ -1,0 +1,16 @@
+{
+  "name": "Minmi",
+  "back": "#4f5233",
+  "side": "#7b7a4f",
+  "belly": "#cfc59c",
+  "mottle": 0.3,
+  "mottleScale": 0.12,
+  "bands": {
+    "colour": "#33341f",
+    "period": 0.28,
+    "width": 0.22,
+    "zmin": -1.5,
+    "zmax": 0.75,
+    "minUp": -0.3
+  }
+}

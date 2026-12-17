@@ -1,0 +1,122 @@
+{
+  "id": "skorpiovenator",
+  "name": "Skorpiovenator",
+  "pronunciation": {
+    "text": "SKOR-pee-oh-VEN-ah-tor",
+    "audio": "audio/names/skorpiovenator.mp3"
+  },
+  "meaning": "Scorpion hunter",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 107,
+    "to": 105
+  },
+  "regions": ["South America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 7,
+    "heightM": 3.1,
+    "weightKg": 900
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Skorpiovenator was a big meat-eater from Argentina with a short, bumpy face.",
+      "Its name means \"scorpion hunter\", because lots of scorpions lived where its bones were dug up.",
+      "It walked on two strong legs and was about 6 to 7 m long.",
+      "Its skeleton was found almost complete in 2005, near the town of Villa El Chocón."
+    ],
+    "expert": [
+      "It is an abelisaurid. When it was named, scientists made a new group for it and its relatives called Brachyrostra, which means \"short snouts\".",
+      "Its skull is very rough and bumpy. Some scientists think the snout was covered in scales, and many tiny holes suggest a sensitive face.",
+      "It had about 19 teeth on each side of its upper jaw, the most of any known abelisaurid.",
+      "New dating suggests its rocks are about 106 million years old, older than first thought. It lived alongside the giant sauropod Argentinosaurus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/skorpiovenator.svg",
+    "alt": "A drawing of Skorpiovenator standing side-on on two strong legs, a meat-eater with a short, deep, blunt head, tiny arms, a small row of bumps along its back and a long tail.",
+    "credit": "dinoverse-skorpiovenator-image"
+  },
+  "footprint": {
+    "file": "images/footprints/skorpiovenator.svg",
+    "alt": "A footprint with three thick toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/skorpiovenator-life.glb",
+      "lod": "models/skorpiovenator-life-lod.glb",
+      "print": "models/print/skorpiovenator-life.stl",
+      "credit": "dinoverse-skorpiovenator-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 2.98, 2.92],
+      "fact": "Its skull was short and blunt, with very rough, bumpy bone."
+    },
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [0, 2.45, 3.5],
+      "fact": "Tiny holes in its snout bones suggest its face was sensitive to touch."
+    },
+    {
+      "id": "eye",
+      "label": "Eye",
+      "view": "life",
+      "position": [-0.27, 2.78, 2.73],
+      "fact": "Its eye socket was shaped like a keyhole."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.17, 2.38, 3.17],
+      "fact": "It had about 19 teeth on each side of its upper jaw."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.52, 1.48, 0.74],
+      "fact": "Its stout thigh bone and big hips point to powerful leg muscles."
+    }
+  ],
+  "quiz": ["q-skorpiovenator-001", "q-skorpiovenator-002", "q-skorpiovenator-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/skorpiovenator-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/skorpiovenator.json), a simplified reconstruction. 7 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/skorpiovenator.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/skorpiovenator-call.mp3",
+      "description": "Deep, rough growls and snorts.",
+      "credit": "dinoverse-skorpiovenator-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/skorpiovenator-footsteps.mp3",
+      "description": "Heavy, steady steps on two clawed feet.",
+      "credit": "dinoverse-skorpiovenator-sounds"
+    }
+  }
+}

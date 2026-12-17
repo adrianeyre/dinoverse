@@ -1,0 +1,122 @@
+{
+  "id": "sauroposeidon",
+  "name": "Sauroposeidon",
+  "pronunciation": {
+    "text": "SOR-oh-poh-SY-don",
+    "audio": "audio/names/sauroposeidon.mp3"
+  },
+  "meaning": "Earthquake-god lizard (after Poseidon)",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 113,
+    "to": 110
+  },
+  "regions": ["North America"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 30,
+    "heightM": 20.3,
+    "weightKg": 40000
+  },
+  "stats": {
+    "speedKph": 12,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Sauroposeidon may have been one of the tallest dinosaurs, able to lift its head about 17 m high, as tall as a six-storey building.",
+      "One of its neck bones is 1.4 m long, about as long as a 10-year-old child is tall.",
+      "Its neck bones were so big that people first thought they were fossil tree trunks.",
+      "It was found in Oklahoma, USA, in 1994."
+    ],
+    "expert": [
+      "Its neck bones were full of tiny air cells, so their walls were very thin, in places no thicker than a fingernail. This kept its huge neck light.",
+      "Its name links it to Poseidon, the Greek god of earthquakes, as if the ground shook when it walked.",
+      "It is a somphospondylan (a group of sauropods closer to the titanosaurs than to Brachiosaurus). A Texas dinosaur called Paluxysaurus turned out to be the same animal.",
+      "It was named in 2000 by Matt Wedel, Richard Cifelli and Kent Sanders."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/sauroposeidon.svg",
+    "alt": "A drawing of Sauroposeidon standing side-on on four pillar-like legs, a gigantic long-necked dinosaur with its very long neck raised high, a small head, front legs a little longer than its back legs and a long tail.",
+    "credit": "dinoverse-sauroposeidon-image"
+  },
+  "footprint": {
+    "file": "images/footprints/sauroposeidon.svg",
+    "alt": "A huge, round, padded footprint with short, stubby toe marks, and a horseshoe-shaped hand print.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/sauroposeidon-life.glb",
+      "lod": "models/sauroposeidon-life-lod.glb",
+      "print": "models/print/sauroposeidon-life.stl",
+      "credit": "dinoverse-sauroposeidon-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-1.21, 13.22, 7.68],
+      "fact": "Its neck was about 12 m long. Its biggest neck bones were about as long as you are tall."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [-0.01, 20.09, 13.39],
+      "fact": "Holding its head up, it could reach leaves about 17 m above the ground."
+    },
+    {
+      "id": "back",
+      "label": "Air sacs",
+      "view": "life",
+      "position": [0.02, 9.27, -0.99],
+      "fact": "Its bones were full of air pockets, like a bird's, which made its body lighter."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-2.11, 3.98, -3.22],
+      "fact": "Its legs were like huge pillars, holding up an animal as heavy as several elephants."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.83, 5.12, -8.56],
+      "fact": "Most of what we know comes from its neck, so its tail is modelled on close relatives."
+    }
+  ],
+  "quiz": ["q-sauroposeidon-001", "q-sauroposeidon-002", "q-sauroposeidon-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/sauroposeidon-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/sauroposeidon.json), a simplified reconstruction. 30 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/sauroposeidon-call.mp3",
+      "description": "Very deep, slow rumbles, like distant thunder.",
+      "credit": "dinoverse-sauroposeidon-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/sauroposeidon-footsteps.mp3",
+      "description": "Enormous, slow, earth-shaking thuds.",
+      "credit": "dinoverse-sauroposeidon-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/sauroposeidon.webp"
+}

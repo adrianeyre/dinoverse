@@ -1,0 +1,232 @@
+/*
+ * Paper sizes: the page size is never fixed, so A4 and US Letter both work.
+ * Colouring pages ask for landscape. Trading-card sheets use slim margins so 3 × 3 cards
+ * (189 × 264 mm) fit inside both A4 (198 × 285 mm) and Letter (204 × 267 mm).
+ */
+@page colouring {
+  size: landscape;
+  margin: 10mm;
+}
+
+@page cards {
+  size: portrait;
+  margin: 6mm;
+}
+
+.controls > p:not(.hint) {
+  max-width: var(--measure);
+}
+
+/* A fieldset is a panel with its legend as the title inside it (DESIGN.md, Panels). */
+.group {
+  /* Radios and checkboxes are drawn at 28px inside a 48px target (--tap-target). */
+  --control-size: 28px;
+  --control-margin: calc((var(--tap-target) - var(--control-size)) / 2);
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-inline);
+  min-width: 0;
+  margin: 0 0 var(--gap-block);
+  padding: var(--inset-panel);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.group legend {
+  float: left;
+  width: 100%;
+  margin: 0 0 var(--gap-pair);
+  padding: 0;
+  font-family: var(--font-display);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-heavy);
+  line-height: var(--line-height-heading);
+}
+
+/* The control's drawn edge lines up with the title; its target reaches into the inset. */
+.choice {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-inline);
+  min-height: var(--tap-target);
+  margin-inline-start: calc(-1 * var(--control-margin));
+  font-weight: var(--font-weight-bold);
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.choice > span {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-pair);
+}
+
+.choice input {
+  width: var(--control-size);
+  height: var(--control-size);
+  min-height: var(--control-size);
+  margin: var(--control-margin);
+  flex-shrink: 0;
+  accent-color: var(--color-primary);
+}
+
+.hint {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.5;
+}
+
+.inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+}
+
+.creatures {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  column-gap: var(--gap-controls);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.printBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-controls);
+  margin-bottom: var(--gap-inline);
+}
+
+.printBar > p {
+  margin: 0;
+}
+
+.controls h2 {
+  margin-top: var(--gap-section);
+}
+
+/* On screen the preview scrolls sideways on small phones rather than squashing the cards. */
+.preview {
+  overflow-x: auto;
+  padding-bottom: var(--space-3);
+}
+
+.printArea {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-grid);
+}
+
+/* Colouring pages fill the row on screen, so the preview never ends in an empty column. */
+.printArea[data-kind='colouring'] {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+}
+
+/* A sheet of paper on screen: white, black ink, an even margin all round. */
+.colouringSheet {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-inline);
+  padding: var(--inset-card);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  color: #000000;
+}
+
+.colouringName {
+  margin: 0;
+  font-size: var(--font-size-lg);
+}
+
+.colouringImage {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.colouringCredit {
+  margin: 0;
+  font-size: var(--font-size-xs);
+  text-align: center;
+}
+
+.cardSheet {
+  display: grid;
+  grid-template-columns: repeat(3, 63mm);
+  grid-auto-rows: 88mm;
+  width: max-content;
+}
+
+/* Neighbouring cards share one cut line instead of two. */
+.cardSheet > * {
+  margin: 0 -0.3mm -0.3mm 0;
+}
+
+@media print {
+  .preview {
+    overflow: visible;
+    padding: 0;
+  }
+
+  .printArea {
+    display: block;
+  }
+
+  .colouringSheet {
+    page: colouring;
+    box-sizing: border-box;
+    width: 100%;
+    height: 185mm;
+    padding: 0;
+    border: none;
+    justify-content: space-between;
+    break-after: page;
+    break-inside: avoid;
+  }
+
+  .colouringName {
+    font-size: 26pt;
+  }
+
+  .colouringImage {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .colouringCredit {
+    font-size: 8pt;
+  }
+
+  .cardPage {
+    display: flex;
+    justify-content: center;
+    padding-top: 10mm;
+    break-after: page;
+    break-inside: avoid;
+  }
+
+  .cardSheet {
+    page: cards;
+    margin: 0 auto;
+    break-after: page;
+    break-inside: avoid;
+  }
+
+  .colouringSheet:last-child,
+  .cardPage:last-child,
+  .cardSheet:last-child {
+    break-after: auto;
+  }
+}

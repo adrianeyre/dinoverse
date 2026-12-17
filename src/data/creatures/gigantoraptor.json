@@ -1,0 +1,122 @@
+{
+  "id": "gigantoraptor",
+  "name": "Gigantoraptor",
+  "pronunciation": {
+    "text": "jie-GAN-toh-RAP-tor",
+    "audio": "audio/names/gigantoraptor.mp3"
+  },
+  "meaning": "Giant thief",
+  "group": "dinosaur",
+  "diet": "omnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 96,
+    "to": 92
+  },
+  "regions": ["Asia"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 8,
+    "heightM": 5,
+    "weightKg": 2000
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Gigantoraptor was a giant, bird-like dinosaur with a toothless beak.",
+      "It was about 8 m long, as long as a bus, and taller than a giraffe's shoulder at the hips.",
+      "Its first bone was found by accident, while a TV crew was filming a different dinosaur dig.",
+      "It probably ate plants, and maybe some meat too."
+    ],
+    "expert": [
+      "It is the largest known oviraptorosaur (a group of beaked, bird-like theropods), about 35 times heavier than its relative Citipati.",
+      "Growth rings in its bones show the only skeleton was about 11 or 12 years old, and it grew much faster than tyrannosaurs did.",
+      "Xu Xing and colleagues named it in 2007. Despite the name, it was not a 'raptor' (a sickle-clawed dromaeosaur).",
+      "No feathers have been found. Scientists think it probably kept long feathers on its arms for display or covering eggs, even if much of its big body was bare."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/gigantoraptor.svg",
+    "alt": "A drawing of Gigantoraptor standing side-on, a very tall, bird-like dinosaur with a small head and toothless beak, a long neck, feathered arms like small wings, very long legs and a short tail.",
+    "credit": "dinoverse-gigantoraptor-image"
+  },
+  "footprint": {
+    "file": "images/footprints/gigantoraptor.svg",
+    "alt": "A large footprint with three long toes, a bit like a giant bird's.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/gigantoraptor-life.glb",
+      "lod": "models/gigantoraptor-life-lod.glb",
+      "print": "models/print/gigantoraptor-life.stl",
+      "credit": "dinoverse-gigantoraptor-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "wings",
+      "label": "Arm feathers",
+      "view": "life",
+      "position": [-0.57, 1.51, 1.16],
+      "fact": "It may have had long feathers on its arms, like wings, for showing off or covering its eggs. It could not fly."
+    },
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.18, 3.97, 3.64],
+      "fact": "Its wide, toothless beak could cut through plants and maybe meat."
+    },
+    {
+      "id": "neck",
+      "label": "Long neck",
+      "view": "life",
+      "position": [-0.28, 3.47, 2.51],
+      "fact": "Its long neck held its head high off the ground."
+    },
+    {
+      "id": "leg",
+      "label": "Long legs",
+      "view": "life",
+      "position": [-0.71, 2.18, 0.48],
+      "fact": "Its long legs and air-filled bones may have made it a good runner for its size, though scientists disagree."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.24, 2.75, -1.77],
+      "fact": "Its relatives had a fan of feathers on the end of the tail."
+    }
+  ],
+  "quiz": ["q-gigantoraptor-001", "q-gigantoraptor-002", "q-gigantoraptor-003"],
+  "tags": ["theropod", "feathered"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/gigantoraptor-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/gigantoraptor.json), a simplified reconstruction. 8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/gigantoraptor-call.mp3",
+      "description": "Deep, booming hoots, like a huge cassowary.",
+      "credit": "dinoverse-gigantoraptor-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/gigantoraptor-footsteps.mp3",
+      "description": "Long, striding, thumping steps on two feet.",
+      "credit": "dinoverse-gigantoraptor-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/gigantoraptor.webp"
+}

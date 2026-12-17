@@ -1,0 +1,143 @@
+{
+  "id": "ceratosaurus",
+  "name": "Ceratosaurus",
+  "pronunciation": {
+    "text": "ser-AT-oh-SORE-us",
+    "audio": "audio/names/ceratosaurus.mp3"
+  },
+  "meaning": "Horned lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 152,
+    "to": 145
+  },
+  "regions": ["North America", "Europe"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 6,
+    "heightM": 1.9,
+    "weightKg": 700
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 3,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Ceratosaurus had a horn on its nose and a small bump above each eye.",
+      "Its teeth were very long and sharp for its size.",
+      "A row of small bony plates ran down its back.",
+      "It lived at the same time as Allosaurus and Stegosaurus."
+    ],
+    "expert": [
+      "Its name means \"horned lizard\". O. C. Marsh named it in 1884 from a nearly complete skeleton dug up by a Colorado farmer.",
+      "Its nose horn was probably too small and delicate for fighting, so it was more likely for display.",
+      "In the first skeleton found, its upper tooth crowns were up to 7 cm long: longer than its lower jaw was deep.",
+      "It is the only theropod (meat-eating dinosaur) known with a row of osteoderms (small bony plates in the skin) along its neck, back and tail."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/ceratosaurus.svg",
+    "alt": "A drawing of Ceratosaurus standing side-on, with a horn on its nose, small bumps above its eyes, a row of little plates along its back and a deep tail.",
+    "credit": "dinoverse-ceratosaurus-image"
+  },
+  "models": {
+    "life": {
+      "file": "models/ceratosaurus-life.glb",
+      "lod": "models/ceratosaurus-life-lod.glb",
+      "print": "models/print/ceratosaurus-life.stl",
+      "credit": "fireglowstudios-near-accurate-ceratosaurus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "nose-horn",
+      "label": "Nose horn",
+      "view": "life",
+      "position": [0, 1.93, 2.83],
+      "fact": "The horn on its snout was a narrow ridge of bone, probably made longer in life by a keratin covering. It was most likely for display."
+    },
+    {
+      "id": "brow-horns",
+      "label": "Brow horns",
+      "view": "life",
+      "position": [0.07, 1.95, 2.65],
+      "fact": "Smaller curved ridges sat in front of each eye."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [0.1, 1.44, 2.76],
+      "fact": "Its blade-like, saw-edged teeth were extra long, so its jaws were deep to hold them."
+    },
+    {
+      "id": "osteoderms",
+      "label": "Bony plates",
+      "view": "life",
+      "position": [0.06, 1.58, -0.47],
+      "fact": "A row of small bony plates (osteoderms) ran along the middle of its neck, back and tail."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [0.33, 0.82, 1.86],
+      "fact": "Its arms were short, with four fingers on each hand. The first three had claws."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.38, 1.23, 0.51],
+      "fact": "It had powerful legs and was one of the biggest hunters of its time."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [0.36, 0.04, 0.7],
+      "fact": "Each foot had three big toes that took its weight, plus a small dewclaw."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [0.13, 1.36, -1.92],
+      "fact": "Its deep tail made up about half its length. Some scientists thought it swam with it, but later studies disagree."
+    }
+  ],
+  "quiz": ["q-cerato-001", "q-cerato-002", "q-cerato-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/ceratosaurus-life-ar.glb"
+    },
+    "notes": "Life: Daniel Hudson's (fireglowstudios) model (CC BY 4.0), smoothed, 6.0 m long along +Z, feet on y=0, origin at ground centre. No Fossil model: no CC BY or CC0 Ceratosaurus skeleton is in Objaverse 1.0. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "footprint": {
+    "file": "images/footprints/ceratosaurus.svg",
+    "alt": "A medium-sized footprint with three thick toes ending in pointed claws.",
+    "credit": "dinoverse-footprints"
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/ceratosaurus-call.mp3",
+      "description": "A rough, rattling growl that ends in a low hiss.",
+      "credit": "dinoverse-ceratosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/ceratosaurus-footsteps.mp3",
+      "description": "Steady, heavy steps on two clawed feet.",
+      "credit": "dinoverse-ceratosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/ceratosaurus.webp"
+}

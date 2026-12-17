@@ -1,0 +1,37 @@
+{
+  "id": "gnathovorax",
+  "name": "Gnathovorax",
+  "length": 3.0,
+  "plan": "biped",
+  "foot": "theropod",
+  "call": "rumble",
+  "body": {
+    "bulk": 0.85,
+    "hip": 2.6,
+    "head": 1.5,
+    "head_h": 0.5,
+    "head_w": 0.38,
+    "snout": 0.38,
+    "arm": 1.0,
+    "neck": 1.3,
+    "neck_angle": 38,
+    "neck_r": 0.32,
+    "tail": 5.3,
+    "tail_r": 0.48
+  },
+  "extras": [],
+  "colours": {
+    "back": "#4b3a2a",
+    "side": "#7a6146",
+    "belly": "#d9c6a2",
+    "mottle": 0.28,
+    "bands": {
+      "colour": "#2e2318",
+      "period": 0.6,
+      "width": 0.25,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A tiny footprint with two slim toes touching the ground and a raised claw mark beside them.">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="168" rx="16" ry="14"/>
+    <path d="M106.3 164.1 Q84.1 128.3 66.2 106.3 L56.1 97.0 L59.9 110.2 Q71.6 136.0 93.7 171.9 Z"/>
+    <path d="M107.4 168.0 Q107.4 116.6 103.7 82.3 L100.0 69.1 L96.3 82.3 Q92.6 116.6 92.6 168.0 Z"/>
+    <path d="M106.3 171.9 Q128.4 136.0 140.1 110.2 L143.9 97.0 L133.8 106.3 Q115.9 128.3 93.7 164.1 Z"/>
+    <path d="M95.0 176.0 Q95.0 194.0 97.5 206.0 L100.0 215.0 L102.5 206.0 Q105.0 194.0 105.0 176.0 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 664 384" role="img" aria-label="Deinonychus colouring page"><title>Deinonychus colouring page</title>
+  <g fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M306 196 C294 232 302 252 326 264 L318 318 L336 320 L348 262 C334 246 334 226 336 202 Z" fill="#ffffff"/>
+  <path d="M272 170 C210 164 130 160 36 158 C56 166 52 170 70 172 C66 178 86 180 98 182 C150 190 220 200 276 206 Z"/>
+  <path d="M258 182 C272 148 342 138 392 152 C422 162 426 198 406 216 C376 236 302 234 272 218 C256 208 252 194 258 182 Z"/>
+  <path d="M336 192 C322 230 330 252 354 266 L346 318 L366 320 L380 262 C364 246 364 224 368 198 Z"/>
+  <path d="M386 158 C408 130 422 106 448 98 C478 90 528 94 560 106 C570 112 566 122 554 124 L502 126 C486 136 462 152 420 186 Z"/>
+  </g>
+  <g fill="#ffffff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M398 176 C420 186 440 200 452 222 L462 236 L452 236 L448 244 L440 236 L430 240 L436 226 C424 210 410 198 394 190 Z"/>
+  </g>
+  <path d="M428 172 C444 156 470 138 496 128 L502 126 C486 136 462 152 434 182 Z" fill="#ffffff" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/>
+  <g fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M300 150 l-6 -8 M326 144 l-6 -9 M352 143 l-6 -9 M378 148 l-6 -8 M424 118 l-6 -8 M440 106 l-6 -8 M200 168 l-6 -7 M150 166 l-6 -7"/>
+  </g>
+  <g fill="#ffffff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M312 318 L356 318 L354 324 L310 324 Z"/>
+  <path d="M342 318 L392 318 L390 324 L340 324 Z"/>
+  <path d="M358 314 C360 296 374 290 382 298 C372 298 366 304 365 314 Z"/>
+  </g>
+  <g fill="#ffffff"><path d="M512 124 l3 6 l3 -6 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/><path d="M525 124 l3 6 l3 -6 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/><path d="M538 123 l3 6 l3 -6 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/></g>
+  <circle cx="490" cy="108" r="5" fill="#000000"/>
+  <circle cx="491" cy="106" r="1.8" fill="#ffffff"/>
+</svg>

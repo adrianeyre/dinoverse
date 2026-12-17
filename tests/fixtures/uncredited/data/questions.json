@@ -1,0 +1,17 @@
+[
+  {
+    "id": "q-fixture",
+    "creatures": ["credit-rex"],
+    "easy": {
+      "text": "Is this a test?",
+      "options": ["Yes", "No"],
+      "answer": "Yes"
+    },
+    "expert": {
+      "text": "Is this a test?",
+      "options": ["Yes", "No"],
+      "answer": "Yes"
+    },
+    "hint": "It is."
+  }
+]

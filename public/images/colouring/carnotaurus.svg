@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 664 384" role="img" aria-label="Carnotaurus colouring page"><title>Carnotaurus colouring page</title>
+  <g fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M250 168 C190 164 120 162 34 170 C104 184 182 200 254 214 Z"/>
+  <path d="M300 200 C312 238 304 272 318 320 L350 322 C344 298 344 268 334 248 C346 228 344 206 334 194 Z" fill="#ffffff"/>
+  <path d="M238 168 C266 134 356 130 418 146 C448 156 452 196 428 220 C390 246 302 244 256 222 C236 208 228 184 238 168 Z"/>
+  <path d="M330 214 C346 248 336 282 348 322 L380 322 C372 294 376 262 370 230 Z"/>
+  <path d="M404 150 C424 124 446 106 476 98 C506 92 544 98 560 112 C570 122 570 136 562 146 L528 150 C512 162 486 174 452 184 Z"/>
+  <path d="M512 150 L562 146 C564 160 550 170 532 170 C520 170 512 162 512 150 Z"/>
+  <path d="M432 190 C442 194 448 200 448 208 L442 209 C440 203 436 199 430 197 Z" stroke-width="2.5"/>
+  </g>
+  <path d="M500 98 L488 74 L514 94 Z" fill="#ffffff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M520 98 L516 76 L534 98 Z" fill="#ffffff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="#ffffff">
+  <circle cx="270" cy="150" r="4" fill="#000000"/><circle cx="300" cy="140" r="4" fill="#000000"/><circle cx="330" cy="136" r="4" fill="#000000"/><circle cx="360" cy="136" r="4" fill="#000000"/><circle cx="390" cy="140" r="4" fill="#000000"/><circle cx="215" cy="168" r="3" fill="#000000"/><circle cx="180" cy="168" r="3" fill="#000000"/><circle cx="145" cy="168" r="3" fill="#000000"/>
+  <circle cx="300" cy="170" r="3" fill="#000000"/><circle cx="340" cy="164" r="3" fill="#000000"/><circle cx="380" cy="168" r="3" fill="#000000"/>
+  </g>
+  <g fill="#ffffff">
+  <path d="M526 150 l3 7 l3 -7 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/><path d="M538 149 l3 7 l3 -7 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/><path d="M550 148 l3 6 l3 -6 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/>
+  </g>
+  <circle cx="518" cy="112" r="6" fill="#000000"/>
+  <circle cx="520" cy="110" r="2" fill="#ffffff"/>
+</svg>

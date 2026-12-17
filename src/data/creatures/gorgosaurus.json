@@ -1,0 +1,129 @@
+{
+  "id": "gorgosaurus",
+  "name": "Gorgosaurus",
+  "pronunciation": {
+    "text": "GOR-goh-SOR-us",
+    "audio": "audio/names/gorgosaurus.mp3"
+  },
+  "meaning": "Fierce lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 77,
+    "to": 73
+  },
+  "regions": ["North America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 9,
+    "heightM": 4.1,
+    "weightKg": 2500
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 3,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Gorgosaurus was a big meat-eater, a close cousin of Albertosaurus and a relative of T. rex.",
+      "It had tiny arms with two fingers on each hand.",
+      "It had a small bony crest in front of each eye.",
+      "It lived in Canada and the USA, about 76 million years ago."
+    ],
+    "expert": [
+      "It is the best-known tyrannosaurid, with dozens of skeletons from babies to adults.",
+      "A young Gorgosaurus was found with two small dinosaurs (Citipes) in its stomach, showing that young ones ate different food from adults.",
+      "Many skeletons show healed injuries, including broken bones and bites to the face from other Gorgosaurus.",
+      "It was the first tyrannosaurid found with a complete hand."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/gorgosaurus.svg",
+    "alt": "A drawing of Gorgosaurus standing side-on on two long legs, a big meat-eater with a long, low head, a small horn-like crest in front of each eye, tiny two-fingered arms and a long, thick tail.",
+    "credit": "dinoverse-gorgosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/gorgosaurus.svg",
+    "alt": "A large footprint with three thick toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/gorgosaurus-life.glb",
+      "lod": "models/gorgosaurus-life-lod.glb",
+      "print": "models/print/gorgosaurus-life.stl",
+      "credit": "dinoverse-gorgosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 3.87, 3.58],
+      "fact": "Its skull was long and low, up to about 1 m long."
+    },
+    {
+      "id": "crest",
+      "label": "Eye crest",
+      "view": "life",
+      "position": [-0.27, 4, 3.24],
+      "fact": "A tall bony crest stood in front of each eye."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.24, 3.04, 4],
+      "fact": "Its front teeth were D-shaped, and it had dozens of sharp teeth."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.43, 2.2, 1.89],
+      "fact": "Its arms were tiny, with two fingers on each hand."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.63, 2.05, 0.73],
+      "fact": "Young ones had especially long shins, a sign of fast runners."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.56, 0.16, 0.82],
+      "fact": "Each foot had four toes, but the small first toe did not touch the ground."
+    }
+  ],
+  "quiz": ["q-gorgosaurus-001", "q-gorgosaurus-002", "q-gorgosaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/gorgosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/gorgosaurus.json), a simplified reconstruction. 9 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/gorgosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/gorgosaurus-call.mp3",
+      "description": "Deep, rumbling roars and hisses.",
+      "credit": "dinoverse-gorgosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/gorgosaurus-footsteps.mp3",
+      "description": "Heavy, quick strides on two big feet.",
+      "credit": "dinoverse-gorgosaurus-sounds"
+    }
+  }
+}

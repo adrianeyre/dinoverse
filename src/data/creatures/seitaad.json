@@ -1,0 +1,129 @@
+{
+  "id": "seitaad",
+  "name": "Seitaad",
+  "pronunciation": {
+    "text": "SAY-tahd",
+    "audio": "audio/names/seitaad.mp3"
+  },
+  "meaning": "Named after a sand monster in Navajo stories",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 190,
+    "to": 183
+  },
+  "regions": ["North America"],
+  "habitat": "desert",
+  "size": {
+    "lengthM": 4,
+    "heightM": 1.9,
+    "weightKg": 80
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Seitaad was a plant-eating dinosaur about 4 m long, with a long neck and a long tail.",
+      "Its name comes from a sand monster in Navajo stories that buried people in sand dunes.",
+      "Seitaad itself was probably buried when a sand dune fell in on it, about 185 million years ago.",
+      "A local artist, Joe Pachak, spotted its bones sticking out of a cliff in Utah, USA, in 2004."
+    ],
+    "expert": [
+      "It is the oldest named dinosaur species ever found in Utah.",
+      "Its skeleton was found head down, with the bones still joined together. Its head, neck and tail had worn away before anyone found it.",
+      "It was an early relative of the giant sauropods, but much smaller. It had grasping hands with big curved claws.",
+      "It lived in a huge desert of sand dunes. Wetter patches must have had enough plants for it to eat."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/seitaad.svg",
+    "alt": "A drawing of Seitaad standing side-on on two legs, a slim plant-eater with a small head, a long neck, clawed hands and a long tail.",
+    "credit": "dinoverse-seitaad-image"
+  },
+  "footprint": {
+    "file": "images/footprints/seitaad.svg",
+    "alt": "A footprint with four slim toes, three of them pointing forward.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/seitaad-life.glb",
+      "lod": "models/seitaad-life-lod.glb",
+      "print": "models/print/seitaad-life.stl",
+      "credit": "dinoverse-seitaad-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.83, 1.77],
+      "fact": "No skull has been found, so this head is a guess based on its relatives."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.11, 1.46, 1.28],
+      "fact": "It had a long neck, like its giant sauropod relatives."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.2, 0.67, 1.12],
+      "fact": "Its grasping hands had large, curved claws."
+    },
+    {
+      "id": "back",
+      "label": "Buried by sand",
+      "view": "life",
+      "position": [-0.01, 1.43, 0.24],
+      "fact": "Its body was found tipped head down, buried by a collapsing sand dune."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.25, 0.87, 0.14],
+      "fact": "It walked mostly on its back legs, but may sometimes have gone on all fours."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.11, 1.1, -0.92],
+      "fact": "Its long tail had worn away before it was found, but its relatives all had one."
+    }
+  ],
+  "quiz": ["q-seitaad-001", "q-seitaad-002", "q-seitaad-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/seitaad-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/seitaad.json), a simplified reconstruction. 4 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/seitaad.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/seitaad-call.mp3",
+      "description": "Soft, low hoots and huffs.",
+      "credit": "dinoverse-seitaad-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/seitaad-footsteps.mp3",
+      "description": "Light, padding steps on sand.",
+      "credit": "dinoverse-seitaad-sounds"
+    }
+  }
+}

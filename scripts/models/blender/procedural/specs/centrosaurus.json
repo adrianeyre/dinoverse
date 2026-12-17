@@ -1,0 +1,64 @@
+{
+  "id": "centrosaurus",
+  "name": "Centrosaurus",
+  "length": 6.0,
+  "plan": "quad",
+  "foot": "quad",
+  "call": "grunt",
+  "body": {
+    "hip": 1.9,
+    "shoulder": 1.6,
+    "torso": 2.6,
+    "bulk": 1.15,
+    "depth": 0.95,
+    "neck": 0.6,
+    "neck_angle": 12,
+    "neck_r": 0.46,
+    "head": 1.9,
+    "head_h": 0.72,
+    "head_w": 0.52,
+    "snout": 0.5,
+    "head_tilt": -12,
+    "tail": 3.3,
+    "tail_r": 0.5,
+    "tail_droop": 0.4,
+    "feet": "toes",
+    "toes": 4,
+    "front_toes": 4,
+    "leg_r": 0.36,
+    "arm_r": 0.33,
+    "toe_len": 0.8
+  },
+  "extras": [
+    {
+      "kind": "horn",
+      "a": 0.8,
+      "len": 0.75,
+      "r": 0.13,
+      "up": 1.0,
+      "pair": false,
+      "x": 0.0,
+      "dir": [0, 1, 0.45],
+      "name": "nose-horn",
+      "bend": 0.15
+    },
+    {
+      "kind": "frill",
+      "a": 0.05,
+      "w": 1.0,
+      "h": 1.0,
+      "angle": 50,
+      "thick": 0.1
+    }
+  ],
+  "colours": {
+    "back": "#4d5631",
+    "side": "#7d8550",
+    "belly": "#d8d2a6",
+    "mottle": 0.28,
+    "frill": "#8a5a2a",
+    "horn": "#e8dcc0",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84
+  }
+}

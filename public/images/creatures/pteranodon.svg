@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Pteranodon, side-on</title>
+  <rect width="640" height="360" fill="#dcebf2"/>
+  <path d="M0 300 C120 290 240 310 360 298 C480 288 560 305 640 296 L640 360 L0 360 Z" fill="#9cc3d5"/>
+  <g fill="#7a5a3a" stroke="#43301d" stroke-width="3" stroke-linejoin="round">
+    <!-- far wing -->
+    <path d="M300 170 C260 120 200 80 120 60 C180 100 230 140 270 180 Z" fill="#664a30"/>
+    <!-- body -->
+    <path d="M230 175 C260 160 330 158 370 168 C385 175 380 190 360 194 C320 200 260 198 232 190 Z"/>
+    <!-- legs trailing behind -->
+    <path d="M235 182 L170 190 L172 196 L236 190 Z" stroke-width="2"/>
+    <!-- near wing -->
+    <path d="M330 172 C300 215 230 250 130 262 C210 225 260 200 290 176 Z"/>
+    <!-- neck, head, long beak and backward crest -->
+    <path d="M360 168 C380 160 400 156 420 156 L540 168 L420 176 C400 178 380 182 365 190 Z"/>
+    <path d="M420 157 C400 140 370 125 330 116 C365 135 385 150 405 160 Z"/>
+  </g>
+  <circle cx="425" cy="163" r="4" fill="#1b1b1b"/>
+  <circle cx="426" cy="162" r="1.4" fill="#ffffff"/>
+</svg>

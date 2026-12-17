@@ -1,0 +1,22 @@
+{
+  "name": "Euoplocephalus",
+  "back": "#6e5a3f",
+  "side": "#9a8460",
+  "belly": "#d6c4a0",
+  "mottle": 0.35,
+  "mottleScale": 0.2,
+  "regions": [
+    {
+      "box": [-2, 2, 0, 3, -3, -2.2],
+      "colour": "#a08a66",
+      "blend": 0.7,
+      "fade": 0.12
+    },
+    {
+      "box": [-2, 2, 0.5, 3, 1.95, 3],
+      "colour": "#4a3d2e",
+      "blend": 0.5,
+      "fade": 0.12
+    }
+  ]
+}

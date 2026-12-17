@@ -1,0 +1,42 @@
+{
+  "id": "abydosaurus",
+  "name": "Abydosaurus",
+  "length": 18.0,
+  "plan": "quad",
+  "foot": "sauropod",
+  "call": "bellow",
+  "body": {
+    "hip": 2.0,
+    "shoulder": 2.8,
+    "torso": 2.2,
+    "bulk": 0.95,
+    "depth": 1.0,
+    "neck": 3.6,
+    "neck_angle": 45,
+    "neck_r": 0.4,
+    "head": 0.9,
+    "head_h": 0.42,
+    "head_w": 0.31,
+    "snout": 0.75,
+    "head_tilt": -18,
+    "tail": 3.8,
+    "tail_r": 0.55,
+    "tail_droop": 0.5,
+    "feet": "column",
+    "leg_r": 0.32,
+    "arm_r": 0.29,
+    "toes": 3,
+    "front_toes": 1,
+    "knee": 0.04,
+    "elbow": 0.03,
+    "belly": 0.1,
+    "skull_hump": 0.2
+  },
+  "extras": [],
+  "colours": {
+    "back": "#2f4f4f",
+    "side": "#5a7d77",
+    "belly": "#d2d8c4",
+    "mottle": 0.28
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "early-triassic",
+    "name": "Early Triassic",
+    "era": "Mesozoic",
+    "fromMya": 251.9,
+    "toMya": 247.2
+  },
+  {
+    "id": "middle-triassic",
+    "name": "Middle Triassic",
+    "era": "Mesozoic",
+    "fromMya": 247.2,
+    "toMya": 237
+  },
+  {
+    "id": "late-triassic",
+    "name": "Late Triassic",
+    "era": "Mesozoic",
+    "fromMya": 237,
+    "toMya": 201.4
+  },
+  {
+    "id": "early-jurassic",
+    "name": "Early Jurassic",
+    "era": "Mesozoic",
+    "fromMya": 201.4,
+    "toMya": 174.7
+  },
+  {
+    "id": "middle-jurassic",
+    "name": "Middle Jurassic",
+    "era": "Mesozoic",
+    "fromMya": 174.7,
+    "toMya": 161.5
+  },
+  {
+    "id": "late-jurassic",
+    "name": "Late Jurassic",
+    "era": "Mesozoic",
+    "fromMya": 161.5,
+    "toMya": 145
+  },
+  {
+    "id": "early-cretaceous",
+    "name": "Early Cretaceous",
+    "era": "Mesozoic",
+    "fromMya": 145,
+    "toMya": 100.5
+  },
+  {
+    "id": "late-cretaceous",
+    "name": "Late Cretaceous",
+    "era": "Mesozoic",
+    "fromMya": 100.5,
+    "toMya": 66
+  }
+]

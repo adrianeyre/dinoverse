@@ -1,0 +1,122 @@
+{
+  "id": "nigersaurus",
+  "name": "Nigersaurus",
+  "pronunciation": {
+    "text": "nee-ZHAIR-SOR-us",
+    "audio": "audio/names/nigersaurus.mp3"
+  },
+  "meaning": "Niger lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 115,
+    "to": 105
+  },
+  "regions": ["Africa"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 9,
+    "heightM": 2.8,
+    "weightKg": 4000
+  },
+  "stats": {
+    "speedKph": 12,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Nigersaurus had a wide, straight mouth like a vacuum cleaner, for eating low plants.",
+      "It had more than 500 teeth in its head, counting the spare ones.",
+      "It grew new teeth very fast, every few weeks.",
+      "It was a small long-necked dinosaur, about 9 m long and as heavy as an elephant."
+    ],
+    "expert": [
+      "It is a rebbachisaurid (a family of sauropods related to Diplodocus), named in 1999 by Paul Sereno's team.",
+      "Its teeth sat in dental batteries (packed rows of teeth) right across the front of its jaws, which were wider than the rest of its skull.",
+      "Its skull was so light that some bones are thin enough for light to shine through.",
+      "Sereno's team thought it held its muzzle pointing down at the ground, but other scientists say it held its head like other sauropods."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/nigersaurus.svg",
+    "alt": "A drawing of Nigersaurus standing side-on on four pillar-like legs, a fairly small long-necked dinosaur with its neck angled down, a small head with a wide, square-ended mouth and a long tail.",
+    "credit": "dinoverse-nigersaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/nigersaurus.svg",
+    "alt": "A big, round, padded footprint with short, stubby toe marks, and a smaller horseshoe-shaped hand print.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/nigersaurus-life.glb",
+      "lod": "models/nigersaurus-life-lod.glb",
+      "print": "models/print/nigersaurus-life.stl",
+      "credit": "dinoverse-nigersaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.18, 1.15, 4.16],
+      "fact": "Over 500 teeth, including spares stacked behind each one, ready to replace worn ones."
+    },
+    {
+      "id": "snout",
+      "label": "Wide muzzle",
+      "view": "life",
+      "position": [0, 1.04, 4.42],
+      "fact": "Its square muzzle was wider than its head, perfect for mowing low plants."
+    },
+    {
+      "id": "head",
+      "label": "Light skull",
+      "view": "life",
+      "position": [0, 1.75, 4.28],
+      "fact": "Its skull bones were very thin, some only as thick as a coin."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.4, 1.75, 2.91],
+      "fact": "Its neck was short for a long-necked dinosaur. It fed close to the ground."
+    },
+    {
+      "id": "back",
+      "label": "Hollow bones",
+      "view": "life",
+      "position": [0.02, 2.77, 0.57],
+      "fact": "Its backbones were full of air spaces, so its body was lighter."
+    }
+  ],
+  "quiz": ["q-nigersaurus-001", "q-nigersaurus-002", "q-nigersaurus-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/nigersaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/nigersaurus.json), a simplified reconstruction. 9 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/nigersaurus-call.mp3",
+      "description": "Soft, low hums and snuffling rumbles.",
+      "credit": "dinoverse-nigersaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/nigersaurus-footsteps.mp3",
+      "description": "Slow, heavy, booming steps on four big feet.",
+      "credit": "dinoverse-nigersaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/nigersaurus.webp"
+}

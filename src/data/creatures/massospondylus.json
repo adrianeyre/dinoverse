@@ -1,0 +1,129 @@
+{
+  "id": "massospondylus",
+  "name": "Massospondylus",
+  "pronunciation": {
+    "text": "MASS-oh-SPON-di-lus",
+    "audio": "audio/names/massospondylus.mp3"
+  },
+  "meaning": "Longer vertebra",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 201,
+    "to": 184
+  },
+  "regions": ["Africa"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 5,
+    "heightM": 2.3,
+    "weightKg": 200
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Massospondylus was a long-necked plant-eater from southern Africa, about 5 m long.",
+      "Mothers laid nests of up to 34 eggs, each only about 6–7 cm across.",
+      "Tiny footprints show the babies stayed at the nest until they had at least doubled in size.",
+      "It had a big, curved claw on each thumb."
+    ],
+    "expert": [
+      "Its nesting site in Golden Gate Highlands National Park, South Africa, is about 190 million years old, the oldest known dinosaur nesting site.",
+      "Mothers came back to the same place again and again and nested in groups (colonial nesting), the oldest known evidence of this behaviour.",
+      "It was once drawn on all fours, but its hands could not turn palm-down, so scientists now think it was bipedal (walked on two legs).",
+      "Its front neck vertebrae (neck bones) were more than seven times longer than they were tall."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/massospondylus.svg",
+    "alt": "A drawing of Massospondylus standing side-on on two back legs, with a small head, a long neck, short arms with a big thumb claw and a long tail.",
+    "credit": "dinoverse-massospondylus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/massospondylus.svg",
+    "alt": "A medium-sized footprint with four clawed toes, three pointing forwards.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/massospondylus-life.glb",
+      "lod": "models/massospondylus-life-lod.glb",
+      "print": "models/print/massospondylus-life.stl",
+      "credit": "dinoverse-massospondylus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 2.31, 2.23],
+      "fact": "Its head was small, with large, round eye sockets."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.13, 1.82, 1.58],
+      "fact": "Its long neck bones were more than seven times longer than tall."
+    },
+    {
+      "id": "hand",
+      "label": "Thumb claw",
+      "view": "life",
+      "position": [-0.27, 0.81, 1.32],
+      "fact": "A big, curved thumb claw may have helped it pull down branches or dig up plants."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.08, 2.07, 2.35],
+      "fact": "Its teeth were pointed at the front and spoon-shaped at the back, and were replaced about every month."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.35, 1.08, 0.12],
+      "fact": "It walked on its two back legs."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.14, 1.35, -1.17],
+      "fact": "Its long tail balanced its long neck."
+    }
+  ],
+  "quiz": ["q-massospondylus-001", "q-massospondylus-002", "q-massospondylus-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/massospondylus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/massospondylus.json), a simplified reconstruction. 5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/massospondylus-call.mp3",
+      "description": "Soft, low hoots and grumbles.",
+      "credit": "dinoverse-massospondylus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/massospondylus-footsteps.mp3",
+      "description": "Steady, medium thuds on two feet.",
+      "credit": "dinoverse-massospondylus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/massospondylus.webp"
+}

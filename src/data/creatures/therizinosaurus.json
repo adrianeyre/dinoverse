@@ -1,0 +1,144 @@
+{
+  "id": "therizinosaurus",
+  "name": "Therizinosaurus",
+  "pronunciation": {
+    "text": "THER-ih-ZIN-oh-SAW-rus",
+    "audio": "audio/names/therizinosaurus.mp3"
+  },
+  "meaning": "Scythe lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 71,
+    "to": 69
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 9.5,
+    "heightM": 4.5,
+    "weightKg": 5000
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Therizinosaurus had the longest claws of any land animal ever.",
+      "It was a plant-eater, even though its relatives ate meat.",
+      "It had a long neck, a small head with a beak and a big, round belly.",
+      "Only a few of its bones have been found: arms, legs and ribs."
+    ],
+    "expert": [
+      "Its name means \"scythe lizard\", because its claws look like scythes (farm tools with long, curved blades). The claw bones alone were about 50 cm long.",
+      "The first claws, found in Mongolia in 1948, were thought to belong to a giant turtle-like reptile. It took until 1970 for scientists to suggest it was a theropod.",
+      "It was a theropod, related to T. rex and Velociraptor, but it was a herbivore (plant-eater). It probably used its claws to pull branches closer, or to scare off predators.",
+      "Its whole-body shape is partly guesswork: it is filled in from more complete relatives, such as the feathered Beipiaosaurus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative",
+    "posture": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/therizinosaurus.svg",
+    "alt": "A drawing of Therizinosaurus standing side-on, with a small beaked head on a long neck, a big round belly, a short tail and three enormous curved claws on each hand.",
+    "credit": "dinoverse-therizinosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/therizinosaurus.svg",
+    "alt": "A big, wide, rounded footprint with four short, stubby toes spread in front of a broad heel pad.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/therizinosaurus-life.glb",
+      "lod": "models/therizinosaurus-life-lod.glb",
+      "print": "models/print/therizinosaurus-life.stl",
+      "credit": "freddyfoxfreddy-therizinosaurus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.17, 6.53, 4.81],
+      "fact": "It had a small head with a horny beak for snipping plants, instead of the sharp teeth most of its relatives had."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [0.3, 5.9, 3.06],
+      "fact": "Its long neck, about 2.2 metres, let it reach leaves high up in the trees."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [0.48, 3.99, 2.11],
+      "fact": "Its arms were very long, about 2.4 metres from shoulder to claw."
+    },
+    {
+      "id": "claws",
+      "label": "Claws",
+      "view": "life",
+      "position": [-0.05, 2.16, 3.12],
+      "fact": "Its claw bones were about 50 cm long, the longest claws of any land animal ever found. It may have used them to pull branches closer, like an anteater uses its claws."
+    },
+    {
+      "id": "belly",
+      "label": "Belly",
+      "view": "life",
+      "position": [0.93, 3.38, 1.57],
+      "fact": "It had a big, wide belly with room for a long gut to break down tough leaves."
+    },
+    {
+      "id": "feathers",
+      "label": "Skin or feathers?",
+      "view": "life",
+      "position": [-0.08, 4.71, 0.48],
+      "fact": "This model shows bare skin, but scientists think it had at least some feathers, because its smaller relative Beipiaosaurus was feathered."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [1.01, 2.41, 1],
+      "fact": "It walked on two strong legs, but it was slow. It was not built for chasing."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.14, 2.13, -2.95],
+      "fact": "No tail bones have been found. Its tail, like most of its body, is a guess based on its relatives."
+    }
+  ],
+  "quiz": ["q-theri-001", "q-theri-002", "q-theri-003"],
+  "tags": ["popular", "theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/therizinosaurus-life-ar.glb"
+    },
+    "notes": "Life: Julian Johnson-Mortimer's (FreddyFoxFreddy) sculpt (CC BY 4.0), the artist of our Spinosaurus, 9.5 m long along +Z, feet on y=0, origin at ground centre. The two babies and the feather cards of the original were removed, so the skin is bare. No Fossil model. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/therizinosaurus-call.mp3",
+      "description": "A slow, very deep, closed-mouth boom, like a giant pigeon cooing.",
+      "credit": "dinoverse-therizinosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/therizinosaurus-footsteps.mp3",
+      "description": "Slow, heavy, padding steps on two wide feet.",
+      "credit": "dinoverse-therizinosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/therizinosaurus.webp"
+}

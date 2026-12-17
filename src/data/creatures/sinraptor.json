@@ -1,0 +1,122 @@
+{
+  "id": "sinraptor",
+  "name": "Sinraptor",
+  "pronunciation": {
+    "text": "SINE-rap-tor",
+    "audio": "audio/names/sinraptor.mp3"
+  },
+  "meaning": "Chinese robber",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 161,
+    "to": 157
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 7.6,
+    "heightM": 3.2,
+    "weightKg": 1300
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 3,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Sinraptor was a big meat-eater from China, about 7.6 m long.",
+      "Its name means \"Chinese robber\".",
+      "Even though it has \"raptor\" in its name, it was not a close cousin of Velociraptor.",
+      "It had flat, blade-like teeth with saw edges, a lot like Allosaurus."
+    ],
+    "expert": [
+      "It was a metriacanthosaurid (a family of Asian meat-eaters related to Allosaurus); older books call the family Sinraptoridae.",
+      "Its skull was about 90 cm long, and the holotype (the specimen it was named from) was a subadult (not fully grown).",
+      "It was found in 1987 by a joint Chinese and Canadian expedition and described by Philip Currie and Zhao Xijin.",
+      "One skull has healed tooth gouges and punctures, so this animal survived an injury."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/sinraptor.svg",
+    "alt": "A drawing of Sinraptor standing side-on, a big two-legged meat-eater with a long, deep head with low ridges on the snout, short arms, strong legs and a long, heavy tail.",
+    "credit": "dinoverse-sinraptor-image"
+  },
+  "footprint": {
+    "file": "images/footprints/sinraptor.svg",
+    "alt": "A large footprint with three long, thick toes ending in sharp claw marks.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/sinraptor-life.glb",
+      "lod": "models/sinraptor-life-lod.glb",
+      "print": "models/print/sinraptor-life.stl",
+      "credit": "dinoverse-sinraptor-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 3.09, 3.01],
+      "fact": "Its big skull was about 90 cm long, and it was still growing!"
+    },
+    {
+      "id": "crest",
+      "label": "Nose ridges",
+      "view": "life",
+      "position": [-0.02, 3.11, 2.96],
+      "fact": "Low, rough bony ridges ran along the top of its snout to small bumps by its eyes."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.2, 2.39, 3.37],
+      "fact": "Its flat, blade-like teeth had saw edges for slicing meat."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.54, 1.59, 0.55],
+      "fact": "It walked on two strong legs, and was nearly 3 m tall."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.25, 2.02, -1.58],
+      "fact": "Its long, heavy tail balanced its big head as it walked."
+    }
+  ],
+  "quiz": ["q-sinraptor-001", "q-sinraptor-002", "q-sinraptor-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/sinraptor-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/sinraptor.json), a simplified reconstruction. 7.6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/sinraptor-call.mp3",
+      "description": "A low, rasping growl that rumbles in the throat.",
+      "credit": "dinoverse-sinraptor-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/sinraptor-footsteps.mp3",
+      "description": "Heavy, steady thumps on two big feet.",
+      "credit": "dinoverse-sinraptor-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/sinraptor.webp"
+}

@@ -1,0 +1,128 @@
+/* At a glance: five numbers, one row on a wide screen; on a phone the last spans the row. */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap-controls);
+  margin: var(--gap-block) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 48rem) {
+  .stats {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .stats li:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* A number over its label: one item, the same inset on every side. */
+.stats li {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-pair);
+  padding: var(--inset-card);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.35;
+}
+
+.statNumber {
+  display: block;
+  color: var(--color-text);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-heavy);
+  line-height: 1.2;
+}
+
+/* A button that follows a list or a note in a section. */
+.after {
+  margin-top: var(--gap-block);
+}
+
+.found {
+  display: flex;
+  gap: var(--gap-pair);
+  align-items: center;
+  padding: 0 var(--space-1);
+}
+
+.found svg {
+  flex: none;
+  color: var(--color-primary);
+}
+
+/* Quiz bests and finished games: name over result as one item, in a grid of small cards. */
+.scores {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: var(--gap-controls);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.score {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-pair);
+  padding: var(--inset-card);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.stars {
+  color: var(--color-accent);
+  letter-spacing: 0.1em;
+}
+
+.creations {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  gap: var(--gap-grid);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.creation {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-height: 48px;
+  height: 100%;
+  padding: var(--inset-tile);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  color: var(--color-text);
+  text-decoration: none;
+  transition: transform var(--motion-normal) var(--motion-ease);
+}
+
+.creation:hover {
+  transform: translateY(-4px);
+}
+
+/* The art inside a creation card is concentric with it. */
+.creation > :first-child {
+  border-radius: calc(var(--radius-md) - var(--inset-tile) + 2px);
+}
+
+.creation > :last-child {
+  padding: 0 var(--space-1) var(--space-1);
+}
+
+.subhead {
+  margin-top: var(--gap-block);
+}

@@ -1,0 +1,122 @@
+{
+  "id": "glacialisaurus",
+  "name": "Glacialisaurus",
+  "pronunciation": {
+    "text": "GLAY-see-AL-ih-SORE-us",
+    "audio": "audio/names/glacialisaurus.mp3"
+  },
+  "meaning": "Icy lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 190,
+    "to": 182
+  },
+  "regions": ["Antarctica"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 6.5,
+    "heightM": 2,
+    "weightKg": 4000
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Glacialisaurus was a big plant-eater about 6 m long, from Antarctica.",
+      "Its name means \"icy lizard\", because it was found near the Beardmore Glacier.",
+      "Its bones were found high on a mountain, about 4,000 m up.",
+      "Back then, the climate was more even across the world, and Antarctica was joined to other lands."
+    ],
+    "expert": [
+      "It is known only from parts of a foot, an ankle and a thigh bone.",
+      "Its thigh bone was found right next to bones of the crested meat-eater Cryolophosaurus.",
+      "It was a massospondylid, a family of early long-necked dinosaurs found on every continent except Australia.",
+      "It shows that early sauropodomorphs probably lived alongside true sauropods for a long time."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/glacialisaurus.svg",
+    "alt": "A drawing of Glacialisaurus standing side-on on four sturdy legs, a big plant-eater with a small head, a long neck and a long tail.",
+    "credit": "dinoverse-glacialisaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/glacialisaurus.svg",
+    "alt": "A broad footprint with four toes, three of them long and clawed.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/glacialisaurus-life.glb",
+      "lod": "models/glacialisaurus-life-lod.glb",
+      "print": "models/print/glacialisaurus-life.stl",
+      "credit": "dinoverse-glacialisaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.94, 2.9],
+      "fact": "Like its relatives, it probably had a small head with leaf-shaped teeth."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.21, 1.45, 2.03],
+      "fact": "It probably had a long neck, like other early long-necked dinosaurs."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.43, 0.1, 1.33],
+      "fact": "Its hand was probably short and wide, with a large thumb claw."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.52, 0.94, -0.11],
+      "fact": "Its thigh bone would have been about 60 cm long when whole."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.45, 0.12, -0.21],
+      "fact": "Its name-bearing fossil is a set of ankle and foot bones, still joined together."
+    }
+  ],
+  "quiz": ["q-glacialisaurus-001", "q-glacialisaurus-002", "q-glacialisaurus-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/glacialisaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/glacialisaurus.json), a simplified reconstruction. 6.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/glacialisaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/glacialisaurus-call.mp3",
+      "description": "Deep, low moans.",
+      "credit": "dinoverse-glacialisaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/glacialisaurus-footsteps.mp3",
+      "description": "Slow, heavy, crunching steps.",
+      "credit": "dinoverse-glacialisaurus-sounds"
+    }
+  }
+}

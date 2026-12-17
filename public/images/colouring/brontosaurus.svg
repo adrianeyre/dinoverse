@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 664 384" role="img" aria-label="Brontosaurus colouring page"><title>Brontosaurus colouring page</title>
+  <g fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M210 190 C150 200 70 226 4 266 C82 244 158 232 220 232 Z"/>
+  <path d="M236 228 L232 322 L262 322 L266 236 Z" fill="#ffffff"/>
+  <path d="M356 230 L358 322 L388 322 L384 232 Z" fill="#ffffff"/>
+  <path d="M192 200 C205 145 300 128 372 146 C412 156 428 190 418 222 C402 256 300 264 236 250 C204 242 186 226 192 200 Z"/>
+  <path d="M250 222 C258 260 250 292 254 322 L292 322 C290 292 294 262 288 230 Z"/>
+  <path d="M366 222 C374 262 370 292 374 322 L410 322 C406 292 408 258 400 226 Z"/>
+  <path d="M378 156 C418 132 456 100 498 82 C522 72 552 70 574 76 C586 82 586 94 576 98 C556 102 534 100 516 108 C478 128 446 168 412 206 Z"/>
+  </g>
+  <circle cx="560" cy="82" r="4" fill="#000000"/>
+  <circle cx="561" cy="81" r="1.4" fill="#ffffff"/>
+</svg>

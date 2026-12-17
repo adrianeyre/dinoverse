@@ -1,0 +1,122 @@
+{
+  "id": "eodromaeus",
+  "name": "Eodromaeus",
+  "pronunciation": {
+    "text": "EE-oh-DROH-mee-us",
+    "audio": "audio/names/eodromaeus.mp3"
+  },
+  "meaning": "Dawn runner",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 231,
+    "to": 229
+  },
+  "regions": ["South America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 1.2,
+    "heightM": 0.5,
+    "weightKg": 6
+  },
+  "stats": {
+    "speedKph": 32,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Eodromaeus means \"dawn runner\". It was a small, speedy meat-eater.",
+      "It was about 1.2 m long and weighed about as much as a pet cat.",
+      "It lived about 230 million years ago in Argentina.",
+      "It had a long neck, a long tail and sharp claws on its hands."
+    ],
+    "expert": [
+      "Its discoverers think it was an early relative of the theropods (meat-eating dinosaurs), the line that later led to T. rex and to birds. Some later studies disagree.",
+      "It had blade-like, stabbing teeth and grasping hands with five fingers; the fourth and fifth were small.",
+      "Pits in its neck bones probably held air sacs (air-filled pockets linked to the lungs), like those of birds.",
+      "It was described in 2011 from two skeletons found side by side; six specimens are now known. Paul Sereno estimated it could run about 32 km/h."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/eodromaeus.svg",
+    "alt": "A drawing of Eodromaeus standing side-on on two long legs, a small, lightly built dinosaur with a long neck, a low head, short clawed arms and a long tail.",
+    "credit": "dinoverse-eodromaeus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/eodromaeus.svg",
+    "alt": "A small, narrow footprint with three thin toes, each ending in a sharp point.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/eodromaeus-life.glb",
+      "lod": "models/eodromaeus-life-lod.glb",
+      "print": "models/print/eodromaeus-life.stl",
+      "credit": "dinoverse-eodromaeus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.02, 0.46, 0.56],
+      "fact": "Its teeth were like small blades, good for stabbing and slicing meat."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.03, 0.41, 0.4],
+      "fact": "Its neck was long. Little pits in the bones probably held air sacs, like a bird's."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.05, 0.19, 0.4],
+      "fact": "Its grasping hands had sharp claws for catching small animals."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.06, 0.27, 0.16],
+      "fact": "Its long legs made it a fast runner, perhaps about 32 km/h."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.03, 0.34, -0.21],
+      "fact": "Its long tail helped it balance as it dashed about."
+    }
+  ],
+  "quiz": ["q-eodromaeus-001", "q-eodromaeus-002", "q-eodromaeus-003"],
+  "tags": ["theropod", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/eodromaeus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/eodromaeus.json), a simplified reconstruction. 1.2 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/eodromaeus-call.mp3",
+      "description": "Short, sharp yips and chatters.",
+      "credit": "dinoverse-eodromaeus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/eodromaeus-footsteps.mp3",
+      "description": "Very quick, light steps, like a running bird.",
+      "credit": "dinoverse-eodromaeus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/eodromaeus.webp"
+}

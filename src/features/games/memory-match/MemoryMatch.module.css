@@ -1,0 +1,228 @@
+/*
+ * The game is as wide as its board, so the status line's edges line up with the cards. The board
+ * size comes from useBoardFit (--cols, --card, --board-width); before it is measured, or without
+ * layout, a plain three- or four-column grid is used.
+ */
+.game {
+  inline-size: min(100%, 40rem);
+  margin: 0 auto;
+}
+
+.game[data-fitted='true'] {
+  inline-size: min(100%, max(var(--board-width), 20rem));
+}
+
+/*
+ * Progress and feedback share one line of a fixed height. The feedback is short and clamped to
+ * two lines, and the Finish button replaces it in the same space, so nothing above the board
+ * ever changes height while the game is played.
+ */
+.status {
+  container-type: inline-size;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap-controls);
+  block-size: var(--tap-target);
+  margin-block-end: var(--gap-controls);
+}
+
+.progress {
+  flex: none;
+  font-size: var(--font-size-sm);
+  white-space: nowrap;
+}
+
+.feedback {
+  display: -webkit-box;
+  min-inline-size: 0;
+  margin: 0;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.2;
+  text-align: end;
+}
+
+.finish {
+  flex: none;
+  padding-inline: var(--space-4);
+}
+
+/* On a narrow board the button says just "Finish"; its full name stays for screen readers. */
+@container (max-width: 26rem) {
+  .finishLead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap-controls);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.game[data-level='expert'] .grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.game[data-fitted='true'] .grid {
+  grid-template-columns: repeat(var(--cols), var(--card));
+  justify-content: center;
+}
+
+/* Only when even the smallest cards cannot fit: the board scrolls, the status line stays. */
+.grid[data-scrolls='true'] {
+  max-block-size: var(--board-max-height);
+  padding: var(--space-1);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.cell {
+  position: relative;
+}
+
+.card,
+.card:hover,
+.card:active {
+  background: none;
+  box-shadow: none;
+}
+
+.card {
+  display: block;
+  position: relative;
+  inline-size: 100%;
+  aspect-ratio: 3 / 4;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-md);
+  perspective: 50rem;
+}
+
+.card[data-matched='true'] {
+  cursor: default;
+}
+
+.card[data-matched='true']:active {
+  transform: none;
+}
+
+/* The two faces turn together: a transform only, so the card's box never changes. */
+.inner {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform var(--motion-normal) var(--motion-ease);
+}
+
+.card[data-face-up='true'] .inner {
+  transform: rotateY(180deg);
+}
+
+.face {
+  container-type: size;
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--space-2);
+  overflow: hidden;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-button);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.back {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.backArt {
+  font-size: clamp(3rem, 55cqi, 5rem);
+  line-height: 1;
+}
+
+.front {
+  /* The picture or name above, a band at the bottom for the read-aloud button. */
+  grid-template-rows: minmax(0, 1fr) var(--tap-target);
+  gap: var(--space-1);
+  transform: rotateY(180deg);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.card[data-matched='true'] .front {
+  border-color: var(--color-primary);
+  background: var(--color-surface-alt);
+}
+
+.picture {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+.print {
+  max-block-size: 100%;
+  padding: var(--space-1);
+  /* Concentric with the card: its radius minus the 8px inset. */
+  border-radius: calc(var(--radius-md) - var(--space-2));
+  background: var(--color-ground);
+}
+
+/*
+ * Long names (Pachycephalosaurus) shrink so their longest word fits the card (a heavy letter is
+ * about 0.62em wide); only on the smallest cards do they break, with a hyphen where possible.
+ */
+.name {
+  font-size: clamp(0.8125rem, calc(160cqi / var(--chars, 10)), var(--font-size-md));
+  font-weight: var(--font-weight-heavy);
+  line-height: var(--line-height-heading);
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  overflow-wrap: break-word;
+  text-align: center;
+}
+
+/*
+ * The read-aloud button is a sibling of the card (a button cannot hold a button), laid over the
+ * band kept free at the bottom of the face, so it never covers the picture.
+ */
+.speaker {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: calc(var(--space-2) + 2px);
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.speaker > * {
+  pointer-events: auto;
+}
+
+@media (forced-colors: active) {
+  .face {
+    border-color: CanvasText;
+  }
+
+  .card[data-matched='true'] .front {
+    border-width: 4px;
+    border-color: Highlight;
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A broad footprint with three wide, blunt toes, and a small hand print in front of it.">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="176" rx="35" ry="26"/>
+    <path d="M113.7 162.1 L87.6 116.8 A15.9 15.9 0 0 0 60.1 132.7 L86.3 177.9 Z"/>
+    <path d="M118.0 170.0 L118.0 116.2 A18.0 18.0 0 0 0 82.0 116.2 L82.0 170.0 Z"/>
+    <path d="M113.9 178.0 L138.5 135.4 A16.0 16.0 0 0 0 110.7 119.3 L86.1 162.0 Z"/>
+    <path d="M74 64 C78 46 122 46 126 64 C118 74 82 74 74 64 Z"/>
+  </g>
+</svg>

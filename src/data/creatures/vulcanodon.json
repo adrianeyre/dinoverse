@@ -1,0 +1,129 @@
+{
+  "id": "vulcanodon",
+  "name": "Vulcanodon",
+  "pronunciation": {
+    "text": "vul-KAN-oh-don",
+    "audio": "audio/names/vulcanodon.mp3"
+  },
+  "meaning": "Volcano tooth",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 199,
+    "to": 188
+  },
+  "regions": ["Africa"],
+  "habitat": "desert",
+  "size": {
+    "lengthM": 11,
+    "heightM": 3.3,
+    "weightKg": 3500
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Vulcanodon was one of the first sauropods, the long-necked plant-eaters.",
+      "It walked on four legs like pillars.",
+      "Its name means 'volcano tooth', but the teeth found with it came from a meat-eater!",
+      "It was found on a small island in Lake Kariba, in Zimbabwe."
+    ],
+    "expert": [
+      "It is one of the most basal (earliest-branching) sauropods. Its legs and hips mix features of older 'prosauropods' with those of later giant sauropods.",
+      "Michael Raath named it in 1972. He thought it lay between old lava flows, hence 'volcano', but it actually came from sandstone just below them.",
+      "The knife-shaped teeth found with the skeleton belong to a theropod (meat-eating dinosaur) that may have fed on the body after it died.",
+      "Its feet were semiplantigrade (partly flat on the ground), and Vulcanodon is the earliest animal known to stand this way."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/vulcanodon.svg",
+    "alt": "A drawing of Vulcanodon standing side-on on four pillar-like legs, a long-necked plant-eater with a small head, a deep body and a long tapering tail.",
+    "credit": "dinoverse-vulcanodon-image"
+  },
+  "footprint": {
+    "file": "images/footprints/vulcanodon.svg",
+    "alt": "A big rounded footprint with short, broad toe marks and one larger claw mark at the side.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/vulcanodon-life.glb",
+      "lod": "models/vulcanodon-life-lod.glb",
+      "print": "models/print/vulcanodon-life.stl",
+      "credit": "dinoverse-vulcanodon-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 3.24, 4.92],
+      "fact": "No Vulcanodon skull has been found, so its head is modelled on relatives."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.44, 2.43, 3.22],
+      "fact": "Its neck has not been found either, but like other sauropods it was probably long."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.77, 1.52, -0.4],
+      "fact": "Its legs were straight like pillars. Its front legs were about three-quarters as long as its back legs."
+    },
+    {
+      "id": "foot",
+      "label": "Claws",
+      "view": "life",
+      "position": [-0.71, 0.26, -0.48],
+      "fact": "The first toe of each back foot had a big flat claw. The others had broad claws, like nails."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.64, 2.51, -0.46],
+      "fact": "Four backbones were joined together in its hips, one more than in older relatives, to carry its weight."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.3, 1.97, -2.71],
+      "fact": "Twelve bones from the front of its tail were found, still joined together."
+    }
+  ],
+  "quiz": ["q-vulcanodon-001", "q-vulcanodon-002", "q-vulcanodon-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/vulcanodon-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/vulcanodon.json), a simplified reconstruction. 11 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/vulcanodon-call.mp3",
+      "description": "A deep, booming rumble, like a far-off foghorn.",
+      "credit": "dinoverse-vulcanodon-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/vulcanodon-footsteps.mp3",
+      "description": "Slow, heavy thuds on four big feet.",
+      "credit": "dinoverse-vulcanodon-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/vulcanodon.webp"
+}

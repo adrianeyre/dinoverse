@@ -1,0 +1,129 @@
+{
+  "id": "stegosaurus",
+  "name": "Stegosaurus",
+  "pronunciation": {
+    "text": "STEG-oh-SORE-us",
+    "audio": "audio/names/stegosaurus.mp3"
+  },
+  "meaning": "Roof lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 155,
+    "to": 145
+  },
+  "regions": ["North America", "Europe"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 9,
+    "heightM": 4,
+    "weightKg": 5000
+  },
+  "stats": {
+    "speedKph": 16,
+    "biteForce": 1,
+    "armour": 4
+  },
+  "facts": {
+    "easy": [
+      "Stegosaurus had big flat plates standing up along its back.",
+      "It had sharp spikes at the end of its tail.",
+      "It ate plants, and its head was tiny compared with its body.",
+      "It lived in the Jurassic, millions of years before T. rex."
+    ],
+    "expert": [
+      "Its name means \"roof lizard\". The scientist who named it first thought the plates lay flat on its back, like roof tiles.",
+      "The plates were not joined to its skeleton. They grew in its skin, in two rows that took turns down its back.",
+      "Its brain was only about the size of a plum, perhaps 80 grams, in an animal that weighed several tonnes.",
+      "Sophie, the most complete Stegosaurus skeleton ever found, is on show at the Natural History Museum in London."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/stegosaurus.svg",
+    "alt": "A drawing of Stegosaurus standing side-on, with tall plates along its back, a small head and a spiked tail.",
+    "credit": "dinoverse-stegosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/stegosaurus.svg",
+    "alt": "A wide footprint with three short, blunt, hoof-like toes, and a small round hand print with five tiny toes in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/stegosaurus-life.glb",
+      "lod": "models/stegosaurus-life-lod.glb",
+      "print": "models/print/stegosaurus-life.stl",
+      "credit": "pusztaiandras-stegosaurus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "plates",
+      "label": "Plates",
+      "view": "life",
+      "position": [-0.22, 3.96, 0.33],
+      "fact": "The biggest plates, over the hips, could be about 1 metre tall. They may have been for showing off, or for warming up and cooling down."
+    },
+    {
+      "id": "tail-spikes",
+      "label": "Tail spikes",
+      "view": "life",
+      "position": [0, 2.06, -4.54],
+      "fact": "Its spiked tail was a powerful weapon against meat-eaters such as Allosaurus."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0.01, 1.38, 4.54],
+      "fact": "Its small head stayed low, which was handy for munching low-growing plants."
+    },
+    {
+      "id": "eyes",
+      "label": "Eyes",
+      "view": "life",
+      "position": [0.36, 1.75, 3.84],
+      "fact": "Its eyes were on the sides of its narrow head, giving it a wide view to watch for predators."
+    },
+    {
+      "id": "front-legs",
+      "label": "Front legs",
+      "view": "life",
+      "position": [0.91, 0.21, 1.3],
+      "fact": "Its front legs were much shorter than its back legs, so its head stayed low, near the plants it ate."
+    },
+    {
+      "id": "back-legs",
+      "label": "Back legs",
+      "view": "life",
+      "position": [0.98, 1.6, -0.47],
+      "fact": "Its long back legs made its hips the highest point of its body."
+    }
+  ],
+  "quiz": ["q-stego-001", "q-stego-002", "q-stego-003"],
+  "tags": ["popular", "armoured", "hero"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/stegosaurus-life-ar.glb"
+    },
+    "notes": "Life: PAndras' (PusztaiAndras) sculpt (CC BY 4.0), 9 m long along +Z, feet on y=0, origin at ground centre. No Fossil model yet: no suitably licensed, complete skeleton was found. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/stegosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/stegosaurus-call.mp3",
+      "description": "A slow, breathy huff and hiss, twice, with a soft low hum underneath.",
+      "credit": "dinoverse-stegosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/stegosaurus-footsteps.mp3",
+      "description": "Plodding steps on four short legs, with a gentle thump each time.",
+      "credit": "dinoverse-stegosaurus-sounds"
+    }
+  }
+}

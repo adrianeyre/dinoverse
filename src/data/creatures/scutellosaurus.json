@@ -1,0 +1,122 @@
+{
+  "id": "scutellosaurus",
+  "name": "Scutellosaurus",
+  "pronunciation": {
+    "text": "skoo-TEL-oh-SOR-us",
+    "audio": "audio/names/scutellosaurus.mp3"
+  },
+  "meaning": "Little shield lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 196,
+    "to": 184
+  },
+  "regions": ["North America"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 1.3,
+    "heightM": 0.5,
+    "weightKg": 3
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 0,
+    "armour": 2
+  },
+  "facts": {
+    "easy": [
+      "Scutellosaurus was a small plant-eater, about as long as a bathtub.",
+      "Hundreds of little bony studs covered its back and tail, like a coat of armour.",
+      "It weighed about as much as a pet cat.",
+      "It lived in Arizona, in the USA, early in the Jurassic."
+    ],
+    "expert": [
+      "It is one of the most basal (earliest-branching) thyreophorans, the group of armoured dinosaurs that later included Stegosaurus and Ankylosaurus.",
+      "The first skeleton alone had more than 300 osteoderms (bony plates in the skin), set in rows along its neck, back and tail.",
+      "Unlike its later, heavier relatives, it was light enough to run on its hind legs, and its very long tail may have helped balance its armoured body.",
+      "It is the commonest dinosaur in the Kayenta Formation (a layer of river rocks in northern Arizona); more than 70 individuals have been collected."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/scutellosaurus.svg",
+    "alt": "A drawing of Scutellosaurus standing side-on on two legs, a small slim dinosaur with a little head, short arms, rows of small bony studs along its back and a very long tail.",
+    "credit": "dinoverse-scutellosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/scutellosaurus.svg",
+    "alt": "A tiny, narrow footprint with three slim toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/scutellosaurus-life.glb",
+      "lod": "models/scutellosaurus-life-lod.glb",
+      "print": "models/print/scutellosaurus-life.stl",
+      "credit": "dinoverse-scutellosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "armour",
+      "label": "Armour",
+      "view": "life",
+      "position": [-0.03, 0.37, -0.01],
+      "fact": "Rows of small bony studs ran down its neck, back and tail. They were too small to be spikes, but helped protect it."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.45, 0.57],
+      "fact": "Its head was small, with little leaf-shaped teeth for nibbling plants."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.07, 0.25, 0.23],
+      "fact": "Its back legs were much longer than its arms, so it could run on two legs."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.05, 0.2, 0.45],
+      "fact": "Its short arms may have let it walk on all fours when it was feeding."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.03, 0.31, -0.19],
+      "fact": "Its tail was extra long, more than half its length. It may have helped balance the heavy armour."
+    }
+  ],
+  "quiz": ["q-scutellosaurus-001", "q-scutellosaurus-002", "q-scutellosaurus-003"],
+  "tags": ["armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/scutellosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/scutellosaurus.json), a simplified reconstruction. 1.3 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/scutellosaurus-call.mp3",
+      "description": "Soft, quick chirrups and squeaks, like a small bird calling from a bush.",
+      "credit": "dinoverse-scutellosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/scutellosaurus-footsteps.mp3",
+      "description": "Very light, quick patters on two small feet.",
+      "credit": "dinoverse-scutellosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/scutellosaurus.webp"
+}

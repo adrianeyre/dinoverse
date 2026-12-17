@@ -1,0 +1,122 @@
+{
+  "id": "futalognkosaurus",
+  "name": "Futalognkosaurus",
+  "pronunciation": {
+    "text": "FOO-tah-LONG-koh-SOR-us",
+    "audio": "audio/names/futalognkosaurus.mp3"
+  },
+  "meaning": "Giant chief lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 90,
+    "to": 87
+  },
+  "regions": ["South America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 26,
+    "heightM": 10.8,
+    "weightKg": 35000
+  },
+  "stats": {
+    "speedKph": 7,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Futalognkosaurus was a giant long-necked plant-eater from Argentina.",
+      "Its name means \"giant chief lizard\" in Mapudungun, the language of the local Mapuche people.",
+      "It was about 26 m long, longer than two buses.",
+      "It is one of the most complete giant dinosaurs ever found."
+    ],
+    "expert": [
+      "Three specimens together make up about 70% of its skeleton, including a complete neck.",
+      "Its neck bones had very tall, sail-shaped spines, making the neck over a metre deep in places.",
+      "Its body probably washed into a river, which later became an oxbow lake. Fish and leaves were trapped there too.",
+      "Its closest relative was Mendozasaurus. Together they form a group called Lognkosauria, known for strong, huge necks."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/futalognkosaurus.svg",
+    "alt": "A drawing of Futalognkosaurus standing side-on on four pillar-like legs, a giant plant-eater with a very long, deep neck, a small head, a huge rounded body and a long tail.",
+    "credit": "dinoverse-futalognkosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/futalognkosaurus.svg",
+    "alt": "A huge round footprint with short, blunt toes, and a horseshoe-shaped hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/futalognkosaurus-life.glb",
+      "lod": "models/futalognkosaurus-life-lod.glb",
+      "print": "models/print/futalognkosaurus-life.stl",
+      "credit": "dinoverse-futalognkosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 10.57, 11.68],
+      "fact": "No skull has been found, so its head is based on its relatives."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-1, 7.39, 6.88],
+      "fact": "Its 14 neck bones had tall, sail-like spines, making the neck very deep."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [-0.01, 7.36, -0.44],
+      "fact": "Ten back bones with ribs were found in the first skeleton."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-1.85, 5.56, -2.31],
+      "fact": "Its hips were massive, nearly 3 m wide."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.69, 4.29, -7.12],
+      "fact": "Only one tail bone has been found, so its true length is uncertain."
+    }
+  ],
+  "quiz": ["q-futalognkosaurus-001", "q-futalognkosaurus-002", "q-futalognkosaurus-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/futalognkosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/futalognkosaurus.json), a simplified reconstruction. 26 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/futalognkosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/futalognkosaurus-call.mp3",
+      "description": "Deep, rumbling bellows.",
+      "credit": "dinoverse-futalognkosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/futalognkosaurus-footsteps.mp3",
+      "description": "Slow, earth-shaking thuds.",
+      "credit": "dinoverse-futalognkosaurus-sounds"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A huge oval footprint with three claw marks along one side, and a small horseshoe-shaped hand print in front of it. It was made by an animal that walked on four big legs">
+  <g fill="#6b4f2e">
+    <path d="M100 20 C126 20 140 30 140 42 C140 52 132 54 124 48 C116 42 108 40 100 40 C92 40 84 42 76 48 C68 54 60 52 60 42 C60 30 74 20 100 20 Z"/>
+    <ellipse cx="104" cy="144" rx="56" ry="70"/>
+    <path d="M58 104 L36 78 L68 94 Z"/>
+    <path d="M70 90 L58 60 L82 82 Z"/>
+    <path d="M88 80 L84 50 L100 78 Z"/>
+  </g>
+</svg>

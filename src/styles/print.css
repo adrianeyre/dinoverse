@@ -1,0 +1,120 @@
+/*
+ * Print stylesheet (PRD C7). Pages print as black text on white paper, with no navigation,
+ * no buttons and no 3D canvas. The page size is left to the printer, so the same rules fit
+ * A4 and US Letter; margins are small enough for both.
+ *
+ * Helpers for any page:
+ *   .print-only  shown only on paper (for example a static picture in place of the 3D viewer)
+ *   .no-print    never printed
+ */
+
+@page {
+  margin: 12mm;
+}
+
+.print-only {
+  display: none !important;
+}
+
+@media print {
+  /* Black on white, whatever the screen theme (high contrast is dark on screen). */
+  :root,
+  :root[data-contrast='high'] {
+    color-scheme: light;
+    --color-bg: #ffffff;
+    --color-surface: #ffffff;
+    --color-surface-alt: #ffffff;
+    --color-text: #000000;
+    --color-text-muted: #000000;
+    --color-link: #000000;
+    --color-border: #000000;
+    --shadow-card: none;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+
+  h1 {
+    font-size: 24pt;
+  }
+
+  h2 {
+    font-size: 16pt;
+  }
+
+  h3 {
+    font-size: 13pt;
+  }
+
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  /* Nothing to tap on paper. */
+  .no-print,
+  button,
+  .button,
+  input,
+  select,
+  canvas,
+  model-viewer,
+  [role='application'] {
+    display: none !important;
+  }
+
+  /* …except a heading that is itself a button, such as a Creature's tap-to-hear name. */
+  :is(h1, h2, h3) > button {
+    display: inline !important;
+    min-height: 0;
+    padding: 0;
+    border: none;
+    background: none !important;
+    color: inherit !important;
+    font: inherit;
+  }
+
+  a {
+    color: #000000;
+    text-decoration: none;
+  }
+
+  /* Long names and words wrap instead of running off the page. */
+  h1,
+  h2,
+  h3,
+  p,
+  li,
+  dd {
+    overflow-wrap: anywhere;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  li,
+  dl > div,
+  figure,
+  img,
+  article {
+    break-inside: avoid;
+  }
+
+  img,
+  svg {
+    max-width: 100% !important;
+  }
+}

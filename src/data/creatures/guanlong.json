@@ -1,0 +1,122 @@
+{
+  "id": "guanlong",
+  "name": "Guanlong",
+  "pronunciation": {
+    "text": "GWAN-long",
+    "audio": "audio/names/guanlong.mp3"
+  },
+  "meaning": "Crowned dragon",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 161,
+    "to": 157
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 3,
+    "heightM": 1.5,
+    "weightKg": 125
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Guanlong had a tall, thin crest on its head, like a crown.",
+      "It was an early cousin of Tyrannosaurus rex, but only about 3 m long.",
+      "Unlike T. rex, it had three long fingers on each hand.",
+      "Its name means \"crowned dragon\" in Chinese."
+    ],
+    "expert": [
+      "It is one of the earliest known tyrannosauroids (the group that includes T. rex), living about 92 million years before Tyrannosaurus.",
+      "Its crest was pneumatic (filled with air spaces) and very delicate, so it was probably for display rather than fighting.",
+      "Two skeletons were found together: an adult that died at about 12 years old and a juvenile of about 6, aged from growth rings in their bones.",
+      "The juvenile's crest was small and only on the snout, so the crest grew bigger as the animal grew up."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/guanlong.svg",
+    "alt": "A drawing of Guanlong standing side-on, a slim two-legged meat-eater with a tall, thin crest along its snout, long three-fingered arms, long legs and a long tail.",
+    "credit": "dinoverse-guanlong-image"
+  },
+  "footprint": {
+    "file": "images/footprints/guanlong.svg",
+    "alt": "A slim footprint with three long, narrow toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/guanlong-life.glb",
+      "lod": "models/guanlong-life-lod.glb",
+      "print": "models/print/guanlong-life.stl",
+      "credit": "dinoverse-guanlong-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Crest",
+      "view": "life",
+      "position": [0, 1.54, 1.18],
+      "fact": "A tall, thin, air-filled crest ran along its snout. It was probably for showing off."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [-0.01, 1.23, 1.25],
+      "fact": "Young Guanlong had bigger eyes and shorter snouts than grown-ups."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.12, 0.41, 0.92],
+      "fact": "It had three long, clawed fingers. Later tyrannosaurs like T. rex had only two."
+    },
+    {
+      "id": "back",
+      "label": "Feathers?",
+      "view": "life",
+      "position": [0, 0.98, 0.35],
+      "fact": "It may have had a coat of simple, fuzzy feathers like its relative Dilong, but none have been found."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.17, 0.62, 0.3],
+      "fact": "Young Guanlong had longer lower legs for their size than the adults."
+    }
+  ],
+  "quiz": ["q-guanlong-001", "q-guanlong-002", "q-guanlong-003"],
+  "tags": ["theropod", "crested"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/guanlong-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/guanlong.json), a simplified reconstruction. 3 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/guanlong-call.mp3",
+      "description": "Sharp, rising barks and squawks.",
+      "credit": "dinoverse-guanlong-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/guanlong-footsteps.mp3",
+      "description": "Quick, light, springy steps on two feet.",
+      "credit": "dinoverse-guanlong-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/guanlong.webp"
+}

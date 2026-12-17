@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+playwright-report
+test-results
+blob-report
+*.tsbuildinfo
+.DS_Store
+.vite
+.impeccable
+.claude/worktrees
+__pycache__/

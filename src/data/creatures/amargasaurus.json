@@ -1,0 +1,136 @@
+{
+  "id": "amargasaurus",
+  "name": "Amargasaurus",
+  "pronunciation": {
+    "text": "ah-MAR-gah-SORE-us",
+    "audio": "audio/names/amargasaurus.mp3"
+  },
+  "meaning": "Lizard from La Amarga",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 130,
+    "to": 120
+  },
+  "regions": ["South America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 10,
+    "heightM": 3.5,
+    "weightKg": 4000
+  },
+  "stats": {
+    "speedKph": 12,
+    "biteForce": 1,
+    "armour": 2
+  },
+  "facts": {
+    "easy": [
+      "Amargasaurus had two rows of tall spines on its neck.",
+      "It ate plants.",
+      "It lived in Argentina, in South America.",
+      "It was small for a long-necked dinosaur."
+    ],
+    "expert": [
+      "Amargasaurus was a dicraeosaurid: one of a family of sauropods with shorter necks and spiny backs.",
+      "Its spines were neural spines (bony spikes on top of the backbones), the tallest about 60 cm long.",
+      "Marks where ligaments joined the bone suggest skin may have linked the spines into a double sail, but scientists still argue about it.",
+      "Its only skeleton was found in 1984 in Neuquén Province, Patagonia, and named in 1991 by Salgado and Bonaparte."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/amargasaurus.svg",
+    "alt": "A drawing of Amargasaurus side-on, with a long-necked body on four legs, a small head and two rows of tall, thin spines along its neck.",
+    "credit": "dinoverse-amargasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/amargasaurus.svg",
+    "alt": "A big oval footprint with three short claw marks at the front, and a small horseshoe-shaped hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/amargasaurus-life.glb",
+      "lod": "models/amargasaurus-life-lod.glb",
+      "print": "models/print/amargasaurus-life.stl",
+      "credit": "budiastuti1271-amargasaurus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "neck-spines",
+      "label": "Neck spines",
+      "view": "life",
+      "position": [-0.01, 5.19, 3.49],
+      "fact": "Two rows of very long spines ran along its neck. The tallest were about 60 cm, as long as a child's arm."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0.06, 3.71, 5.06],
+      "fact": "It probably held its head pointing down, which was good for eating low plants."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [0.33, 3.05, 2.16],
+      "fact": "Its neck was short for a sauropod, only about 2.4 m long."
+    },
+    {
+      "id": "hip-spines",
+      "label": "Back spines",
+      "view": "life",
+      "position": [0, 2.95, -1.15],
+      "fact": "Over its back and hips the spines were single and much shorter."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.64, 1.5, 0.6],
+      "fact": "It walked on four sturdy legs. Its leg bones were stronger than a rhino's."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [0.66, 0.19, -1.47],
+      "fact": "Most of its hands and feet were never found, so they are drawn from close relatives."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [0, 1.67, -3.44],
+      "fact": "It had a long tail, like other sauropods, but most of it has never been found."
+    }
+  ],
+  "quiz": ["q-amarga-001", "q-amarga-002", "q-amarga-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/amargasaurus-life-ar.glb"
+    },
+    "notes": "Life: budiastuti1271's Amargasaurus (CC BY 4.0), its two halves joined and painted with a self-made colour scheme (the sculpt has no colours). 10 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/amargasaurus-call.mp3",
+      "description": "A wavering, hooting hum, rising and falling like a big pigeon cooing.",
+      "credit": "dinoverse-amargasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/amargasaurus-footsteps.mp3",
+      "description": "Big, slow, heavy steps on four legs.",
+      "credit": "dinoverse-amargasaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/amargasaurus.webp"
+}

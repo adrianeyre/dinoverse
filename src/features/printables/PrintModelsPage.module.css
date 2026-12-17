@@ -1,0 +1,69 @@
+.intro {
+  max-width: var(--measure);
+  margin-bottom: var(--gap-block);
+}
+
+.intro > :last-child {
+  margin-bottom: 0;
+}
+
+.tips {
+  padding-left: var(--space-5);
+}
+
+.tips li + li {
+  margin-top: var(--gap-inline);
+}
+
+.list {
+  display: grid;
+  gap: var(--gap-grid);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  list-style: none;
+  margin: 0 0 var(--gap-section);
+  padding: 0;
+}
+
+/* A picture card (DESIGN.md, Cards): an even 12px inset, the picture's corners concentric with the card's. */
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-controls);
+  padding: var(--inset-tile);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+/* 2:1 and cropped from the bottom, so the render's pale horizon edge never shows. */
+.thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: 50% 100%;
+  border-radius: calc(var(--radius-md) - var(--inset-tile));
+  background: var(--color-ground);
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--gap-pair);
+}
+
+.name {
+  margin: 0;
+  font-size: var(--font-size-md);
+}
+
+.credit {
+  flex: 1;
+  margin: 0 0 var(--gap-controls);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.5;
+}

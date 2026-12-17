@@ -1,0 +1,51 @@
+{
+  "id": "protoceratops",
+  "name": "Protoceratops",
+  "length": 2.0,
+  "plan": "quad",
+  "foot": "quad",
+  "call": "grunt",
+  "body": {
+    "hip": 1.9,
+    "shoulder": 1.6,
+    "torso": 2.6,
+    "bulk": 1.15,
+    "depth": 0.95,
+    "neck": 0.6,
+    "neck_angle": 12,
+    "neck_r": 0.46,
+    "head": 1.5,
+    "head_h": 0.65,
+    "head_w": 0.52,
+    "snout": 0.5,
+    "head_tilt": -12,
+    "tail": 3.6,
+    "tail_r": 0.5,
+    "tail_droop": 0.4,
+    "feet": "toes",
+    "toes": 4,
+    "front_toes": 4,
+    "leg_r": 0.36,
+    "arm_r": 0.33,
+    "toe_len": 0.8
+  },
+  "extras": [
+    {
+      "kind": "frill",
+      "a": 0.05,
+      "w": 0.75,
+      "h": 1.25,
+      "angle": 50,
+      "thick": 0.1
+    }
+  ],
+  "colours": {
+    "back": "#7a6240",
+    "side": "#a88c5c",
+    "belly": "#e6d9b4",
+    "mottle": 0.28,
+    "frill": "#a87a4a",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84
+  }
+}

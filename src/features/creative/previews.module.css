@@ -1,0 +1,49 @@
+.creation {
+  display: block;
+  width: 100%;
+}
+
+.painting {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-inline);
+  width: 100%;
+}
+
+.picture {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  /* Concentric with the 16px card around it, 12px in (and its 2px border). */
+  border-radius: calc(var(--radius-md) - var(--space-3) + 2px);
+  background: linear-gradient(180deg, var(--color-viewer-top) 0%, var(--color-viewer-bottom) 100%);
+}
+
+.strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-pair);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 2px var(--space-2) 2px 2px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+}
+
+.chipColour {
+  width: 1rem;
+  height: 1rem;
+  border: 1px solid var(--color-text);
+  border-radius: 50%;
+}
+
+.chipLabel {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+}

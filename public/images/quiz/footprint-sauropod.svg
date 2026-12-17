@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A huge round footprint, like an elephant's, with small stubby toe marks at the front">
+  <rect width="200" height="220" fill="#e9d6ad" rx="16"/>
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="125" rx="70" ry="76"/>
+    <ellipse cx="52" cy="52" rx="12" ry="9"/>
+    <ellipse cx="80" cy="40" rx="12" ry="9"/>
+    <ellipse cx="112" cy="38" rx="12" ry="9"/>
+    <ellipse cx="142" cy="48" rx="12" ry="9"/>
+  </g>
+</svg>

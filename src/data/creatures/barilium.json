@@ -1,0 +1,129 @@
+{
+  "id": "barilium",
+  "name": "Barilium",
+  "pronunciation": {
+    "text": "bar-ILL-ee-um",
+    "audio": "audio/names/barilium.mp3"
+  },
+  "meaning": "Heavy hip bone",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 141,
+    "to": 137
+  },
+  "regions": ["Europe"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 8,
+    "heightM": 2.6,
+    "weightKg": 3500
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Barilium was a big, heavy plant-eater about 8 m long, from East Sussex in England.",
+      "Its name means \"heavy hip bone\".",
+      "It was so heavy that it probably spent most of its time walking on all four legs.",
+      "It lived alongside a smaller, lighter cousin called Hypselospinus."
+    ],
+    "expert": [
+      "Charles Dawson collected its bones in the 1880s, and the Natural History Museum in London bought them.",
+      "It was called a species of Iguanodon for more than 100 years, until it got its own name in 2010.",
+      "It had a scoop-like beak and shield-shaped cheek teeth for cropping and chewing lots of plants.",
+      "The spines on its backbone were short, like those of Camptosaurus, unlike the tall spines of Hypselospinus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/barilium.svg",
+    "alt": "A drawing of Barilium standing side-on on four sturdy legs, a big, heavy plant-eater with a long, beaked head, a bulky body and a long tail.",
+    "credit": "dinoverse-barilium-image"
+  },
+  "footprint": {
+    "file": "images/footprints/barilium.svg",
+    "alt": "A broad, three-toed footprint with thick, rounded toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/barilium-life.glb",
+      "lod": "models/barilium-life-lod.glb",
+      "print": "models/print/barilium-life.stl",
+      "credit": "dinoverse-barilium-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "mouth",
+      "label": "Beak and teeth",
+      "view": "life",
+      "position": [-0.16, 1.54, 3.64],
+      "fact": "A scoop-like beak cropped plants and shield-shaped cheek teeth chewed them."
+    },
+    {
+      "id": "hand",
+      "label": "Thumb spike",
+      "view": "life",
+      "position": [-0.58, 0.14, 2.15],
+      "fact": "Scientists think it had a thumb spike, like Iguanodon."
+    },
+    {
+      "id": "back",
+      "label": "Backbone",
+      "view": "life",
+      "position": [0, 2.61, 0.77],
+      "fact": "Its big back bones had short spines, like Camptosaurus's."
+    },
+    {
+      "id": "hips",
+      "label": "Heavy hips",
+      "view": "life",
+      "position": [-0.65, 2.35, -0.18],
+      "fact": "Its sturdy hip bone gave it its name, \"heavy hip bone\"."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.74, 1.45, -0.07],
+      "fact": "It was so heavy it probably walked on four legs most of the time."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.23, 1.9, -1.89],
+      "fact": "Its long tail helped balance its heavy body."
+    }
+  ],
+  "quiz": ["q-barilium-001", "q-barilium-002", "q-barilium-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/barilium-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/barilium.json), a simplified reconstruction. 8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/barilium.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/barilium-call.mp3",
+      "description": "Deep honks and rumbling grunts.",
+      "credit": "dinoverse-barilium-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/barilium-footsteps.mp3",
+      "description": "Heavy, plodding steps on four feet.",
+      "credit": "dinoverse-barilium-sounds"
+    }
+  }
+}

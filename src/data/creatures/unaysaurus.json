@@ -1,0 +1,122 @@
+{
+  "id": "unaysaurus",
+  "name": "Unaysaurus",
+  "pronunciation": {
+    "text": "oo-NYE-SORE-us",
+    "audio": "audio/names/unaysaurus.mp3"
+  },
+  "meaning": "Black water lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 226,
+    "to": 222
+  },
+  "regions": ["South America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 2.5,
+    "heightM": 1.2,
+    "weightKg": 70
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Unaysaurus was a plant-eater about 2.5 m long that walked on two legs.",
+      "It weighed about 70 kg, about as much as a grown-up person.",
+      "Its bones were found by the side of a road in southern Brazil in 1998.",
+      "Its name comes from a Tupi word meaning \"black water\", after the area where it was found."
+    ],
+    "expert": [
+      "It is one of the most complete dinosaur skeletons ever found in Brazil, with an almost complete skull.",
+      "It was first thought to be a close relative of Plateosaurus from Germany. This suggested animals could spread easily across the supercontinent Pangaea.",
+      "In 2018 it was placed in a new group, the Unaysauridae, with Macrocollum from Brazil.",
+      "In 2023 scientists described bones of a young Unaysaurus that was found with the first skeleton."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/unaysaurus.svg",
+    "alt": "A drawing of Unaysaurus standing side-on on two legs, with a small head, a long neck, shorter arms and a long tail.",
+    "credit": "dinoverse-unaysaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/unaysaurus.svg",
+    "alt": "A footprint with four toes, three of them long and clawed.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/unaysaurus-life.glb",
+      "lod": "models/unaysaurus-life-lod.glb",
+      "print": "models/print/unaysaurus-life.stl",
+      "credit": "dinoverse-unaysaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.14, 1.1],
+      "fact": "Its skull was found almost complete, with the lower jaw."
+    },
+    {
+      "id": "back",
+      "label": "Skeleton",
+      "view": "life",
+      "position": [0, 0.9, 0.16],
+      "fact": "Many of its bones were found still joined together, as they were in life."
+    },
+    {
+      "id": "belly",
+      "label": "Body",
+      "view": "life",
+      "position": [-0.09, 0.62, 0.25],
+      "fact": "It weighed about 70 kg, about as much as a grown-up person."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.15, 0.55, 0.1],
+      "fact": "It walked on two legs and stood about 70 to 80 cm tall."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.15, 0.05, 0.13],
+      "fact": "Foot bones of a young Unaysaurus are shaped just like the adult's."
+    }
+  ],
+  "quiz": ["q-unaysaurus-001", "q-unaysaurus-002", "q-unaysaurus-003"],
+  "tags": ["sauropodomorph", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/unaysaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/unaysaurus.json), a simplified reconstruction. 2.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/unaysaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/unaysaurus-call.mp3",
+      "description": "Low hoots and soft grunts.",
+      "credit": "dinoverse-unaysaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/unaysaurus-footsteps.mp3",
+      "description": "Steady, medium steps on two feet.",
+      "credit": "dinoverse-unaysaurus-sounds"
+    }
+  }
+}

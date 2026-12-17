@@ -1,0 +1,129 @@
+{
+  "id": "ingentia",
+  "name": "Ingentia",
+  "pronunciation": {
+    "text": "in-JEN-tee-ah",
+    "audio": "audio/names/ingentia.mp3"
+  },
+  "meaning": "First huge one",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 210,
+    "to": 205
+  },
+  "regions": ["South America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 10,
+    "heightM": 3.4,
+    "weightKg": 10000
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Ingentia was a giant plant-eater, about 8 to 10 m long, from Argentina.",
+      "Its name means \"first huge one\", because it was one of the first really big dinosaurs.",
+      "It may have weighed up to 10 tonnes, about as much as two elephants.",
+      "It had a long neck and a long tail."
+    ],
+    "expert": [
+      "It lived about 205 million years ago, about 30 million years before scientists had thought dinosaurs became giants.",
+      "Like later sauropods, it had air sacs linked to its lungs, which may have helped keep a big body cool.",
+      "Its bones show it grew in fast spurts, speeding up and slowing down with the seasons.",
+      "Scientists argue about whether it walked on two legs or four. Its hips and most of its legs have not been found."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/ingentia.svg",
+    "alt": "A drawing of Ingentia standing side-on on four legs, a huge plant-eater with a small head, a long neck, a bulky body and a long tail.",
+    "credit": "dinoverse-ingentia-image"
+  },
+  "footprint": {
+    "file": "images/footprints/ingentia.svg",
+    "alt": "A large, rounded footprint with short, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/ingentia-life.glb",
+      "lod": "models/ingentia-life-lod.glb",
+      "print": "models/print/ingentia-life.stl",
+      "credit": "dinoverse-ingentia-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.31, 2.53, 3.03],
+      "fact": "Its neck bones were short, tall and full of air spaces."
+    },
+    {
+      "id": "back",
+      "label": "Body",
+      "view": "life",
+      "position": [-0.02, 3.36, 0.48],
+      "fact": "Air sacs linked to its lungs may have helped its huge body stay cool."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.99, 1.42, 1.62],
+      "fact": "Its arms were bent, but strong enough to help hold up its body."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.9, 0.27, 1.84],
+      "fact": "One scientist thinks its hand does not look ideal for standing on."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.88, 0.29, -0.46],
+      "fact": "A whole right foot was found. It seems to have stood on bent, not straight, feet."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.27, 2.05, -2.48],
+      "fact": "Five of its tail bones have been found."
+    }
+  ],
+  "quiz": ["q-ingentia-001", "q-ingentia-002", "q-ingentia-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/ingentia-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/ingentia.json), a simplified reconstruction. 10 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/ingentia.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/ingentia-call.mp3",
+      "description": "Deep, booming rumbles.",
+      "credit": "dinoverse-ingentia-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/ingentia-footsteps.mp3",
+      "description": "Slow, heavy, thudding steps.",
+      "credit": "dinoverse-ingentia-sounds"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Velociraptor, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="250" ry="14" fill="#d9c9a3"/>
+  <g fill="#7a5a3a" stroke="#3f2d1b" stroke-width="3" stroke-linejoin="round">
+    <!-- feathered tail -->
+    <path d="M270 175 C210 168 130 160 40 150 C60 165 55 170 75 172 C70 180 90 182 100 185 C95 192 120 192 130 195 C190 200 230 205 275 210 Z"/>
+    <!-- back leg -->
+    <path d="M300 200 C290 235 300 255 330 270 L320 318 L340 320 L352 268 C335 250 335 230 335 205 Z"/>
+    <!-- body -->
+    <path d="M255 185 C270 150 340 140 390 155 C420 165 425 200 405 220 C375 240 300 238 270 222 C255 212 250 198 255 185 Z"/>
+    <!-- neck and head -->
+    <path d="M385 160 C410 130 425 105 450 98 C480 92 530 96 560 106 C570 112 566 122 555 124 L500 126 C485 135 460 150 420 185 Z"/>
+  </g>
+  <!-- feathery wing on the arm -->
+  <g fill="#5c4127" stroke="#3f2d1b" stroke-width="2" stroke-linejoin="round">
+    <path d="M395 185 C420 190 440 205 450 228 L440 232 L432 244 L422 238 L410 248 L402 236 L390 240 C392 220 388 200 395 185 Z"/>
+  </g>
+  <!-- feather tufts along the back -->
+  <g fill="none" stroke="#3f2d1b" stroke-width="2" stroke-linecap="round">
+    <path d="M300 152 l-6 -8 M325 147 l-6 -9 M350 146 l-6 -9 M375 150 l-6 -8 M420 120 l-6 -8 M435 108 l-6 -8"/>
+  </g>
+  <!-- foot and sickle claw -->
+  <g fill="#c9b48a" stroke="#3f2d1b" stroke-width="2" stroke-linejoin="round">
+    <path d="M318 318 L362 318 L360 324 L316 324 Z"/>
+    <path d="M335 314 C338 300 350 296 356 302 C348 302 343 307 341 314 Z"/>
+  </g>
+  <g fill="#fff8e6"><path d="M515 124 l3 6 l3 -6 z"/><path d="M528 124 l3 6 l3 -6 z"/><path d="M541 123 l3 6 l3 -6 z"/></g>
+  <circle cx="492" cy="108" r="5" fill="#1b1b1b"/>
+  <circle cx="493" cy="106" r="1.8" fill="#ffffff"/>
+</svg>

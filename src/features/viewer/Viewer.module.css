@@ -1,0 +1,312 @@
+.viewer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-controls);
+  /* For the Volcano viewer, which shares this shell; the Creature page sets its own gaps. */
+  margin-bottom: var(--space-6);
+}
+
+/*
+ * One row of same-height controls: the Life/Fossil switch, then the tools. Every control is a 48px
+ * pill at the dense-control size. On a phone the switch takes the full width and the tools become
+ * a row of equal icon buttons (their labels stay for screen readers).
+ */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-controls);
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+}
+
+.toolbar button {
+  font-size: var(--font-size-sm);
+}
+
+.tools button {
+  padding-inline: var(--space-4);
+}
+
+/* A pressed tool (Blend, Labels, Habitat) is filled, not just outlined. */
+.tools button[aria-pressed='true'] {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.tools button[aria-pressed='true']:hover {
+  background: var(--color-primary-hover);
+}
+
+.pictureStatus {
+  margin: 0;
+  font-weight: var(--font-weight-bold);
+}
+
+.animation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-controls);
+  font-weight: var(--font-weight-bold);
+}
+
+.animation select {
+  min-height: var(--tap-target);
+  font-size: var(--font-size-sm);
+}
+
+.animationName {
+  font-size: var(--font-size-md);
+}
+
+/*
+ * Life / Fossil: a segmented switch exactly as tall as the buttons beside it. The chosen half is
+ * a filled pill flush inside the track; the track's ring is drawn inside, so it adds no height.
+ */
+.toggle {
+  display: inline-flex;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  box-shadow: inset 0 0 0 2px var(--color-border);
+}
+
+.toggleOn,
+.toggleOff {
+  min-width: 7rem;
+  padding-inline: var(--space-5);
+}
+
+.toggleOn {
+  box-shadow: none;
+}
+
+.toggleOff {
+  background: transparent;
+  box-shadow: none;
+  color: var(--color-text);
+}
+
+.toggleOff:hover {
+  background: var(--color-surface-alt);
+}
+
+.noFossil {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--gap-inline);
+  min-height: var(--tap-target);
+  margin: 0;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-alt);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+}
+
+.noFossil svg {
+  flex: none;
+  color: var(--color-primary);
+}
+
+.blend {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-controls);
+  font-weight: var(--font-weight-bold);
+}
+
+.blend input {
+  flex: 1;
+  max-width: 24rem;
+  accent-color: var(--color-primary);
+}
+
+.stage {
+  position: relative;
+  height: min(70vh, 40rem);
+  min-height: 20rem;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--color-viewer-top) 0%, var(--color-viewer-bottom) 100%);
+  touch-action: none;
+}
+
+.stage:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-focus);
+  outline-offset: 4px;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.progress {
+  position: absolute;
+  left: 50%;
+  bottom: var(--space-5);
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--shadow-card);
+  font-weight: var(--font-weight-bold);
+  pointer-events: none;
+}
+
+.progressTrack {
+  display: block;
+  width: 12rem;
+  height: 0.75rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-alt);
+  overflow: hidden;
+}
+
+.progressFill {
+  display: block;
+  height: 100%;
+  background: var(--color-primary);
+  transition: width var(--motion-fast) linear;
+}
+
+.hotspot {
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-4) var(--space-1) var(--space-2);
+  font-size: var(--font-size-sm);
+  white-space: nowrap;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 2px solid var(--color-primary);
+  box-shadow: var(--shadow-card);
+  transition: opacity var(--motion-normal) var(--motion-ease);
+}
+
+.hotspot:hover,
+.hotspot[aria-pressed='true'] {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.hotspotHidden {
+  opacity: 0.3;
+}
+
+.hotspotDot {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+  border: 2px solid var(--color-text);
+}
+
+.help {
+  max-width: var(--measure);
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.45;
+}
+
+.fact {
+  border-color: var(--color-primary);
+}
+
+.fallback {
+  margin: 0;
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-alt);
+}
+
+.fallback img {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-3);
+}
+
+/* Under the scene: who made the model, the habitat note and how to drive it, as one caption. */
+.caption {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-inline);
+}
+
+.credit {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* What the habitat photo shows, and who took it. */
+.habitat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-pair);
+  padding: var(--inset-tile) var(--inset-card);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+}
+
+.habitat p {
+  margin: 0;
+}
+
+/* Phones: the switch spans the width; the tools are equal icon buttons. */
+@media (max-width: 40rem) {
+  .toggle {
+    display: flex;
+    width: 100%;
+  }
+
+  .toggleOn,
+  .toggleOff {
+    flex: 1;
+  }
+
+  .tools {
+    display: grid;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+    width: 100%;
+  }
+
+  .tools button {
+    padding-inline: 0;
+  }
+
+  .noFossil {
+    width: 100%;
+    border-radius: var(--radius-md);
+  }
+
+  .toolLabel {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+/* On paper the Creature page prints a still picture instead (C7). */
+@media print {
+  .viewer,
+  .fallback {
+    display: none;
+  }
+}

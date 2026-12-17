@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 664 384" role="img" aria-label="Deinocheirus colouring page"><title>Deinocheirus colouring page</title>
+  <g fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M268 200 C254 236 262 260 282 272 L276 320 L304 322 L310 268 C298 252 300 230 304 206 Z" fill="#ffffff"/>
+  <path d="M236 172 C180 176 110 186 40 196 C110 204 180 210 240 216 Z"/>
+  <path d="M226 186 C230 150 262 112 300 92 C322 86 340 100 360 122 C392 128 420 150 424 180 C426 214 392 238 330 240 C270 242 226 226 226 186 Z"/>
+  <path d="M300 204 C286 240 294 262 316 274 L310 320 L340 322 L346 270 C334 254 336 232 340 208 Z"/>
+  <path d="M396 148 C420 120 436 96 454 80 C466 70 478 66 490 68 L494 90 C482 92 472 100 462 114 C448 134 436 156 424 178 Z"/>
+  <path d="M482 70 C496 58 520 58 536 64 C556 66 578 68 596 76 C600 86 590 94 572 94 L530 92 C512 94 494 92 484 86 Z"/>
+  </g>
+  <g fill="#ffffff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M404 166 C428 180 446 206 452 238 L456 262 L442 264 C438 238 428 214 410 196 Z"/>
+  </g>
+  <g fill="#ffffff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M442 260 C448 276 446 290 438 302 C442 288 440 276 436 264 Z"/>
+  <path d="M450 260 C458 276 458 292 452 304 C454 290 452 276 444 262 Z"/>
+  <path d="M456 258 C466 272 468 288 464 300 C464 286 460 274 450 262 Z"/>
+  </g>
+  <g fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M478 66 l-4 -10 M488 64 l0 -11 M470 74 l-8 -7 M462 86 l-9 -5 M454 98 l-9 -4"/>
+  </g>
+  <g fill="#ffffff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M270 318 L312 318 L312 326 L268 326 Z"/>
+  <path d="M304 318 L350 318 L350 326 L302 326 Z"/>
+  </g>
+  <path d="M540 86 L590 84" stroke="#000000" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="512" cy="70" r="5" fill="#000000"/>
+  <circle cx="513" cy="68" r="1.8" fill="#ffffff"/>
+</svg>

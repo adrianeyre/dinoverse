@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A narrow footprint with three long, clawed toes; the middle toe is the longest.">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="168" rx="23" ry="20"/>
+    <path d="M109.1 163.2 Q87.5 122.3 68.5 97.4 L55.2 83.4 L59.3 102.3 Q69.2 132.0 90.9 172.8 Z"/>
+    <path d="M110.3 168.0 Q110.3 111.6 105.2 73.9 L100.0 55.3 L94.8 73.9 Q89.7 111.6 89.7 168.0 Z"/>
+    <path d="M109.1 172.8 Q130.8 132.0 140.7 102.3 L144.8 83.4 L131.5 97.4 Q112.5 122.3 90.9 163.2 Z"/>
+  </g>
+</svg>

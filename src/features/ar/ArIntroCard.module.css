@@ -1,0 +1,63 @@
+/*
+ * Laid out like Dino the guide's suggestion in the Mini quiz: the face is a picture (content, not
+ * an icon), so it sits in its own art panel. Corners are concentric: the card's 24px radius minus
+ * its 16px inset gives the art panel's 8px.
+ */
+.card {
+  display: flex;
+  gap: var(--inset-card);
+  align-items: flex-start;
+  width: 100%;
+  margin: var(--space-4) 0;
+  padding: var(--inset-card);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-alt);
+  text-align: left;
+}
+
+.face {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--space-8);
+  height: var(--space-8);
+  border-radius: calc(var(--radius-lg) - var(--inset-card));
+  background: var(--color-surface);
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--gap-pair);
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  font-size: var(--font-size-md);
+}
+
+.title:focus {
+  outline: none;
+}
+
+.title:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.text {
+  margin: 0;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+  margin-top: var(--space-3);
+}

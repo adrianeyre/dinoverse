@@ -1,0 +1,61 @@
+{
+  "id": "archaeopteryx",
+  "name": "Archaeopteryx",
+  "length": 0.5,
+  "plan": "biped",
+  "foot": "bird",
+  "call": "chirp",
+  "body": {
+    "bulk": 0.75,
+    "hip": 2.7,
+    "torso": 1.7,
+    "neck": 1.3,
+    "neck_angle": 45,
+    "neck_r": 0.27,
+    "head": 1.0,
+    "head_h": 0.42,
+    "head_w": 0.3,
+    "snout": 0.32,
+    "tail": 5.2,
+    "tail_r": 0.36,
+    "arm": 1.7,
+    "arm_r": 0.1,
+    "fingers": 3,
+    "finger_len": 1.4,
+    "hallux": true,
+    "thigh_r": 0.38
+  },
+  "extras": [
+    {
+      "kind": "wings",
+      "w": 1.0,
+      "len": 1.2
+    },
+    {
+      "kind": "tail_fan",
+      "t0": 0.15,
+      "w": 0.5,
+      "extra": 0.4
+    },
+    {
+      "kind": "fuzz",
+      "z0": -0.5,
+      "z1": 2.6,
+      "n": 12,
+      "h": 0.2,
+      "r": 0.08
+    }
+  ],
+  "colours": {
+    "back": "#2b2723",
+    "side": "#4a4038",
+    "belly": "#a2968a",
+    "mottle": 0.15,
+    "feather": "#2c2723",
+    "featherBands": {
+      "colour": "#6b5d50",
+      "period": 0.5,
+      "width": 0.3
+    }
+  }
+}

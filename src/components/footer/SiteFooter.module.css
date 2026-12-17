@@ -1,0 +1,107 @@
+.footer {
+  z-index: 30;
+  padding: var(--space-2) var(--gutter);
+  padding-bottom: max(var(--space-2), env(safe-area-inset-bottom));
+  border-top: 2px solid var(--color-border-subtle);
+  background: color-mix(in srgb, var(--color-surface) 88%, transparent);
+  backdrop-filter: blur(14px) saturate(1.2);
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .footer {
+    background: var(--color-surface);
+  }
+}
+
+/*
+ * Pinned to the bottom of the screen only when there is room: wide enough for the items to fit on
+ * one or two lines, and tall enough that it takes no more than a small slice of the screen. At
+ * 200% zoom and above, or on a phone held sideways, it ends the page instead (WCAG 1.4.10).
+ */
+@media (min-width: 48rem) and (min-height: 36rem) {
+  .footer {
+    position: sticky;
+    bottom: 0;
+    box-shadow: var(--shadow-bar);
+  }
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap-pair) var(--gap-inline);
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.list li {
+  display: flex;
+}
+
+/* Quiet text buttons and the design link: muted, darker and underlined on hover, at least 36 px tall (WCAG 2.5.8). */
+.item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--gap-inline);
+  min-width: 0;
+  min-height: calc(var(--tap-target) - var(--space-3));
+  padding: var(--space-1) var(--space-3);
+  border: 2px solid transparent;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: inherit;
+  text-decoration: none;
+  font-weight: var(--font-weight-bold);
+  box-shadow: none;
+  text-underline-offset: 0.2em;
+}
+
+.item:hover {
+  background: var(--color-primary-soft);
+  color: var(--color-text);
+  text-decoration: underline;
+}
+
+.item:active {
+  box-shadow: none;
+}
+
+.item svg {
+  flex: none;
+  color: var(--color-primary);
+}
+
+.version {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Fingers get full-size targets. */
+@media (pointer: coarse) {
+  .item {
+    min-height: var(--tap-target);
+  }
+}
+
+@media (forced-colors: active) {
+  .item svg {
+    color: ButtonText;
+  }
+
+  .item {
+    border-color: ButtonText;
+  }
+}
+
+@media print {
+  .footer {
+    display: none;
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "eotyrannus",
+  "name": "Eotyrannus",
+  "pronunciation": {
+    "text": "EE-oh-tie-RAN-us",
+    "audio": "audio/names/eotyrannus.mp3"
+  },
+  "meaning": "Dawn tyrant",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 127,
+    "to": 121
+  },
+  "regions": ["Europe"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 4.5,
+    "heightM": 1.9,
+    "weightKg": 150
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Eotyrannus was an early cousin of T. rex.",
+      "It was found on the Isle of Wight, in England.",
+      "It had long arms with three grasping fingers.",
+      "It was about 4.5 m long, much smaller than T. rex."
+    ],
+    "expert": [
+      "Its name means \"dawn tyrant\", because it is an early tyrannosauroid (a member of the T. rex family tree). Its species name, lengi, honours Gavin Leng, who found it in 1995.",
+      "The only skeleton is a subadult (not fully grown), because some of its bones had not yet fused together. Adults were probably bigger.",
+      "Its front teeth were D-shaped in cross-section, like those of later tyrannosaurs.",
+      "It came from the Wessex Formation (a layer of rock laid down by rivers), in a bed full of plant remains."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/eotyrannus.svg",
+    "alt": "A drawing of Eotyrannus standing side-on on two long legs, with a long, low head, fairly long arms with three-fingered hands and a long tail held out straight.",
+    "credit": "dinoverse-eotyrannus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/eotyrannus.svg",
+    "alt": "A slim footprint with three long, narrow toes; the middle toe is the longest.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/eotyrannus-life.glb",
+      "lod": "models/eotyrannus-life-lod.glb",
+      "print": "models/print/eotyrannus-life.stl",
+      "credit": "dinoverse-eotyrannus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.83, 1.84],
+      "fact": "Its long, low head was lighter than T. rex's big, deep skull."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.09, 1.5, 2.03],
+      "fact": "Its front teeth were shaped like the letter D, just like T. rex's."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.2, 0.58, 1.35],
+      "fact": "Each hand had three long fingers with claws for grabbing. T. rex had only two."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.28, 0.93, 0.42],
+      "fact": "Its long, slim legs suggest it was a quick runner."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.12, 1.17, -0.88],
+      "fact": "Its long tail helped it balance while it ran on two legs."
+    }
+  ],
+  "quiz": ["q-eotyrannus-001", "q-eotyrannus-002", "q-eotyrannus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/eotyrannus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/eotyrannus.json), a simplified reconstruction. 4.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/eotyrannus-call.mp3",
+      "description": "Sharp, rasping hisses and short barks.",
+      "credit": "dinoverse-eotyrannus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/eotyrannus-footsteps.mp3",
+      "description": "Quick, light steps on two long legs.",
+      "credit": "dinoverse-eotyrannus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/eotyrannus.webp"
+}

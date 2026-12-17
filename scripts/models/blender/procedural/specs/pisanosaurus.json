@@ -1,0 +1,44 @@
+{
+  "id": "pisanosaurus",
+  "name": "Pisanosaurus",
+  "length": 1.0,
+  "plan": "biped",
+  "foot": "ornithopod",
+  "call": "hoot",
+  "body": {
+    "bulk": 0.8,
+    "hip": 2.45,
+    "torso": 1.8,
+    "neck": 0.95,
+    "neck_angle": 32,
+    "neck_r": 0.27,
+    "head": 0.9,
+    "head_h": 0.44,
+    "head_w": 0.33,
+    "snout": 0.42,
+    "tail": 5.2,
+    "tail_r": 0.42,
+    "arm": 0.6,
+    "fingers": 4,
+    "finger_len": 0.8,
+    "hand_claw": 0.6,
+    "toes": 3
+  },
+  "extras": [],
+  "colours": {
+    "back": "#7d4e3a",
+    "side": "#b07a5c",
+    "belly": "#ecd6bc",
+    "mottle": 0.28,
+    "beak": "#4a3f33",
+    "beakFrom": 0.84,
+    "bands": {
+      "colour": "#5a3424",
+      "period": 0.45,
+      "width": 0.25,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

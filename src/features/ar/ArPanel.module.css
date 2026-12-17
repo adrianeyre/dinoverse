@@ -1,0 +1,176 @@
+/* The AR panel and the desktop QR handoff sit on the global .panel surface (base.css). */
+.panel > * {
+  margin: 0;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--gap-controls);
+}
+
+/* A Lucide icon before the heading's words, at the heading size. */
+.title {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-inline);
+}
+
+.title svg {
+  flex: none;
+  color: var(--color-primary);
+}
+
+.size {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-inline);
+  margin-top: var(--space-3);
+}
+
+.groupTitle {
+  margin: 0;
+  font-size: var(--font-size-md);
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+}
+
+.big {
+  font-size: var(--font-size-md);
+}
+
+/* On a phone the long launch labels stay on one line. */
+@media (max-width: 40rem) {
+  .big {
+    font-size: var(--font-size-sm);
+  }
+}
+
+/* The AR stage and the closed QR slot take no gap until they hold something. */
+.panel > :empty {
+  display: none;
+}
+
+/*
+ * Elements waiting to launch stay rendered (not display: none) so model-viewer can measure itself
+ * when WebXR starts, but they take no space and can't be seen or reached.
+ */
+.dormant {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  pointer-events: none;
+}
+
+.preview {
+  display: block;
+  width: 100%;
+  height: 16rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(160deg, var(--color-viewer-top), var(--color-viewer-bottom));
+}
+
+.status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--gap-controls);
+}
+
+.status p {
+  margin: 0;
+}
+
+/* An icon and its sentence: the icon centred on the first line. */
+.hint,
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-inline);
+}
+
+.hint svg,
+.note svg {
+  flex: none;
+  /* (32px line − 20px icon) / 2: centred on the first line. */
+  margin-top: 6px;
+  color: var(--color-primary);
+}
+
+.hint {
+  color: var(--color-text-muted);
+}
+
+.note {
+  max-width: var(--measure);
+  margin: 0;
+  padding: var(--inset-tile) var(--inset-card);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+}
+
+/*
+ * After AR fails, the child is taken back to the 3D viewer above, so this friendly message sits at
+ * the bottom of the screen where it can be seen from there (AR16).
+ */
+.notice {
+  position: fixed;
+  inset-inline: var(--space-4);
+  /* Above the pinned footer, never behind it (WCAG 2.4.11). */
+  bottom: calc(var(--site-footer-height) + var(--space-4));
+  z-index: 35;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+  align-items: center;
+  max-width: 36rem;
+  margin-inline: auto;
+  padding: var(--space-4);
+  border: 2px solid var(--color-focus);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-float);
+}
+
+.notice p {
+  flex: 1 1 14rem;
+  margin: 0;
+  font-weight: var(--font-weight-bold);
+}
+
+.qr {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-block);
+  align-items: center;
+  margin: 0;
+}
+
+.qr svg {
+  width: 12rem;
+  height: 12rem;
+  flex: none;
+}
+
+.qr figcaption {
+  display: flex;
+  flex: 1 1 14rem;
+  flex-direction: column;
+  gap: var(--gap-inline);
+}
+
+.qr figcaption p {
+  margin: 0;
+}

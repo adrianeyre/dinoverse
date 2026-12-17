@@ -1,0 +1,143 @@
+{
+  "id": "iguanodon",
+  "name": "Iguanodon",
+  "pronunciation": {
+    "text": "ig-WAH-noh-don",
+    "audio": "audio/names/iguanodon.mp3"
+  },
+  "meaning": "Iguana tooth",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 126,
+    "to": 122
+  },
+  "regions": ["Europe"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 10,
+    "heightM": 3.4,
+    "weightKg": 3500
+  },
+  "stats": {
+    "speedKph": 24,
+    "biteForce": 2,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Iguanodon had a sharp, cone-shaped spike on each thumb.",
+      "It could walk on all four legs or on just its back legs.",
+      "It ate plants, snipping them off with a beak.",
+      "It was about 10 metres long: nearly as long as a bus."
+    ],
+    "expert": [
+      "Its name means 'iguana tooth'. Gideon Mantell named it in 1825 because its teeth looked like an iguana's, only about 20 times bigger.",
+      "In 1878, miners found at least 38 Iguanodon skeletons 322 metres underground in a coal mine at Bernissart, Belgium.",
+      "Early scientists put its thumb spike on its nose, like a horn. The Bernissart skeletons showed that the spike belonged on its thumb.",
+      "Its fifth (little) finger was long and flexible (able to bend), so it could probably grab food, while its three middle fingers had hoof-like tips for walking."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/iguanodon.svg",
+    "alt": "A drawing of Iguanodon standing side-on on all fours, with a long, horse-like head, a beak, a spike on each thumb and a long, straight tail.",
+    "credit": "dinoverse-iguanodon-image"
+  },
+  "footprint": {
+    "file": "images/footprints/iguanodon.svg",
+    "alt": "A big footprint with three thick, rounded toes, wider than it is long.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/iguanodon-life.glb",
+      "lod": "models/iguanodon-life-lod.glb",
+      "print": "models/print/iguanodon-life.stl",
+      "credit": "digital3dworld-iguanodon"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [0.01, 3.01, 5.06],
+      "fact": "A toothless beak at the front of its mouth snipped off twigs and shoots. It was probably covered in hard keratin, like a bird's beak."
+    },
+    {
+      "id": "cheeks",
+      "label": "Cheeks and teeth",
+      "view": "life",
+      "position": [0.18, 3.03, 4.51],
+      "fact": "Further back it had up to 29 teeth on each side of its top jaw. Cheeks probably kept the food in while it chewed."
+    },
+    {
+      "id": "tongue",
+      "label": "Long tongue",
+      "view": "life",
+      "position": [0.28, 3.33, 4.22],
+      "fact": "The way the muscles in its head were arranged suggests it had a very long tongue for pulling in leaves."
+    },
+    {
+      "id": "thumb",
+      "label": "Thumb spike",
+      "view": "life",
+      "position": [0.62, 0.34, 2.4],
+      "fact": "Each thumb had a big, cone-shaped spike. It may have been for fighting off predators or for getting at food. No one knows for sure."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.93, 1.47, 0.61],
+      "fact": "It usually walked on all fours, but it could run on its strong back legs, perhaps at about 24 km/h."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [0.86, 0.21, 0.42],
+      "fact": "It walked on its toes, like a dog, with its heels off the ground. Its back feet had three thick toes."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [0, 2.5, -3.43],
+      "fact": "Bony rods called ossified tendons stiffened its tail, so it held it out straight behind it, not dragging on the ground."
+    },
+    {
+      "id": "skin",
+      "label": "Skin",
+      "view": "life",
+      "position": [0, 3.43, 0.6],
+      "fact": "No one knows what colour Iguanodon was. The dark skin with orange patches on this model is the artist's guess."
+    }
+  ],
+  "quiz": ["q-igu-001", "q-igu-002", "q-igu-003"],
+  "tags": ["popular", "ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/iguanodon-life-ar.glb"
+    },
+    "notes": "Life: Digital3dWorld's (zisisbad) Iguanodon (CC BY 4.0), ground plane removed. 10 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/iguanodon-call.mp3",
+      "description": "A deep, closed-mouth hoot and rumble, twice, like a huge pigeon cooing.",
+      "credit": "dinoverse-iguanodon-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/iguanodon-footsteps.mp3",
+      "description": "Heavy, slow steps on four legs, the back feet thumping hardest.",
+      "credit": "dinoverse-iguanodon-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/iguanodon.webp"
+}

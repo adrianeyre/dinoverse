@@ -1,0 +1,122 @@
+{
+  "id": "saltasaurus",
+  "name": "Saltasaurus",
+  "pronunciation": {
+    "text": "SAL-tah-SOR-us",
+    "audio": "audio/names/saltasaurus.mp3"
+  },
+  "meaning": "Salta lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 70,
+    "to": 68
+  },
+  "regions": ["South America"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 8.5,
+    "heightM": 2.9,
+    "weightKg": 2500
+  },
+  "stats": {
+    "speedKph": 6,
+    "biteForce": 1,
+    "armour": 2
+  },
+  "facts": {
+    "easy": [
+      "Saltasaurus was a long-necked plant-eater with bony armour in its skin.",
+      "It was the first long-necked dinosaur found with armour.",
+      "It was small for a sauropod, with a short neck and stubby legs.",
+      "It lived in Argentina, just before the dinosaurs died out."
+    ],
+    "expert": [
+      "José Bonaparte and Jaime Powell named it in 1980. Its species name, loricatus, means 'protected by small armour plates'.",
+      "Its armour had two kinds of osteoderms (bones in the skin): oval plates up to 12 cm long, and tiny round bony pebbles between them.",
+      "It is a titanosaur (a group of sauropods, the long-necked plant-eaters) in the family Saltasauridae.",
+      "Bones of at least five animals, adults and young, were found at one ranch, a hint that they may have lived in herds."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/saltasaurus.svg",
+    "alt": "A drawing of Saltasaurus standing side-on on four legs, a small long-necked dinosaur with a short neck for a sauropod, a wide, rounded body dotted with bony armour plates, stubby legs and a long tail.",
+    "credit": "dinoverse-saltasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/saltasaurus.svg",
+    "alt": "A round footprint with short, blunt toe marks, and a horseshoe-shaped hand print in front.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/saltasaurus-life.glb",
+      "lod": "models/saltasaurus-life-lod.glb",
+      "print": "models/print/saltasaurus-life.stl",
+      "credit": "dinoverse-saltasaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "armour",
+      "label": "Bony armour",
+      "view": "life",
+      "position": [-0.24, 2.26, -0.71],
+      "fact": "Bony plates and tiny bony pebbles were set into its skin, like a coat of armour."
+    },
+    {
+      "id": "neck",
+      "label": "Short neck",
+      "view": "life",
+      "position": [-0.41, 2.13, 2.56],
+      "fact": "Its neck was short for a sauropod."
+    },
+    {
+      "id": "belly",
+      "label": "Wide belly",
+      "view": "life",
+      "position": [-0.88, 1.22, 0.49],
+      "fact": "It had a very wide, barrel-shaped body."
+    },
+    {
+      "id": "leg",
+      "label": "Stubby legs",
+      "view": "life",
+      "position": [-1.07, 1.2, -0.41],
+      "fact": "Its legs were short and stubby. It could walk but not run."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.19, 2.3, 3.92],
+      "fact": "Its teeth were peg-shaped, for stripping leaves off plants."
+    }
+  ],
+  "quiz": ["q-saltasaurus-001", "q-saltasaurus-002", "q-saltasaurus-003"],
+  "tags": ["sauropod", "armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/saltasaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/saltasaurus.json), a simplified reconstruction. 8.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/saltasaurus-call.mp3",
+      "description": "Low, groaning moos, like a big cow.",
+      "credit": "dinoverse-saltasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/saltasaurus-footsteps.mp3",
+      "description": "Slow, heavy, thumping steps on four legs.",
+      "credit": "dinoverse-saltasaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/saltasaurus.webp"
+}

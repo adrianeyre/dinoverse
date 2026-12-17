@@ -1,0 +1,103 @@
+{
+  "id": "polacanthus",
+  "name": "Polacanthus",
+  "length": 5.0,
+  "plan": "quad",
+  "foot": "quad",
+  "call": "grunt",
+  "body": {
+    "hip": 1.6,
+    "shoulder": 1.45,
+    "torso": 3.2,
+    "bulk": 1.25,
+    "depth": 0.78,
+    "back_arch": 0.3,
+    "neck": 0.6,
+    "neck_angle": 5,
+    "neck_r": 0.42,
+    "head": 0.95,
+    "head_h": 0.42,
+    "head_w": 0.48,
+    "snout": 0.7,
+    "head_tilt": -15,
+    "tail": 3.7,
+    "tail_r": 0.45,
+    "tail_droop": 0.35,
+    "leg_r": 0.33,
+    "arm_r": 0.29,
+    "feet": "column",
+    "toes": 3,
+    "front_toes": 3,
+    "splay": 0.1
+  },
+  "extras": [
+    {
+      "kind": "osteoderms",
+      "z0": 0.4,
+      "z1": -1.4,
+      "rows": [0, 22, 44, 66],
+      "n": 6,
+      "h": 0.12,
+      "r": 0.16,
+      "spiky": false,
+      "grow": 0
+    },
+    {
+      "kind": "spikes",
+      "anchor": "spikes",
+      "list": [
+        {
+          "at": [0.25, 1.75, 3.0],
+          "dir": [0.6, 1, -0.2],
+          "len": 0.75,
+          "r": 0.1
+        },
+        {
+          "at": [0.25, 1.75, 2.5],
+          "dir": [0.6, 1, -0.2],
+          "len": 0.7,
+          "r": 0.1
+        },
+        {
+          "at": [0.25, 1.75, 2.0],
+          "dir": [0.6, 1, -0.2],
+          "len": 0.65,
+          "r": 0.1
+        },
+        {
+          "at": [0.25, 1.75, 1.5],
+          "dir": [0.6, 1, -0.2],
+          "len": 0.6,
+          "r": 0.1
+        },
+        {
+          "at": [0.25, 1.75, 1.0],
+          "dir": [0.6, 1, -0.2],
+          "len": 0.55,
+          "r": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "osteoderms",
+      "z0": -1.8,
+      "z1": -3.4,
+      "rows": [55],
+      "n": 6,
+      "h": 0.3,
+      "r": 0.08,
+      "spiky": true,
+      "grow": 0
+    }
+  ],
+  "colours": {
+    "back": "#7a6240",
+    "side": "#a88c5c",
+    "belly": "#e6d9b4",
+    "mottle": 0.28,
+    "armour": "#4b3e2c",
+    "horn": "#d8cbb0",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84
+  }
+}

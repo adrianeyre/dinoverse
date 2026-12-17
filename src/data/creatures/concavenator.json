@@ -1,0 +1,122 @@
+{
+  "id": "concavenator",
+  "name": "Concavenator",
+  "pronunciation": {
+    "text": "kon-ka-VEN-a-tor",
+    "audio": "audio/names/concavenator.mp3"
+  },
+  "meaning": "Hunter from Cuenca",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 130,
+    "to": 125
+  },
+  "regions": ["Europe"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 6,
+    "heightM": 2.6,
+    "weightKg": 350
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Concavenator had a strange pointed hump on its back, just in front of its hips.",
+      "It was a meat-eater about 6 m long.",
+      "It was found in Spain, next to an ancient lake.",
+      "Fossil skin shows it had scales under its tail and on its feet."
+    ],
+    "expert": [
+      "Its hump was made by two very tall neural spines (bony prongs on top of the backbone) just in front of the hips. Nobody knows what it was for: maybe display, maybe keeping warm or cool.",
+      "It is a carcharodontosaurid (a \"shark-toothed lizard\"), related to giants like Giganotosaurus, not to Spinosaurus.",
+      "Bumps on its forearm bone may be quill knobs (where feathers attach), or may be muscle scars. Scientists still disagree.",
+      "Its full name, Concavenator corcovatus, means \"hump-backed hunter from Cuenca\". It is known from a nearly complete skeleton found in 2003."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/concavenator.svg",
+    "alt": "A drawing of Concavenator standing side-on on two legs, with a long head, short arms, a tall pointed hump on its lower back just in front of the hips, and a long tail.",
+    "credit": "dinoverse-concavenator-image"
+  },
+  "footprint": {
+    "file": "images/footprints/concavenator.svg",
+    "alt": "A footprint with three long toes ending in sharp claw tips and padded underneath.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/concavenator-life.glb",
+      "lod": "models/concavenator-life-lod.glb",
+      "print": "models/print/concavenator-life.stl",
+      "credit": "dinoverse-concavenator-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "sail",
+      "label": "Hump",
+      "view": "life",
+      "position": [-0.04, 2.37, 0.06],
+      "fact": "Two extra-tall bones on its backbone made a tall, pointed hump. Its purpose is a mystery."
+    },
+    {
+      "id": "arm",
+      "label": "Arm bumps",
+      "view": "life",
+      "position": [-0.28, 1.13, 1.27],
+      "fact": "Little bumps on its arm bone might show it had simple quills, but scientists aren't sure."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.34, 0.09, 0.63],
+      "fact": "Its feet had scales and soft pads underneath, a bit like a bird's feet."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.17, 1.56, -1.18],
+      "fact": "Wide, rectangular scales covered the underside of its tail."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 2.44, 2.46],
+      "fact": "Its skull was about 63 cm long, with sharp, blade-like teeth for slicing meat."
+    }
+  ],
+  "quiz": ["q-concavenator-001", "q-concavenator-002", "q-concavenator-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/concavenator-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/concavenator.json), a simplified reconstruction. 6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/concavenator-call.mp3",
+      "description": "Gravelly growls and sharp, barking snaps.",
+      "credit": "dinoverse-concavenator-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/concavenator-footsteps.mp3",
+      "description": "Fast, firm steps on two legs.",
+      "credit": "dinoverse-concavenator-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/concavenator.webp"
+}

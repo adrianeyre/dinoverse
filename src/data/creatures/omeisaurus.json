@@ -1,0 +1,122 @@
+{
+  "id": "omeisaurus",
+  "name": "Omeisaurus",
+  "pronunciation": {
+    "text": "OH-mee-SOR-us",
+    "audio": "audio/names/omeisaurus.mp3"
+  },
+  "meaning": "Omei lizard (named after Mount Emei)",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 168,
+    "to": 159
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 20,
+    "heightM": 8.2,
+    "weightKg": 9000
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Omeisaurus was a giant plant-eater with a very long neck.",
+      "It was about 20 m long, longer than two buses.",
+      "It is named after Mount Emei, a famous mountain in China.",
+      "Some Omeisaurus had a small bony club at the end of the tail."
+    ],
+    "expert": [
+      "C. C. Young (Yang Zhongjian) named it in 1939, but the first skeleton was lost during the Second World War. Several more species have been named since.",
+      "It belongs to the Mamenchisauridae, a family of Chinese sauropods famous for their extremely long necks.",
+      "The largest species, Omeisaurus tianfuensis, was about 18–20 m long and weighed around 8.5–9.8 tonnes.",
+      "A specimen from Dashanpu shows that O. tianfuensis had a small club at the end of its tail, like its neighbour Shunosaurus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/omeisaurus.svg",
+    "alt": "A drawing of Omeisaurus standing side-on on four pillar-like legs, a giant sauropod with a very long neck, a small head, a big body and a long tail ending in a small club.",
+    "credit": "dinoverse-omeisaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/omeisaurus.svg",
+    "alt": "A huge, round footprint with short, blunt toe marks.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/omeisaurus-life.glb",
+      "lod": "models/omeisaurus-life-lod.glb",
+      "print": "models/print/omeisaurus-life.stl",
+      "credit": "dinoverse-omeisaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.74, 5.55, 4.98],
+      "fact": "Its neck was extremely long, letting it reach leaves high up or far away."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 8.03, 9.02],
+      "fact": "Its head was small compared with its huge body. A nearly complete skull has been found."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [-0.01, 5.24, -0.9],
+      "fact": "Its huge body was as heavy as about two elephants."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-1.3, 2.42, -2.27],
+      "fact": "It stood on four strong, pillar-like legs."
+    },
+    {
+      "id": "tail",
+      "label": "Tail club",
+      "view": "life",
+      "position": [-0.51, 3.13, -5.77],
+      "fact": "One species had a small bony club at the end of its tail, perhaps for defence."
+    }
+  ],
+  "quiz": ["q-omeisaurus-001", "q-omeisaurus-002", "q-omeisaurus-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/omeisaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/omeisaurus.json), a simplified reconstruction. 20 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/omeisaurus-call.mp3",
+      "description": "A long, deep, wavering moan.",
+      "credit": "dinoverse-omeisaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/omeisaurus-footsteps.mp3",
+      "description": "Slow, booming thuds on four giant feet.",
+      "credit": "dinoverse-omeisaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/omeisaurus.webp"
+}

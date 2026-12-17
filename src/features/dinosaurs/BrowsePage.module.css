@@ -1,0 +1,145 @@
+/* Search: the label before the field on a wide screen, above it on a phone. */
+.search {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-inline) var(--gap-controls);
+  margin-bottom: var(--gap-block);
+}
+
+.searchLabel {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-heavy);
+}
+
+.searchField {
+  position: relative;
+  display: flex;
+  flex: 1;
+  min-width: min(100%, 14rem);
+}
+
+/* The magnifier sits inside the field, a clear 16px from its left edge. */
+.searchIcon {
+  position: absolute;
+  top: 50%;
+  left: var(--space-4);
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.searchInput {
+  flex: 1;
+  width: 100%;
+  min-height: var(--tap-target);
+  padding: 0 var(--space-4) 0 calc(var(--space-4) + var(--icon-md) + var(--gap-inline));
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: var(--font-size-md);
+}
+
+/*
+ * The filters: one panel, one row per question. Each row is its legend then its chips, so every
+ * row is only as tall as its chips (no empty bottoms) and the chips start on one line.
+ */
+.filters {
+  display: flex;
+  flex-direction: column;
+}
+
+.group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--gap-inline) var(--gap-controls);
+  min-width: 0;
+  margin: 0;
+  padding: var(--gap-controls) 0;
+  border: 0;
+  border-top: 2px solid var(--color-border-subtle);
+}
+
+.group:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.group:last-child {
+  padding-bottom: 0;
+}
+
+/* Floated, the legend is laid out as an ordinary item in the row, not drawn on the border. */
+.group legend {
+  float: left;
+  flex: 0 0 9rem;
+  padding: 0;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-heavy);
+  /* As tall as a chip, so it lines up with the first row of chips however many rows there are. */
+  line-height: var(--tap-target);
+}
+
+.chips {
+  display: flex;
+  flex: 1 1 0;
+  flex-wrap: wrap;
+  gap: var(--gap-inline);
+  min-width: min(100%, 16rem);
+}
+
+.chip {
+  padding-inline: var(--space-4);
+  font-size: var(--font-size-sm);
+  white-space: nowrap;
+}
+
+/* On a phone the legend sits over its chips. */
+@media (max-width: 40rem) {
+  .group legend {
+    flex-basis: 100%;
+    line-height: 1.35;
+  }
+}
+
+/* What the filters found, and the way back: a fixed gap, not pushed to opposite edges. */
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-controls) var(--gap-block);
+  margin: var(--gap-block) 0;
+}
+
+.summary p {
+  margin: 0;
+  font-weight: var(--font-weight-bold);
+}
+
+.summary button {
+  font-size: var(--font-size-sm);
+}
+
+/* No results: the dinosaur picture in its own art panel, then the message. */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-controls);
+  padding: var(--inset-hero) var(--inset-panel);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-alt);
+  text-align: center;
+}
+
+.empty > * {
+  margin: 0;
+}
+
+.emptyIcon {
+  font-size: 3rem;
+  line-height: 1;
+}

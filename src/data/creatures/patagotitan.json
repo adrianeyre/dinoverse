@@ -1,0 +1,122 @@
+{
+  "id": "patagotitan",
+  "name": "Patagotitan",
+  "pronunciation": {
+    "text": "PAT-a-goh-TIE-tan",
+    "audio": "audio/names/patagotitan.mp3"
+  },
+  "meaning": "Titan from Patagonia",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 102,
+    "to": 100
+  },
+  "regions": ["South America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 37,
+    "heightM": 15.5,
+    "weightKg": 57000
+  },
+  "stats": {
+    "speedKph": 6,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Patagotitan was one of the biggest animals ever to walk on land.",
+      "It was about 37 m long, longer than three buses in a row.",
+      "It weighed about as much as eight or nine elephants.",
+      "A farm worker in Argentina found its first bone sticking out of the ground."
+    ],
+    "expert": [
+      "It is a titanosaur (a group of sauropods, the long-necked plant-eaters, that includes the biggest dinosaurs). Its thigh bone is 2.38 m long.",
+      "Bones of at least six young adults were found at one ranch, buried in three separate floods.",
+      "The species name, mayorum, honours the Mayo family, who own the ranch where it was found.",
+      "Because so many bones are known, its size estimate is more reliable than that of rivals such as Argentinosaurus, though weight estimates still range from about 42 to 77 tonnes."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/patagotitan.svg",
+    "alt": "A drawing of Patagotitan standing side-on, a gigantic four-legged dinosaur with a very long neck, a small head, a deep barrel-shaped body, pillar-like legs and a long tapering tail.",
+    "credit": "dinoverse-patagotitan-image"
+  },
+  "footprint": {
+    "file": "images/footprints/patagotitan.svg",
+    "alt": "A huge, round footprint like a big tub, with short blunt toe marks at the front.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/patagotitan-life.glb",
+      "lod": "models/patagotitan-life-lod.glb",
+      "print": "models/print/patagotitan-life.stl",
+      "credit": "dinoverse-patagotitan-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "neck",
+      "label": "Long neck",
+      "view": "life",
+      "position": [-1.44, 10.59, 9.69],
+      "fact": "Its very long neck let it reach leaves without walking very far."
+    },
+    {
+      "id": "head",
+      "label": "Small head",
+      "view": "life",
+      "position": [-0.01, 15.16, 16.61],
+      "fact": "No skull has been found yet, so its small head is copied from its close relatives."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [-0.01, 10.56, -0.78],
+      "fact": "Its back bones locked together at the shoulders in a way no other sauropod had, perhaps to carry its huge weight."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-2.9, 4.78, -3.45],
+      "fact": "Its legs were like pillars. The thigh bone alone was taller than a grown-up."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.99, 6.14, -10.25],
+      "fact": "Its long tail helped balance its long neck."
+    }
+  ],
+  "quiz": ["q-patagotitan-001", "q-patagotitan-002", "q-patagotitan-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/patagotitan-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/patagotitan.json), a simplified reconstruction. 37 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/patagotitan-call.mp3",
+      "description": "Very deep, slow rumbling groans, too low to hear clearly.",
+      "credit": "dinoverse-patagotitan-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/patagotitan-footsteps.mp3",
+      "description": "Huge, slow, thudding steps that shake the ground.",
+      "credit": "dinoverse-patagotitan-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/patagotitan.webp"
+}

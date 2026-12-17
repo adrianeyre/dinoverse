@@ -1,0 +1,122 @@
+{
+  "id": "tarbosaurus",
+  "name": "Tarbosaurus",
+  "pronunciation": {
+    "text": "TAR-boh-SOR-us",
+    "audio": "audio/names/tarbosaurus.mp3"
+  },
+  "meaning": "Alarming lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 72,
+    "to": 68
+  },
+  "regions": ["Asia"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 10,
+    "heightM": 4.2,
+    "weightKg": 4500
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 4,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Tarbosaurus was a giant meat-eater from Mongolia, a close cousin of T. rex.",
+      "It was about 10 m long, about as long as a bus.",
+      "Its arms were tiny, with two clawed fingers on each hand.",
+      "More than 30 Tarbosaurus have been found, many in the Gobi Desert."
+    ],
+    "expert": [
+      "Its arms were the smallest, for its body size, of any tyrannosaurid.",
+      "Its skull was narrower than T. rex's, and its eyes faced more to the sides.",
+      "Bite marks on bones of Saurolophus and Deinocheirus show that Tarbosaurus fed on them.",
+      "A skeleton smuggled out of Mongolia and offered for sale in New York was returned in 2013."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/tarbosaurus.svg",
+    "alt": "A drawing of Tarbosaurus standing side-on on two powerful legs, a giant meat-eater with a big, deep head, small horn-like bumps in front of its eyes, tiny two-fingered arms and a long, thick tail.",
+    "credit": "dinoverse-tarbosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/tarbosaurus.svg",
+    "alt": "A large footprint with three thick toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/tarbosaurus-life.glb",
+      "lod": "models/tarbosaurus-life-lod.glb",
+      "print": "models/print/tarbosaurus-life.stl",
+      "credit": "dinoverse-tarbosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 4.07, 3.91],
+      "fact": "Its skull was up to about 1.35 m long, second only to T. rex among tyrannosaurids."
+    },
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.46, 3.76, 3.53],
+      "fact": "Its eyes faced sideways, so it probably could not judge distance as well as T. rex."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.26, 3.1, 4.41],
+      "fact": "It had about 60 teeth, some with crowns over 11 cm long."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.52, 2.24, 2.02],
+      "fact": "Its arms were the smallest of any tyrannosaurid for its size."
+    },
+    {
+      "id": "hands",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.5, 2.11, 2.31],
+      "fact": "Each hand had two clawed fingers."
+    }
+  ],
+  "quiz": ["q-tarbosaurus-001", "q-tarbosaurus-002", "q-tarbosaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/tarbosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/tarbosaurus.json), a simplified reconstruction. 10 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/tarbosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/tarbosaurus-call.mp3",
+      "description": "Deep, rumbling roars.",
+      "credit": "dinoverse-tarbosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/tarbosaurus-footsteps.mp3",
+      "description": "Slow, heavy, thudding steps on two big feet.",
+      "credit": "dinoverse-tarbosaurus-sounds"
+    }
+  }
+}

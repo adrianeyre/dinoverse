@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 664 384" role="img" aria-label="Amargasaurus colouring page"><title>Amargasaurus colouring page</title>
+  <g fill="#ffffff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M410 150 L392 70 L420 146 Z"/><path d="M432 138 L420 54 L444 134 Z"/><path d="M456 126 L450 44 L468 124 Z"/><path d="M480 116 L480 40 L492 116 Z"/><path d="M504 110 L510 46 L514 112 Z"/><path d="M526 108 L536 62 L534 110 Z"/>
+  </g>
+  <g fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M222 192 C160 200 90 220 22 254 C96 236 162 228 228 228 Z"/>
+  <path d="M248 226 L244 322 L270 322 L272 232 Z" fill="#ffffff"/>
+  <path d="M362 226 L364 322 L390 322 L386 230 Z" fill="#ffffff"/>
+  <path d="M206 200 C218 158 298 142 362 156 C398 164 414 192 404 218 C390 246 300 252 246 240 C216 234 200 222 206 200 Z"/>
+  <path d="M262 222 C268 258 262 290 266 322 L294 322 C292 292 296 262 290 228 Z"/>
+  <path d="M370 220 C378 258 374 292 378 322 L404 322 C400 292 402 256 396 222 Z"/>
+  <path d="M372 166 C410 150 446 128 488 116 C512 110 534 112 548 120 C562 128 568 140 562 150 C552 156 538 150 524 146 C496 142 456 168 404 206 Z"/>
+  </g>
+  <g fill="#ffffff"><path d="M300 152 l6 -16 l6 16 z" fill="#000000"/><path d="M260 162 l5 -14 l5 14 z" fill="#000000"/><path d="M226 178 l5 -12 l5 12 z" fill="#000000"/><path d="M340 152 l6 -16 l6 16 z" fill="#000000"/></g>
+  <circle cx="548" cy="132" r="4" fill="#000000"/>
+  <circle cx="549" cy="131" r="1.4" fill="#ffffff"/>
+</svg>

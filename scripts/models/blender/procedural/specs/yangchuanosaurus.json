@@ -1,0 +1,49 @@
+{
+  "id": "yangchuanosaurus",
+  "name": "Yangchuanosaurus",
+  "length": 9.0,
+  "plan": "biped",
+  "foot": "theropod",
+  "call": "rumble",
+  "body": {
+    "bulk": 1.1,
+    "hip": 2.6,
+    "head": 1.7,
+    "head_h": 0.64,
+    "head_w": 0.46,
+    "snout": 0.42,
+    "arm": 0.75,
+    "neck": 1.15,
+    "neck_angle": 32,
+    "neck_r": 0.38,
+    "tail": 5.0,
+    "tail_r": 0.55
+  },
+  "extras": [
+    {
+      "kind": "crest",
+      "outline": [
+        [0.35, 0.0],
+        [0.55, 0.2],
+        [0.85, 0.22],
+        [1.0, 0.0]
+      ],
+      "thick": 0.08
+    }
+  ],
+  "colours": {
+    "back": "#6a3b26",
+    "side": "#a0603a",
+    "belly": "#e2c49c",
+    "mottle": 0.28,
+    "accent": "#4a2618",
+    "bands": {
+      "colour": "#4a2618",
+      "period": 0.7,
+      "width": 0.25,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

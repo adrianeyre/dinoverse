@@ -1,0 +1,122 @@
+{
+  "id": "camptosaurus",
+  "name": "Camptosaurus",
+  "pronunciation": {
+    "text": "KAMP-toh-SOR-us",
+    "audio": "audio/names/camptosaurus.mp3"
+  },
+  "meaning": "Bent lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 155,
+    "to": 145
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 5,
+    "heightM": 1.6,
+    "weightKg": 800
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Camptosaurus was a big, heavy plant-eater with a beak.",
+      "It could walk on two legs or on all four.",
+      "It was about 5 m long, a bit longer than a car.",
+      "Its teeth were often worn down from chewing tough plants."
+    ],
+    "expert": [
+      "Marsh first named it Camptonotus (\"flexible back\") in 1879, but that name already belonged to a cricket, so he renamed it in 1885.",
+      "It was an early ankylopollexian (a member of the group that later led to Iguanodon and the duck-billed dinosaurs).",
+      "Old reconstructions used a skull from another animal, now called Theiophytalia; the real skull was triangular with a pointed beak.",
+      "A tiny fossil embryo (an unhatched baby) about 23 cm long has been referred to Camptosaurus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/camptosaurus.svg",
+    "alt": "A drawing of Camptosaurus standing side-on on all fours, a heavy plant-eater with a triangular beaked head, a thick body, strong back legs, shorter front legs and a long tail.",
+    "credit": "dinoverse-camptosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/camptosaurus.svg",
+    "alt": "A broad footprint with three wide, blunt toes, and a small hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/camptosaurus-life.glb",
+      "lod": "models/camptosaurus-life-lod.glb",
+      "print": "models/print/camptosaurus-life.stl",
+      "credit": "dinoverse-camptosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0.01, 1.3, 2.15],
+      "fact": "Its head was triangular with a pointed beak. Old models used a skull from a different animal!"
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.1, 0.88, 2.29],
+      "fact": "Tightly packed cheek teeth ground up tough plants, and got very worn."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.28, 0.07, 1.38],
+      "fact": "Its hands could take some weight when it walked on all fours."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.33, 0.11, -0.1],
+      "fact": "Its broad feet still had four toes each."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.14, 1.19, -1.16],
+      "fact": "Its long tail balanced its heavy body when it stood on two legs."
+    }
+  ],
+  "quiz": ["q-camptosaurus-001", "q-camptosaurus-002", "q-camptosaurus-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/camptosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/camptosaurus.json), a simplified reconstruction. 5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/camptosaurus-call.mp3",
+      "description": "Low, nasal honks and grunts.",
+      "credit": "dinoverse-camptosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/camptosaurus-footsteps.mp3",
+      "description": "Steady, heavy plods, sometimes on two feet and sometimes on four.",
+      "credit": "dinoverse-camptosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/camptosaurus.webp"
+}

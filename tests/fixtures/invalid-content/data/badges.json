@@ -1,0 +1,12 @@
+[
+  {
+    "id": "first-quiz",
+    "name": "Quiz Starter",
+    "icon": "❓",
+    "description": "Finish your first quiz.",
+    "rule": {
+      "type": "quizzes-completed",
+      "count": 1
+    }
+  }
+]

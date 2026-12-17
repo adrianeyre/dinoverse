@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 664 384" role="img" aria-label="Baryonyx colouring page"><title>Baryonyx colouring page</title>
+  <g fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M232 168 C176 166 110 172 30 190 C100 200 170 212 236 216 Z"/>
+  <path d="M268 204 C280 240 272 274 286 320 L316 322 C310 298 310 270 302 250 C312 230 310 206 300 194 Z" fill="#ffffff"/>
+  <path d="M220 170 C250 140 340 136 398 152 C428 162 432 198 408 218 C370 240 284 240 240 222 C218 210 212 186 220 170 Z"/>
+  <path d="M300 214 C316 248 306 282 318 322 L350 322 C342 294 346 262 340 228 Z"/>
+  <path d="M384 158 C404 138 424 120 450 112 L470 118 C466 142 446 170 418 190 Z"/>
+  <path d="M440 114 C462 104 490 106 514 112 L596 120 C612 120 618 132 608 140 L512 144 C490 146 468 146 446 148 Z"/>
+  <path d="M400 190 C420 198 436 216 440 238 L430 240 C424 222 412 208 396 202 Z" stroke-width="2.5"/>
+  </g>
+  <path d="M232 160 C280 140 350 138 396 152" fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M430 240 C418 246 414 262 424 272 C424 260 430 252 438 246 Z" fill="#ffffff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <g fill="none" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M437 240 q4 8 0 13 M441 237 q6 6 3 12"/>
+  </g>
+  <g fill="#ffffff">
+  <path d="M524 143 l3 6 l3 -6 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/><path d="M540 142 l3 6 l3 -6 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/><path d="M556 141 l3 6 l3 -6 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/><path d="M572 140 l3 6 l3 -6 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/><path d="M590 139 l3 7 l3 -7 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/>
+  </g>
+  <circle cx="462" cy="120" r="5" fill="#000000"/>
+  <circle cx="463" cy="118" r="1.6" fill="#ffffff"/>
+</svg>

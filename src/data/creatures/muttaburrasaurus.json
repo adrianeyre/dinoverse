@@ -1,0 +1,123 @@
+{
+  "id": "muttaburrasaurus",
+  "name": "Muttaburrasaurus",
+  "pronunciation": {
+    "text": "MUT-a-BUR-a-SOR-us",
+    "audio": "audio/names/muttaburrasaurus.mp3"
+  },
+  "meaning": "Named after Muttaburra, a town in Australia",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 110,
+    "to": 96
+  },
+  "regions": ["Australia"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 8,
+    "heightM": 2.6,
+    "weightKg": 2800
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Muttaburrasaurus is named after a town in Queensland, Australia.",
+      "It had a big hollow bump on top of its snout.",
+      "It was a plant-eater about 8 m long, as long as a bus.",
+      "It is one of the most complete dinosaur skeletons ever found in Australia."
+    ],
+    "expert": [
+      "Alan Bartholomai and Ralph Molnar named it in 1981. A farmer, Doug Langdon, found the skeleton in 1963, and the species name langdoni honours him.",
+      "Its hollow snout bump was once thought to be a resonating chamber (a sound box) for calls, but later studies doubt this. A 2026 study suggests its big nose gave it a keen sense of smell and may have held salt glands.",
+      "Unlike most big ornithopods (bird-hipped plant-eaters), it kept no tooth battery. Its shearing teeth sliced through tough plants such as cycads.",
+      "Scientists still argue about whether it walked on two legs or four. It probably ran on two legs and dropped onto all fours to browse."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative",
+    "posture": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/muttaburrasaurus.svg",
+    "alt": "A drawing of Muttaburrasaurus standing side-on on all fours, a big plant-eater with a long head, a rounded bump on top of its snout, short arms, strong back legs and a long thick tail.",
+    "credit": "dinoverse-muttaburrasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/muttaburrasaurus.svg",
+    "alt": "A long, broad footprint with four blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/muttaburrasaurus-life.glb",
+      "lod": "models/muttaburrasaurus-life-lod.glb",
+      "print": "models/print/muttaburrasaurus-life.stl",
+      "credit": "dinoverse-muttaburrasaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Nose bump",
+      "view": "life",
+      "position": [0, 2.29, 3.4],
+      "fact": "A big hollow bump rose from its snout. Scientists are still not sure what it was for."
+    },
+    {
+      "id": "mouth",
+      "label": "Shearing teeth",
+      "view": "life",
+      "position": [-0.16, 1.58, 3.63],
+      "fact": "Its teeth worked like scissors, slicing through tough leaves instead of grinding them."
+    },
+    {
+      "id": "hand",
+      "label": "Thumb",
+      "view": "life",
+      "position": [-0.45, 0.11, 2.14],
+      "fact": "It was once drawn with a spiky thumb like Iguanodon, but scientists now doubt it had one."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.62, 1.49, -0.07],
+      "fact": "Its strong back legs were much longer than its arms, so it could walk on two legs."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.52, 0.17, -0.22],
+      "fact": "Each foot was long and broad, with four toes."
+    }
+  ],
+  "quiz": ["q-muttaburrasaurus-001", "q-muttaburrasaurus-002", "q-muttaburrasaurus-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/muttaburrasaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/muttaburrasaurus.json), a simplified reconstruction. 8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/muttaburrasaurus-call.mp3",
+      "description": "Deep, booming honks through its nose, like a big goose.",
+      "credit": "dinoverse-muttaburrasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/muttaburrasaurus-footsteps.mp3",
+      "description": "Heavy, steady steps, sometimes on two legs and sometimes on four.",
+      "credit": "dinoverse-muttaburrasaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/muttaburrasaurus.webp"
+}

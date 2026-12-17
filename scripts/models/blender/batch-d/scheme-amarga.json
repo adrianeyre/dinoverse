@@ -1,0 +1,24 @@
+{
+  "name": "Amargasaurus",
+  "back": "#5d5547",
+  "side": "#8a7f6a",
+  "belly": "#d2c6aa",
+  "mottle": 0.25,
+  "mottleScale": 0.5,
+  "bands": {
+    "colour": "#3f392e",
+    "period": 0.9,
+    "width": 0.3,
+    "zmin": -4.5,
+    "zmax": 1.2,
+    "minUp": -0.3
+  },
+  "regions": [
+    {
+      "loose": 500,
+      "colour": "#3a322a",
+      "blend": 0.95
+    }
+  ],
+  "weld": 0.004
+}

@@ -1,0 +1,122 @@
+{
+  "id": "sauropelta",
+  "name": "Sauropelta",
+  "pronunciation": {
+    "text": "SOR-oh-PEL-ta",
+    "audio": "audio/names/sauropelta.mp3"
+  },
+  "meaning": "Lizard shield",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 115,
+    "to": 105
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 6,
+    "heightM": 1.7,
+    "weightKg": 1500
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 4
+  },
+  "facts": {
+    "easy": [
+      "Sauropelta had big spikes on its neck and shoulders.",
+      "Its name means \"lizard shield\", because of its bony armour.",
+      "It was about 6 m long, and its tail was nearly half of that.",
+      "It lived in North America and ate plants."
+    ],
+    "expert": [
+      "It is a nodosaurid (an armoured dinosaur without a tail club), one of the earliest known.",
+      "Its neck spikes got bigger towards the shoulders. Scientists think they were in two rows on each side.",
+      "Over its hips the osteoderms (bony plates in the skin) were locked together into a solid sacral shield.",
+      "John Ostrom named it in 1970. Barnum Brown had dug up the first skeletons in the 1930s."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/sauropelta.svg",
+    "alt": "A drawing of Sauropelta standing side-on on four sturdy legs, a long, low armoured dinosaur with big spikes along its neck and shoulders, a back covered in bony studs that is highest over the hips, and a very long tail with no club.",
+    "credit": "dinoverse-sauropelta-image"
+  },
+  "footprint": {
+    "file": "images/footprints/sauropelta.svg",
+    "alt": "A broad footprint with four short, blunt toes, and a smaller, wide hand print with five stubby fingers.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/sauropelta-life.glb",
+      "lod": "models/sauropelta-life-lod.glb",
+      "print": "models/print/sauropelta-life.stl",
+      "credit": "dinoverse-sauropelta-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "spikes",
+      "label": "Neck spikes",
+      "view": "life",
+      "position": [-0.29, 1.11, 2.11],
+      "fact": "Long, pointed spikes lined its neck and got bigger towards its shoulders."
+    },
+    {
+      "id": "armour",
+      "label": "Armour",
+      "view": "life",
+      "position": [-0.17, 1.43, -0.54],
+      "fact": "Rows of bony studs and plates covered its back and sides."
+    },
+    {
+      "id": "hips",
+      "label": "Hip shield",
+      "view": "life",
+      "position": [-0.56, 1.42, -0.27],
+      "fact": "Over its hips, the bony plates were locked together into a solid shield."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.16, 0.97, -1.48],
+      "fact": "Its long tail had flat, triangular plates down the sides, but no club."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.29, 2.57],
+      "fact": "Its head was triangle-shaped from above, with leaf-shaped teeth for cutting plants."
+    }
+  ],
+  "quiz": ["q-sauropelta-001", "q-sauropelta-002", "q-sauropelta-003"],
+  "tags": ["armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/sauropelta-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/sauropelta.json), a simplified reconstruction. 6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/sauropelta-call.mp3",
+      "description": "Deep grunts and wheezy snorts.",
+      "credit": "dinoverse-sauropelta-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/sauropelta-footsteps.mp3",
+      "description": "Slow, heavy, plodding steps on four legs.",
+      "credit": "dinoverse-sauropelta-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/sauropelta.webp"
+}

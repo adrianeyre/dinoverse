@@ -1,0 +1,122 @@
+{
+  "id": "tawa",
+  "name": "Tawa",
+  "pronunciation": {
+    "text": "TAH-wah",
+    "audio": "audio/names/tawa.mp3"
+  },
+  "meaning": "Named after Tawa, the sun god of the Hopi people",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 215,
+    "to": 213
+  },
+  "regions": ["North America"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 2.5,
+    "heightM": 1.1,
+    "weightKg": 15
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Tawa was a small meat-eating dinosaur from New Mexico, USA.",
+      "It is named after the sun god of the Hopi people.",
+      "Its first bones were found at Ghost Ranch in 2004.",
+      "It was about as long as a sofa, with a long tail."
+    ],
+    "expert": [
+      "Tawa had air sacs (air-filled pockets linked to the lungs) in its neck bones, like birds, showing that this feature appeared very early in dinosaur history.",
+      "Its discovery helped show that Herrerasaurus was probably an early theropod (meat-eating dinosaur).",
+      "Its relatives lived in South America, so scientists think early meat-eating dinosaurs spread across the supercontinent Pangaea several times.",
+      "Its bones were barely squashed, which is rare for hollow-boned theropods. Floods probably buried them quickly."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/tawa.svg",
+    "alt": "A drawing of Tawa standing side-on on two long legs, a slim dinosaur with a long, narrow head, short arms and a very long tail.",
+    "credit": "dinoverse-tawa-image"
+  },
+  "footprint": {
+    "file": "images/footprints/tawa.svg",
+    "alt": "A slender footprint with three narrow toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/tawa-life.glb",
+      "lod": "models/tawa-life-lod.glb",
+      "print": "models/print/tawa-life.stl",
+      "credit": "dinoverse-tawa-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.09, 1.06],
+      "fact": "Its upper jaw had a little kink, like its relative Coelophysis."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.06, 0.84, 0.82],
+      "fact": "Its neck bones had spaces for air sacs, like a bird's."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.1, 0.79, 0.19],
+      "fact": "Its hip bones looked like those of Herrerasaurus."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.14, 0.55, 0.31],
+      "fact": "Its long, slim legs made it a quick runner."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.05, 0.69, -0.45],
+      "fact": "Its tail was very long, much longer than a dog's."
+    }
+  ],
+  "quiz": ["q-tawa-001", "q-tawa-002", "q-tawa-003"],
+  "tags": ["theropod", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/tawa-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/tawa.json), a simplified reconstruction. 2.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/tawa-call.mp3",
+      "description": "Sharp, rising whistles and clicks.",
+      "credit": "dinoverse-tawa-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/tawa-footsteps.mp3",
+      "description": "Quick, light, springy steps on two feet.",
+      "credit": "dinoverse-tawa-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/tawa.webp"
+}

@@ -1,0 +1,129 @@
+{
+  "id": "lufengosaurus",
+  "name": "Lufengosaurus",
+  "pronunciation": {
+    "text": "loo-FUNG-oh-SOR-us",
+    "audio": "audio/names/lufengosaurus.mp3"
+  },
+  "meaning": "Lufeng lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 200,
+    "to": 190
+  },
+  "regions": ["Asia"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 6,
+    "heightM": 2.8,
+    "weightKg": 1700
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Lufengosaurus was a long-necked plant-eater from China.",
+      "It was about 6 m long, longer than a car.",
+      "It had a big claw on each thumb.",
+      "In 1958 it became the first complete dinosaur skeleton put on show in China."
+    ],
+    "expert": [
+      "It was an early sauropodomorph (a relative of the giant long-necked sauropods), and probably walked on its long back legs.",
+      "Its snout and cheeks had small bony bumps, and a ridge on its upper jaw suggests it may have had fleshy cheeks.",
+      "Its closely spaced, serrated (saw-edged) teeth suited eating leaves. A few scientists once thought it also ate some meat, but its teeth look like those of plant-eating lizards.",
+      "Scientists found traces of collagen (a protein found in bones and skin) in a Lufengosaurus rib more than 190 million years old, much older than any fossil protein found before."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/lufengosaurus.svg",
+    "alt": "A drawing of Lufengosaurus standing side-on on two long back legs, with a long neck, a small deep head, short arms with big thumb claws and a long tail.",
+    "credit": "dinoverse-lufengosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/lufengosaurus.svg",
+    "alt": "A long footprint with four toes, three of them long and pointing forward.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/lufengosaurus-life.glb",
+      "lod": "models/lufengosaurus-life-lod.glb",
+      "print": "models/print/lufengosaurus-life.stl",
+      "credit": "dinoverse-lufengosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 2.74, 2.65],
+      "fact": "Its deep snout had large nostrils and little bony bumps on the cheeks."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.1, 2.44, 2.8],
+      "fact": "Its saw-edged teeth were good for shredding leaves."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.16, 2.17, 1.86],
+      "fact": "Its neck was long for an early long-necked dinosaur, helping it reach leaves in trees."
+    },
+    {
+      "id": "hand",
+      "label": "Thumb claw",
+      "view": "life",
+      "position": [-0.32, 0.97, 1.58],
+      "fact": "Each hand had a very big thumb claw. It may have been for defence or for pulling down branches."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.42, 1.29, 0.14],
+      "fact": "Its back legs were much longer than its arms, so it probably walked on two legs."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.16, 1.62, -1.41],
+      "fact": "Its long tail balanced its long neck."
+    }
+  ],
+  "quiz": ["q-lufengosaurus-001", "q-lufengosaurus-002", "q-lufengosaurus-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/lufengosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/lufengosaurus.json), a simplified reconstruction. 6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/lufengosaurus-call.mp3",
+      "description": "Low, honking hoots, like a big goose calling across a lake.",
+      "credit": "dinoverse-lufengosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/lufengosaurus-footsteps.mp3",
+      "description": "Steady, thudding steps on two broad feet.",
+      "credit": "dinoverse-lufengosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/lufengosaurus.webp"
+}

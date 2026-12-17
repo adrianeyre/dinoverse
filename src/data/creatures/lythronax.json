@@ -1,0 +1,122 @@
+{
+  "id": "lythronax",
+  "name": "Lythronax",
+  "pronunciation": {
+    "text": "LYE-thro-nax",
+    "audio": "audio/names/lythronax.mp3"
+  },
+  "meaning": "Gore king",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 82,
+    "to": 81.5
+  },
+  "regions": ["North America"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 8,
+    "heightM": 3.4,
+    "weightKg": 2500
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 4,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Lythronax was a big meat-eater from Utah, USA, and a relative of T. rex.",
+      "Its name means \"gore king\".",
+      "It had a wide skull and eyes that faced forward.",
+      "It was about 8 m long and weighed about 2.5 tonnes."
+    ],
+    "expert": [
+      "It is the oldest known tyrannosaurid, about 81.5 million years old.",
+      "Its forward-facing eyes probably gave it good depth vision, useful for a hunter.",
+      "Its first five upper teeth were much bigger than the rest, up to nearly 13 cm long.",
+      "It was found in 2009 by Scott Richardson in Grand Staircase-Escalante National Monument."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/lythronax.svg",
+    "alt": "A drawing of Lythronax standing side-on on two strong legs, a big meat-eater with a large, wide head, small bumps above its eyes, tiny two-fingered arms and a long, thick tail.",
+    "credit": "dinoverse-lythronax-image"
+  },
+  "footprint": {
+    "file": "images/footprints/lythronax.svg",
+    "alt": "A large footprint with three thick toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/lythronax-life.glb",
+      "lod": "models/lythronax-life-lod.glb",
+      "print": "models/print/lythronax-life.stl",
+      "credit": "dinoverse-lythronax-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 3.24, 3.14],
+      "fact": "Its skull was short at the front and very wide at the back."
+    },
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.47, 3, 2.85],
+      "fact": "Its eyes faced forward, which helped it judge distances."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.28, 2.52, 3.52],
+      "fact": "Its biggest teeth were up to nearly 13 cm long."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.47, 2.47, 0.21],
+      "fact": "Its pubic bone ended in a large, deep \"boot\"."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.59, 1.67, 0.56],
+      "fact": "Its ankle bone had a taller point than its relatives' ankles."
+    }
+  ],
+  "quiz": ["q-lythronax-001", "q-lythronax-002", "q-lythronax-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/lythronax-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/lythronax.json), a simplified reconstruction. 8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/lythronax.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/lythronax-call.mp3",
+      "description": "Deep, rumbling roars.",
+      "credit": "dinoverse-lythronax-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/lythronax-footsteps.mp3",
+      "description": "Heavy, thudding steps on two big feet.",
+      "credit": "dinoverse-lythronax-sounds"
+    }
+  }
+}

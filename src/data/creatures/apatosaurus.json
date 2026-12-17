@@ -1,0 +1,122 @@
+{
+  "id": "apatosaurus",
+  "name": "Apatosaurus",
+  "pronunciation": {
+    "text": "uh-PAT-oh-SOR-us",
+    "audio": "audio/names/apatosaurus.mp3"
+  },
+  "meaning": "Deceptive lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 152,
+    "to": 150
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 21,
+    "heightM": 6.4,
+    "weightKg": 20000
+  },
+  "stats": {
+    "speedKph": 12,
+    "biteForce": 1,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Apatosaurus was a giant long-necked plant-eater, about 21 m long.",
+      "It weighed about 20 tonnes, as much as three big elephants.",
+      "Its tail was very long and thin, like a whip.",
+      "It grew up fast, reaching adult size in about 10 years."
+    ],
+    "expert": [
+      "Its neck vertebrae (neck bones) were stouter than those of Diplodocus, making its neck wide, deep and nearly triangular in cross-section.",
+      "For decades museums gave it the wrong head, a skull cast like Camarasaurus's, until McIntosh's work in the 1970s.",
+      "Brontosaurus was long merged into Apatosaurus, but a 2015 study (Tschopp et al.) split them again, though not every scientist agrees.",
+      "Its tail made up about 54% of its length. Computer models once suggested it could crack like a whip, but later scientists doubt it (Baron 2020)."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/apatosaurus.svg",
+    "alt": "A drawing of Apatosaurus standing side-on, a huge four-legged plant-eater with a small head, a long thick neck, a deep body, sturdy pillar-like legs and a very long tail tapering to a thin whip.",
+    "credit": "dinoverse-apatosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/apatosaurus.svg",
+    "alt": "A huge, rounded footprint with short claw marks, and a horseshoe-shaped hand print with one thumb claw in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/apatosaurus-life.glb",
+      "lod": "models/apatosaurus-life-lod.glb",
+      "print": "models/print/apatosaurus-life.stl",
+      "credit": "dinoverse-apatosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0.02, 6.1, 9.62],
+      "fact": "Its small head had chisel-like teeth. For years museums put the wrong head on its skeleton!"
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.96, 4.53, 5.95],
+      "fact": "Its neck was very thick and strong for a sauropod, shaped almost like a triangle."
+    },
+    {
+      "id": "hand",
+      "label": "Thumb claw",
+      "view": "life",
+      "position": [-1.26, 0.43, 2.8],
+      "fact": "Each front foot had just one claw, on the thumb."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-1.42, 2.34, -0.74],
+      "fact": "Its leg bones were long and very stocky, holding up about 20 tonnes."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.49, 3, -5.15],
+      "fact": "Its long, thin tail was over half its length. It may have used it like a whip, or to keep in touch with others."
+    }
+  ],
+  "quiz": ["q-apatosaurus-001", "q-apatosaurus-002", "q-apatosaurus-003"],
+  "tags": ["sauropod", "popular"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/apatosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/apatosaurus.json), a simplified reconstruction. 21 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/apatosaurus-call.mp3",
+      "description": "Low, rumbling groans that you could feel through the ground.",
+      "credit": "dinoverse-apatosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/apatosaurus-footsteps.mp3",
+      "description": "Slow, massive, ground-shaking thuds.",
+      "credit": "dinoverse-apatosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/apatosaurus.webp"
+}

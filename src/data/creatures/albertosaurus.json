@@ -1,0 +1,122 @@
+{
+  "id": "albertosaurus",
+  "name": "Albertosaurus",
+  "pronunciation": {
+    "text": "al-BER-toh-SOR-us",
+    "audio": "audio/names/albertosaurus.mp3"
+  },
+  "meaning": "Alberta lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 73,
+    "to": 68
+  },
+  "regions": ["North America"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 9,
+    "heightM": 4,
+    "weightKg": 2000
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 3,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Albertosaurus was a close relative of T. rex, but smaller and lighter.",
+      "It had tiny arms with just two fingers on each hand.",
+      "More than 20 Albertosaurus were found together in one place, so some scientists think they lived in groups.",
+      "It was the first meat-eating dinosaur found in Canada, in 1884."
+    ],
+    "expert": [
+      "It is a tyrannosaurid (the T. rex family), in a smaller group with Gorgosaurus called the albertosaurines.",
+      "Henry Fairfield Osborn named it in 1905, the same year Alberta became a province of Canada.",
+      "Growth rings show young ones grew fastest as teenagers, and the oldest known lived to about 28.",
+      "Its serrated (saw-edged) teeth worked with a 'grip and rip' bite. Each serration ended in a tiny round hole that stopped cracks spreading."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/albertosaurus.svg",
+    "alt": "A drawing of Albertosaurus standing side-on, a big meat-eater with a large head, small horns in front of its eyes, tiny two-fingered arms, long strong legs and a long tail held out straight.",
+    "credit": "dinoverse-albertosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/albertosaurus.svg",
+    "alt": "A large footprint with three long toes and sharp claw marks; the middle toe is the longest.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/albertosaurus-life.glb",
+      "lod": "models/albertosaurus-life-lod.glb",
+      "print": "models/print/albertosaurus-life.stl",
+      "credit": "dinoverse-albertosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "horn",
+      "label": "Brow horns",
+      "view": "life",
+      "position": [-0.27, 3.99, 3.25],
+      "fact": "Small bony horns stood in front of its eyes. They may have been brightly coloured for showing off."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.24, 3.04, 4],
+      "fact": "It had about 60 sharp, saw-edged teeth shaped like bananas."
+    },
+    {
+      "id": "arm",
+      "label": "Tiny arms",
+      "view": "life",
+      "position": [-0.42, 2.2, 1.89],
+      "fact": "Its arms were short, with only two fingers on each hand."
+    },
+    {
+      "id": "leg",
+      "label": "Long legs",
+      "view": "life",
+      "position": [-0.62, 2.05, 0.72],
+      "fact": "Its long legs made young Albertosaurus speedy runners."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.29, 2.59, -1.85],
+      "fact": "Its long tail helped it balance and turn quickly."
+    }
+  ],
+  "quiz": ["q-albertosaurus-001", "q-albertosaurus-002", "q-albertosaurus-003"],
+  "tags": ["theropod", "popular"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/albertosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/albertosaurus.json), a simplified reconstruction. 9 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/albertosaurus-call.mp3",
+      "description": "A deep, rumbling growl that rises into a roar.",
+      "credit": "dinoverse-albertosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/albertosaurus-footsteps.mp3",
+      "description": "Heavy, fast steps on two long legs.",
+      "credit": "dinoverse-albertosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/albertosaurus.webp"
+}

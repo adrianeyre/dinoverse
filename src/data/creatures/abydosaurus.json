@@ -1,0 +1,129 @@
+{
+  "id": "abydosaurus",
+  "name": "Abydosaurus",
+  "pronunciation": {
+    "text": "ah-BYE-doh-SORE-us",
+    "audio": "audio/names/abydosaurus.mp3"
+  },
+  "meaning": "Abydos lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 105,
+    "to": 104
+  },
+  "regions": ["North America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 18,
+    "heightM": 11.3,
+    "weightKg": 15000
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Abydosaurus was a long-necked plant-eater from Utah, USA, related to Brachiosaurus.",
+      "It is named after Abydos, an ancient Egyptian city where, in old stories, the head and neck of the god Osiris were buried.",
+      "Its first fossil was a head and neck, just like the story.",
+      "Scientists found four of its skulls, and two of them are complete."
+    ],
+    "expert": [
+      "It has the first complete sauropod skull described from the Cretaceous of the Americas.",
+      "Its teeth were slimmer than those of older brachiosaurids, so more fitted in its jaws and they could be replaced quickly.",
+      "All the specimens found so far are youngsters about 7.5 m long. Adults were much bigger.",
+      "Its quarry is only about 370 m from the famous Jurassic Carnegie Quarry, but its rocks are about 45 million years younger."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/abydosaurus.svg",
+    "alt": "A drawing of Abydosaurus standing side-on on four legs, a long-necked plant-eater with a small, boxy head, a long neck, a bulky body and a long tail.",
+    "credit": "dinoverse-abydosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/abydosaurus.svg",
+    "alt": "A large, rounded footprint with short, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/abydosaurus-life.glb",
+      "lod": "models/abydosaurus-life-lod.glb",
+      "print": "models/print/abydosaurus-life.stl",
+      "credit": "dinoverse-abydosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 11.12, 7.9],
+      "fact": "Its tall, box-shaped skull is one of the few complete sauropod skulls known."
+    },
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [0, 9.76, 8.96],
+      "fact": "Its snout jutted forward, good for cropping leaves from treetops."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.4, 9.73, 8.26],
+      "fact": "Its narrow teeth were slimmer than those of Brachiosaurus."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.82, 7.84, 4.9],
+      "fact": "Its first four neck bones were found joined to the skull."
+    },
+    {
+      "id": "arms",
+      "label": "Front legs",
+      "view": "life",
+      "position": [-1.41, 3.76, 2.16],
+      "fact": "An upper arm bone and hand bones were found at the same site."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-1.46, 2.72, -1.64],
+      "fact": "Like Brachiosaurus, it walked on four pillar-like legs."
+    }
+  ],
+  "quiz": ["q-abydosaurus-001", "q-abydosaurus-002", "q-abydosaurus-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/abydosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/abydosaurus.json), a simplified reconstruction. 18 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/abydosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/abydosaurus-call.mp3",
+      "description": "Deep, booming rumbles.",
+      "credit": "dinoverse-abydosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/abydosaurus-footsteps.mp3",
+      "description": "Slow, heavy thuds on four feet.",
+      "credit": "dinoverse-abydosaurus-sounds"
+    }
+  }
+}

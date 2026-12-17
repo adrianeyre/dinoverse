@@ -1,0 +1,54 @@
+{
+  "id": "saltasaurus",
+  "name": "Saltasaurus",
+  "length": 8.5,
+  "plan": "quad",
+  "foot": "sauropod",
+  "call": "bellow",
+  "body": {
+    "hip": 1.7,
+    "shoulder": 1.7,
+    "torso": 2.2,
+    "bulk": 1.35,
+    "depth": 1.05,
+    "neck": 2.1,
+    "neck_angle": 25,
+    "neck_r": 0.4,
+    "head": 0.85,
+    "head_h": 0.38,
+    "head_w": 0.31,
+    "snout": 0.75,
+    "head_tilt": -18,
+    "tail": 4.0,
+    "tail_r": 0.55,
+    "tail_droop": 0.5,
+    "feet": "column",
+    "leg_r": 0.36,
+    "arm_r": 0.33,
+    "toes": 3,
+    "front_toes": 1,
+    "knee": 0.04,
+    "elbow": 0.03,
+    "belly": 0.1
+  },
+  "extras": [
+    {
+      "kind": "osteoderms",
+      "z0": 1.8,
+      "z1": -2.4,
+      "rows": [0, 30, 60],
+      "n": 10,
+      "h": 0.12,
+      "r": 0.12,
+      "spiky": false,
+      "grow": 0
+    }
+  ],
+  "colours": {
+    "back": "#7a6240",
+    "side": "#a88c5c",
+    "belly": "#e6d9b4",
+    "mottle": 0.28,
+    "armour": "#6a5536"
+  }
+}

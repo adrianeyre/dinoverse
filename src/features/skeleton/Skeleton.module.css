@@ -1,0 +1,314 @@
+/* Skeleton explorer: a dark museum gallery with an anatomy-board label style. */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-controls);
+}
+
+.intro {
+  max-width: var(--measure);
+  margin: 0 0 var(--gap-block);
+}
+
+.chooser,
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+}
+
+/* The toolbar sits close above the stage it works on. */
+.toolbar {
+  margin-top: var(--gap-controls);
+}
+
+/* On a phone the view tools show their icons only (their names stay for screen readers). */
+@media (max-width: 30rem) {
+  .toolbar button {
+    width: var(--tap-target);
+    padding: 0;
+    justify-content: center;
+  }
+
+  /* "See it alive" fills the rest of the row beside the three icon buttons. */
+  .toolbar a {
+    flex: 1 1 auto;
+    justify-content: center;
+    padding-inline: var(--space-4);
+  }
+
+  .toolLabel {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+.stage {
+  position: relative;
+  height: min(64vh, 600px, 58vw);
+  min-height: 360px;
+  overflow: hidden;
+  border-radius: var(--radius-lg, 1.25rem);
+  background: radial-gradient(ellipse at 50% 35%, #2b241e 0%, #16120f 70%);
+  box-shadow: inset 0 0 0 1px #3a3129;
+  touch-action: none;
+}
+
+.stage canvas {
+  display: block;
+}
+
+.progress {
+  position: absolute;
+  inset: auto 0 var(--space-4);
+  margin: 0 auto;
+  width: fit-content;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-pill);
+  background: #f4ead5;
+  color: #2a2118;
+  font-weight: var(--font-weight-bold);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.lines polyline {
+  stroke: #f1e3c6;
+  stroke-width: 1.25;
+  stroke-opacity: 0.75;
+}
+
+.lines circle {
+  fill: #f1e3c6;
+  stroke: #16120f;
+  stroke-width: 1.5;
+}
+
+.lines text {
+  display: none;
+  fill: #16120f;
+  font: 800 12px var(--font-body);
+}
+
+.lines g[data-state='far'] {
+  opacity: 0.45;
+}
+
+.lines g[data-state='selected'] polyline {
+  stroke: #f5a65b;
+  stroke-opacity: 1;
+  stroke-width: 2;
+}
+
+.lines g[data-state='selected'] circle {
+  fill: #f5a65b;
+}
+
+.label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  width: 168px;
+  min-height: 0;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid rgb(241 227 198 / 35%);
+  border-radius: 0.5rem;
+  background: rgb(18 15 12 / 82%);
+  color: #f6ecd9;
+  text-align: left;
+  line-height: 1.15;
+  pointer-events: auto;
+  box-shadow: none;
+  will-change: transform;
+}
+
+.label[data-side='left'] {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.label:hover {
+  background: rgb(43 36 30 / 92%);
+}
+
+.label[data-state='far'] {
+  opacity: 0.5;
+}
+
+.label[data-state='selected'] {
+  border-color: #f5a65b;
+  background: #f5a65b;
+  color: #1a140f;
+}
+
+.boneName {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: var(--font-weight-heavy);
+}
+
+.boneCommon {
+  font-size: 0.78rem;
+  font-weight: var(--font-weight-bold);
+  opacity: 0.85;
+}
+
+/* Narrow stages: numbered dots instead of side labels; the list below names them. */
+.overlay[data-compact='true'] .label {
+  display: none !important;
+}
+
+.overlay[data-compact='true'] .lines circle {
+  r: 11px;
+}
+
+.overlay[data-compact='true'] .lines text {
+  display: block;
+}
+
+.overlay[data-labels='false'] {
+  display: none;
+}
+
+.help {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.noWebgl {
+  padding: var(--inset-card);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+  font-weight: var(--font-weight-bold);
+}
+
+.fact {
+  margin-top: var(--gap-block);
+  padding: var(--inset-panel);
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.fact h2 {
+  margin-top: 0;
+}
+
+.fact p {
+  max-width: var(--measure);
+  margin: 0 0 var(--gap-block);
+}
+
+.factCommon {
+  color: var(--color-text-muted);
+  font-size: 0.8em;
+}
+
+.factActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+}
+
+/* The bone list is its own page section. */
+.page > section {
+  margin-top: calc(var(--gap-section) - var(--gap-controls));
+}
+
+.boneList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: var(--gap-controls);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.boneList li {
+  height: 100%;
+}
+
+/* A bone tile: its number in a chip, then its name over its everyday name as one item. */
+.boneButton {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  height: 100%;
+  padding: var(--inset-tile);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  text-align: left;
+  line-height: 1.2;
+}
+
+.boneNumber {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  /* Concentric with the tile: its radius minus the 12px inset (and its 2px border). */
+  border-radius: calc(var(--radius-md) - var(--inset-tile) + 2px);
+  background: var(--color-surface-sunken);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-heavy);
+}
+
+.boneText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-pair);
+  min-width: 0;
+}
+
+.boneButton:hover {
+  border-color: var(--color-border);
+  background: var(--color-surface-alt);
+}
+
+.boneButton[aria-pressed='true'] {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+
+.boneButton .boneName {
+  font-size: var(--font-size-md);
+}
+
+.boneButton .boneCommon {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-muted);
+  opacity: 1;
+}
+
+.boneButton[aria-pressed='true'] .boneNumber {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}

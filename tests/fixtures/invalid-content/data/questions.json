@@ -1,0 +1,44 @@
+[
+  {
+    "id": "q-fixture",
+    "creatures": ["good-rex", "bad-rex"],
+    "easy": {
+      "text": "Pick one",
+      "options": ["A", "B"],
+      "answer": "C"
+    },
+    "expert": {
+      "text": "Is this a test?",
+      "options": ["Yes", "No"],
+      "answer": "Yes"
+    },
+    "hint": "It is."
+  },
+  {
+    "id": "q-wrong-count",
+    "creatures": ["good-rex"],
+    "easy": {
+      "text": "Which footprint?",
+      "options": ["A", "B", "C"],
+      "answer": "A"
+    },
+    "expert": {
+      "text": "Which footprint?",
+      "options": ["X", "Y"],
+      "answer": "Y"
+    },
+    "hint": "Look closely.",
+    "optionPictures": [
+      {
+        "file": "images/good-rex.svg",
+        "alt": "Three toes",
+        "credit": "fixture-credit"
+      },
+      {
+        "file": "images/good-rex.svg",
+        "alt": "Three toes again",
+        "credit": "fixture-credit"
+      }
+    ]
+  }
+]

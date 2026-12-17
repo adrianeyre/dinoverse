@@ -1,0 +1,122 @@
+{
+  "id": "mamenchisaurus",
+  "name": "Mamenchisaurus",
+  "pronunciation": {
+    "text": "mah-MEN-chee-SOR-us",
+    "audio": "audio/names/mamenchisaurus.mp3"
+  },
+  "meaning": "Mamenchi lizard, after a place in China",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 160,
+    "to": 145
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 22,
+    "heightM": 8.4,
+    "weightKg": 16000
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Mamenchisaurus had one of the longest necks of any animal ever: nearly half the length of its whole body.",
+      "It was about 22 m long, nearly as long as two buses.",
+      "It was a giant plant-eater from China.",
+      "Its neck was made of about 19 long, light bones."
+    ],
+    "expert": [
+      "Its cervical vertebrae (neck bones) were long, light and pneumatic (full of air spaces), which kept the huge neck from being too heavy.",
+      "M. sinocanadorum had a cervical rib (a thin rod of bone under the neck) 4.2 m long, the longest of any known sauropod.",
+      "One skeleton that may belong to Mamenchisaurus has four fused tail bones that might form a small club, perhaps used more for sensing than fighting.",
+      "Many species have been named in the genus, and scientists still question whether they all belong together."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/mamenchisaurus.svg",
+    "alt": "A drawing of Mamenchisaurus standing side-on, a huge four-legged plant-eater with an extremely long, straight neck, a tiny head, a bulky body, pillar-like legs and a long tail.",
+    "credit": "dinoverse-mamenchisaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/mamenchisaurus.svg",
+    "alt": "A huge, round footprint with short blunt toes, and a horseshoe-shaped hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/mamenchisaurus-life.glb",
+      "lod": "models/mamenchisaurus-life-lod.glb",
+      "print": "models/print/mamenchisaurus-life.stl",
+      "credit": "dinoverse-mamenchisaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [-0.01, 8.26, 10.05],
+      "fact": "Its head was tiny compared with its enormous body."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.54, 5.63, 4.94],
+      "fact": "Its neck made up nearly half its length. Studies suggest it was held fairly straight."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [-0.01, 5.11, -1.99],
+      "fact": "The spines on its backbone near the shoulders were split in two, like the letter Y."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-1.26, 2.38, -3.31],
+      "fact": "Four pillar-like legs held up its huge body, like an elephant's."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.5, 3.05, -6.8],
+      "fact": "One skeleton has a few joined-up bones at the tail tip, which might be a small club."
+    }
+  ],
+  "quiz": ["q-mamenchisaurus-001", "q-mamenchisaurus-002", "q-mamenchisaurus-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/mamenchisaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/mamenchisaurus.json), a simplified reconstruction. 22 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/mamenchisaurus-call.mp3",
+      "description": "Long, low, moaning hoots that carry a long way.",
+      "credit": "dinoverse-mamenchisaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/mamenchisaurus-footsteps.mp3",
+      "description": "Slow, earth-shaking thuds on four huge legs.",
+      "credit": "dinoverse-mamenchisaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/mamenchisaurus.webp"
+}

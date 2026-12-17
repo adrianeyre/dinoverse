@@ -1,0 +1,122 @@
+{
+  "id": "buriolestes",
+  "name": "Buriolestes",
+  "pronunciation": {
+    "text": "BOO-ree-oh-LES-teez",
+    "audio": "audio/names/buriolestes.mp3"
+  },
+  "meaning": "Buriol's robber, named after the Buriol family who own the land where it was found",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 234,
+    "to": 230
+  },
+  "regions": ["South America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 1.5,
+    "heightM": 0.7,
+    "weightKg": 7
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Buriolestes was a small meat-eater from Brazil.",
+      "It was an early cousin of the giant plant-eating long-necked dinosaurs, but it ate meat!",
+      "It lived about 230 million years ago, one of the earliest dinosaurs.",
+      "It lived side by side with small dinosaur-like animals that were not true dinosaurs."
+    ],
+    "expert": [
+      "It is a sauropodomorph (an early member of the long-necked dinosaur group) with curved, finely serrated teeth for eating small animals.",
+      "It suggests that sauropodomorphs, and maybe all dinosaurs, started out as meat-eaters, and only later turned to eating plants.",
+      "It was found in the same rocks as Ixalerpeton, a lagerpetid (a close dinosaur relative), so early dinosaurs lived alongside their cousins rather than quickly replacing them.",
+      "A cast of its braincase shows a large optic lobe (the part of the brain for seeing) and small smell bulbs, so it probably hunted by sight."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/buriolestes.svg",
+    "alt": "A drawing of Buriolestes standing side-on on two legs, a small, slender dinosaur with a fairly big head, a slim neck, short arms and a long tail.",
+    "credit": "dinoverse-buriolestes-image"
+  },
+  "footprint": {
+    "file": "images/footprints/buriolestes.svg",
+    "alt": "A small footprint with three slim toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/buriolestes-life.glb",
+      "lod": "models/buriolestes-life-lod.glb",
+      "print": "models/print/buriolestes-life.stl",
+      "credit": "dinoverse-buriolestes-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.02, 0.59, 0.7],
+      "fact": "Its teeth were curved and finely saw-edged, made for eating meat."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.68, 0.65],
+      "fact": "Its head was not small like its later long-necked relatives' heads."
+    },
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.04, 0.65, 0.62],
+      "fact": "Its brain had a big part for seeing, so it probably hunted by sight."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.09, 0.34, 0.09],
+      "fact": "It ran on two legs after small animals."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.04, 0.43, -0.33],
+      "fact": "Its long tail balanced its body when it ran."
+    }
+  ],
+  "quiz": ["q-buriolestes-001", "q-buriolestes-002", "q-buriolestes-003"],
+  "tags": ["sauropodomorph", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/buriolestes-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/buriolestes.json), a simplified reconstruction. 1.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/buriolestes-call.mp3",
+      "description": "Quick, squeaky chirrups.",
+      "credit": "dinoverse-buriolestes-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/buriolestes-footsteps.mp3",
+      "description": "Light, fast pattering on two feet.",
+      "credit": "dinoverse-buriolestes-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/buriolestes.webp"
+}

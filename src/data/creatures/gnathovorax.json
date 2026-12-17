@@ -1,0 +1,129 @@
+{
+  "id": "gnathovorax",
+  "name": "Gnathovorax",
+  "pronunciation": {
+    "text": "NATH-oh-VOR-ax",
+    "audio": "audio/names/gnathovorax.mp3"
+  },
+  "meaning": "Jaw glutton",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 234,
+    "to": 232
+  },
+  "regions": ["South America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 3,
+    "heightM": 1.2,
+    "weightKg": 200
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Gnathovorax was a meat-eating dinosaur about 3 m long, from southern Brazil.",
+      "Its name means \"jaw glutton\", a good name for a hungry hunter.",
+      "It lived about 233 million years ago, so it is one of the oldest meat-eating dinosaurs known.",
+      "Its skeleton is almost complete, one of the best of its kind ever found."
+    ],
+    "expert": [
+      "It was a herrerasaurid, one of the earliest groups of meat-eating dinosaurs. Its close relatives include Herrerasaurus from Argentina.",
+      "Its skull was so well kept that scientists made a digital model of its brain. A large part linked to moving the eyes, head and neck suggests it was an active hunter.",
+      "Its teeth were thin, curved and blade-like, with saw-edges for slicing meat.",
+      "One skull has injuries that were probably made by another Gnathovorax, perhaps by biting or clawing its face."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/gnathovorax.svg",
+    "alt": "A drawing of Gnathovorax standing side-on on two strong legs, with a large head, a short neck, clawed arms and a long tail.",
+    "credit": "dinoverse-gnathovorax-image"
+  },
+  "footprint": {
+    "file": "images/footprints/gnathovorax.svg",
+    "alt": "A footprint with three long, clawed toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/gnathovorax-life.glb",
+      "lod": "models/gnathovorax-life-lod.glb",
+      "print": "models/print/gnathovorax-life.stl",
+      "credit": "dinoverse-gnathovorax-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.2, 1.22],
+      "fact": "Its skull was so well preserved that scientists could scan the shape of its brain."
+    },
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.11, 1.14, 1.13],
+      "fact": "A scan of its head suggests it had good eyesight and balance."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.06, 0.99, 1.35],
+      "fact": "Its thin, curved teeth had saw-edges for slicing meat."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.1, 0.92, 0.9],
+      "fact": "Its neck was fairly short, with a ridge under each neck bone."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.13, 0.46, 0.85],
+      "fact": "It had a long hand and a strong elbow, like its relative Herrerasaurus."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.19, 0.61, 0.27],
+      "fact": "Its shin bone was nearly as long as its thigh bone."
+    }
+  ],
+  "quiz": ["q-gnathovorax-001", "q-gnathovorax-002", "q-gnathovorax-003"],
+  "tags": ["theropod", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/gnathovorax-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/gnathovorax.json), a simplified reconstruction. 3 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/gnathovorax.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/gnathovorax-call.mp3",
+      "description": "Deep, rasping growls and hisses.",
+      "credit": "dinoverse-gnathovorax-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/gnathovorax-footsteps.mp3",
+      "description": "Firm, steady steps on two feet.",
+      "credit": "dinoverse-gnathovorax-sounds"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "dilong",
+  "name": "Dilong",
+  "length": 1.6,
+  "plan": "biped",
+  "foot": "theropod",
+  "call": "chirp",
+  "body": {
+    "bulk": 0.72,
+    "hip": 2.8,
+    "head": 1.35,
+    "head_h": 0.44,
+    "head_w": 0.27,
+    "snout": 0.3,
+    "arm": 1.0,
+    "neck": 1.7,
+    "neck_angle": 45,
+    "neck_r": 0.23,
+    "tail": 5.6,
+    "tail_r": 0.38,
+    "thigh_r": 0.36
+  },
+  "extras": [
+    {
+      "kind": "crest",
+      "outline": [
+        [0.25, 0.0],
+        [0.35, 0.12],
+        [0.7, 0.14],
+        [0.85, 0.0]
+      ],
+      "thick": 0.04,
+      "x": [0.06, -0.06]
+    },
+    {
+      "kind": "fuzz",
+      "z0": -3.5,
+      "z1": 2.6,
+      "n": 20,
+      "h": 0.22,
+      "r": 0.06
+    }
+  ],
+  "colours": {
+    "back": "#2f4a33",
+    "side": "#55744e",
+    "belly": "#cfd3a8",
+    "mottle": 0.28,
+    "feather": "#3a5236",
+    "accent": "#c06030"
+  }
+}

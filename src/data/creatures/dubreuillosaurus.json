@@ -1,0 +1,129 @@
+{
+  "id": "dubreuillosaurus",
+  "name": "Dubreuillosaurus",
+  "pronunciation": {
+    "text": "doo-BROY-oh-SORE-us",
+    "audio": "audio/names/dubreuillosaurus.mp3"
+  },
+  "meaning": "Dubreuil's lizard (after the Dubreuil family)",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 168,
+    "to": 166
+  },
+  "regions": ["Europe"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 8,
+    "heightM": 3.1,
+    "weightKg": 900
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 3,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Dubreuillosaurus was a big meat-eater from Normandy, in France.",
+      "It had a long, low head, about three times longer than it was tall.",
+      "It may have hunted fish along the coast.",
+      "It is named after the Dubreuil family, who first noticed its bones in a quarry in 1994."
+    ],
+    "expert": [
+      "A bulldozer had already spread the bones around, so scientists sieved many cubic metres of rubble and glued about 2,000 pieces back together.",
+      "The known skeleton was not fully grown and was about 5 m long. Adults may have been much bigger.",
+      "It lived beside mangrove swamps on the coast of a group of islands that made up Europe at the time.",
+      "It was first named as a species of Poekilopleuron in 2002, and given its own name in 2005. Some scientists still think it may be a young Poekilopleuron."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/dubreuillosaurus.svg",
+    "alt": "A drawing of Dubreuillosaurus standing side-on on two strong legs, a big meat-eater with a long, low head, short arms and a long tail.",
+    "credit": "dinoverse-dubreuillosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/dubreuillosaurus.svg",
+    "alt": "A large footprint with three thick toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/dubreuillosaurus-life.glb",
+      "lod": "models/dubreuillosaurus-life-lod.glb",
+      "print": "models/print/dubreuillosaurus-life.stl",
+      "credit": "dinoverse-dubreuillosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 3.04, 3.16],
+      "fact": "Its skull was long and low, about three times longer than tall."
+    },
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [0, 2.59, 4],
+      "fact": "Its long snout may have helped it snap up fish."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.38, 1.45, 1.51],
+      "fact": "It probably had short, strong arms with three fingers."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.39, 2.35, 0.26],
+      "fact": "Parts of its hips and back bones were found too."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.51, 1.58, 0.6],
+      "fact": "It walked on two strong legs, like other megalosaurs."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.21, 2.02, -1.65],
+      "fact": "Ten of its tail bones have been found."
+    }
+  ],
+  "quiz": ["q-dubreuillosaurus-001", "q-dubreuillosaurus-002", "q-dubreuillosaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/dubreuillosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/dubreuillosaurus.json), a simplified reconstruction. 8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/dubreuillosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/dubreuillosaurus-call.mp3",
+      "description": "Deep, rattling growls.",
+      "credit": "dinoverse-dubreuillosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/dubreuillosaurus-footsteps.mp3",
+      "description": "Heavy, splashing steps on two feet.",
+      "credit": "dinoverse-dubreuillosaurus-sounds"
+    }
+  }
+}

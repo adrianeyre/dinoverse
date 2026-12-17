@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" role="img" aria-label="Small teeth shaped like leaves, with little bumps along the edges">
+  <rect width="200" height="120" fill="#f6ecd6" rx="12"/>
+  <path fill="#d98c7c" stroke="#6b4f2e" stroke-width="2" d="M8 8 H192 V30 Q100 40 8 30 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M22 30 L16 48 L15 48 L12.5 54.8 L16.9 61.6 L16.3 68.4 L22.7 75.2 L24 82 L28 86 L32 82 L33.3 75.2 L39.7 68.4 L39.1 61.6 L43.5 54.8 L41 48 L40 48 L34 30 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M58 30 L52 48 L51 48 L48.5 54.8 L52.9 61.6 L52.3 68.4 L58.7 75.2 L60 82 L64 86 L68 82 L69.3 75.2 L75.7 68.4 L75.1 61.6 L79.5 54.8 L77 48 L76 48 L70 30 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M94 30 L88 48 L87 48 L84.5 54.8 L88.9 61.6 L88.3 68.4 L94.7 75.2 L96 82 L100 86 L104 82 L105.3 75.2 L111.7 68.4 L111.1 61.6 L115.5 54.8 L113 48 L112 48 L106 30 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M130 30 L124 48 L123 48 L120.5 54.8 L124.9 61.6 L124.3 68.4 L130.7 75.2 L132 82 L136 86 L140 82 L141.3 75.2 L147.7 68.4 L147.1 61.6 L151.5 54.8 L149 48 L148 48 L142 30 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M166 30 L160 48 L159 48 L156.5 54.8 L160.9 61.6 L160.3 68.4 L166.7 75.2 L168 82 L172 86 L176 82 L177.3 75.2 L183.7 68.4 L183.1 61.6 L187.5 54.8 L185 48 L184 48 L178 30 Z"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A very large footprint with three thick toes ending in sharp claw marks.">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="168" rx="23" ry="20"/>
+    <path d="M109.3 163.4 Q90.7 125.8 73.6 103.1 L60.6 88.6 L64.3 107.7 Q72.1 135.1 90.7 172.6 Z"/>
+    <path d="M110.4 168.0 Q110.4 116.9 105.2 82.8 L100.0 64.1 L94.8 82.8 Q89.6 116.9 89.6 168.0 Z"/>
+    <path d="M109.3 172.6 Q127.9 135.1 135.7 107.7 L139.4 88.6 L126.4 103.1 Q109.3 125.8 90.7 163.4 Z"/>
+  </g>
+</svg>

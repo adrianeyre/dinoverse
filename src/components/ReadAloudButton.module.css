@@ -1,0 +1,73 @@
+/* Icon before label, one inline gap (DESIGN.md, Buttons). */
+.button {
+  gap: var(--gap-inline);
+}
+
+/* Icon only: a round 48px button, the icon centred. */
+.compact {
+  flex: none;
+  width: var(--tap-target);
+  height: var(--tap-target);
+  padding: 0;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-inline);
+  max-width: var(--measure);
+  padding: var(--inset-tile) var(--inset-card);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+  font-size: var(--font-size-sm);
+  line-height: 1.4;
+}
+
+.noteIcon {
+  flex: none;
+  /* Centred on the first line of text. */
+  margin-top: 2px;
+}
+
+/* The speed choice: a labelled pair of pills, same height as every other control. */
+.speed {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-inline);
+}
+
+.speedLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--gap-inline);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+}
+
+.speedLabel svg {
+  flex: none;
+}
+
+.speed button {
+  font-size: var(--font-size-sm);
+  padding-inline: var(--space-4);
+}
+
+@media print {
+  .note,
+  .speed {
+    display: none;
+  }
+}

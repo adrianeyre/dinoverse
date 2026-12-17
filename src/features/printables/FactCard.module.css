@@ -1,0 +1,91 @@
+/*
+ * A fact card at real trading-card size, 63 × 88 mm (or twice that when large). Everything is
+ * sized in em from one mm-based font size, so the large card is the same card scaled up.
+ * The dashed edge of .cut is the cut line; .card is the card's printed frame inside it.
+ */
+.cut {
+  --scale: 1;
+  box-sizing: border-box;
+  width: calc(63mm * var(--scale));
+  height: calc(88mm * var(--scale));
+  padding: calc(2mm * var(--scale));
+  border: 0.3mm dashed #000000;
+  background: #ffffff;
+  color: #000000;
+  font-size: calc(2.55mm * var(--scale));
+  line-height: 1.25;
+  break-inside: avoid;
+  overflow: hidden;
+}
+
+.large {
+  --scale: 2;
+  border-width: 0.5mm;
+}
+
+.card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+  height: 100%;
+  padding: 0.7em 0.8em;
+  border: 0.45em solid #000000;
+  border-radius: 1em;
+  overflow: hidden;
+}
+
+.name {
+  margin: 0;
+  font-size: 1.6em;
+  line-height: 1.1;
+  font-weight: var(--font-weight-heavy);
+  overflow-wrap: anywhere;
+}
+
+.kind {
+  margin: -0.2em 0 0;
+  font-size: 0.95em;
+  font-weight: var(--font-weight-bold);
+}
+
+.picture {
+  display: block;
+  width: 100%;
+  height: 12.5em;
+  max-width: 100%;
+  object-fit: contain;
+  border: 0.12em solid #000000;
+  border-radius: 0.5em;
+  background: #ffffff;
+}
+
+.stats {
+  display: grid;
+  gap: 0.1em;
+  margin: 0;
+}
+
+.stat {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6em;
+  padding-bottom: 0.1em;
+  border-bottom: 0.08em solid #000000;
+}
+
+.stat dt {
+  font-weight: var(--font-weight-bold);
+  white-space: nowrap;
+}
+
+.stat dd {
+  margin: 0;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.fact {
+  margin: 0;
+  overflow-wrap: anywhere;
+}

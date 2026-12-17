@@ -1,0 +1,55 @@
+{
+  "id": "bad-rex",
+  "name": "Testosaurus bad-rex",
+  "pronunciation": {
+    "text": "TEST-oh-SAW-rus"
+  },
+  "group": "dragon",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 68,
+    "to": 66
+  },
+  "regions": ["North America"],
+  "size": {
+    "lengthM": -1,
+    "heightM": 3,
+    "weightKg": 5000
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 3,
+    "armour": 1
+  },
+  "facts": {
+    "easy": ["It is a test."],
+    "expert": ["It is a fixture used by tests."]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/bad-rex.svg",
+    "alt": "A test picture",
+    "credit": "fixture-credit"
+  },
+  "models": {
+    "life": {
+      "file": "models/bad-rex.glb",
+      "credit": "fixture-credit"
+    }
+  },
+  "hotspots": [],
+  "paint": {
+    "materials": ["Skin"],
+    "parts": [
+      { "id": "head", "label": "Head", "boxes": [{ "min": [0, 0, 5], "max": [1, 1, 4] }] },
+      { "id": "head", "label": "Head again" },
+      { "id": "body", "label": "Body" }
+    ]
+  },
+  "quiz": ["q-fixture"],
+  "tags": []
+}

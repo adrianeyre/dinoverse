@@ -1,0 +1,122 @@
+{
+  "id": "yutyrannus",
+  "name": "Yutyrannus",
+  "pronunciation": {
+    "text": "YOO-tie-RAN-us",
+    "audio": "audio/names/yutyrannus.mp3"
+  },
+  "meaning": "Feathered tyrant",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 126,
+    "to": 124
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 7.5,
+    "heightM": 3.1,
+    "weightKg": 1100
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Yutyrannus is the biggest dinosaur we know for certain had feathers.",
+      "It was an early cousin of T. rex, about 7.5 m long.",
+      "It had a crest along the top of its snout.",
+      "Three skeletons were found together, so some scientists think they hunted in groups."
+    ],
+    "expert": [
+      "Its name means \"feathered tyrant\". Its species name, huali, is Mandarin for \"beautiful\", after its feathers.",
+      "Its feathers were filaments (simple strands) up to 20 cm long, found on the neck, arm, hips and tail.",
+      "It lived where the average temperature was about 10 °C, so its feathers may have kept it warm.",
+      "It is a tyrannosauroid (a member of the T. rex family tree). Unlike T. rex, it had long arms with three fingers."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/yutyrannus.svg",
+    "alt": "A drawing of Yutyrannus standing side-on on two strong legs, a big shaggy feathered dinosaur with a large head, a low crest along its snout, fairly long arms with three fingers and a long feathered tail.",
+    "credit": "dinoverse-yutyrannus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/yutyrannus.svg",
+    "alt": "A big footprint with three thick toes ending in claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/yutyrannus-life.glb",
+      "lod": "models/yutyrannus-life-lod.glb",
+      "print": "models/print/yutyrannus-life.stl",
+      "credit": "dinoverse-yutyrannus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Crest",
+      "view": "life",
+      "position": [0, 2.98, 3.07],
+      "fact": "A thin, bumpy crest ran along the top of its snout, perhaps for showing off."
+    },
+    {
+      "id": "eye",
+      "label": "Horn",
+      "view": "life",
+      "position": [-0.34, 2.82, 2.68],
+      "fact": "It had a short, wedge-shaped horn just in front of each eye."
+    },
+    {
+      "id": "plates",
+      "label": "Feathers",
+      "view": "life",
+      "position": [-0.02, 2.72, -0.28],
+      "fact": "Long, hair-like feathers up to 20 cm long grew on its body."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.37, 1.25, 1.94],
+      "fact": "Each hand had three fingers. T. rex had only two."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.24, 1.98, -1.57],
+      "fact": "Feathers were found on its tail too, pointing backwards."
+    }
+  ],
+  "quiz": ["q-yutyrannus-001", "q-yutyrannus-002", "q-yutyrannus-003"],
+  "tags": ["theropod", "feathered", "crested"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/yutyrannus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/yutyrannus.json), a simplified reconstruction. 7.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/yutyrannus-call.mp3",
+      "description": "Deep, booming hoots and low rumbles, like a giant bird.",
+      "credit": "dinoverse-yutyrannus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/yutyrannus-footsteps.mp3",
+      "description": "Heavy, slow, thumping steps on two big feet.",
+      "credit": "dinoverse-yutyrannus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/yutyrannus.webp"
+}

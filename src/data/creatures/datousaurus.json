@@ -1,0 +1,129 @@
+{
+  "id": "datousaurus",
+  "name": "Datousaurus",
+  "pronunciation": {
+    "text": "dah-too-SORE-us",
+    "audio": "audio/names/datousaurus.mp3"
+  },
+  "meaning": "Chieftain lizard (or big-head lizard)",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 166,
+    "to": 162
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 14,
+    "heightM": 5.1,
+    "weightKg": 10000
+  },
+  "stats": {
+    "speedKph": 8,
+    "biteForce": 1,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Datousaurus was a long-necked plant-eater about 14 m long, from China.",
+      "Its name sounds like the Chinese words for \"big head\", and it did have a big head for a sauropod.",
+      "It lived alongside another sauropod, Shunosaurus, and the early stegosaur Huayangosaurus.",
+      "Only two partial skeletons of it have ever been found."
+    ],
+    "expert": [
+      "Dong Zhiming and Tang Zilu named it in 1984, from the Shaximiao rocks of Sichuan.",
+      "Its neck bones were longer than those of Shunosaurus, so it could reach higher.",
+      "Some scientists think Datousaurus and Shunosaurus fed at different heights, so they did not compete for the same plants.",
+      "Its fossils are rare, which may mean it did not live in big herds."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/datousaurus.svg",
+    "alt": "A drawing of Datousaurus standing side-on on four pillar-like legs, a sauropod with a deep head, a long neck and a long tail.",
+    "credit": "dinoverse-datousaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/datousaurus.svg",
+    "alt": "A large, rounded footprint with short, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/datousaurus-life.glb",
+      "lod": "models/datousaurus-life-lod.glb",
+      "print": "models/print/datousaurus-life.stl",
+      "credit": "dinoverse-datousaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 5, 6.18],
+      "fact": "Its skull was big and deep for a sauropod."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.27, 4.1, 6.49],
+      "fact": "Its teeth were spoon-shaped, good for stripping leaves."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.55, 3.61, 3.96],
+      "fact": "Its long neck bones let it reach higher than Shunosaurus."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [0, 3.92, 0.41],
+      "fact": "Its body was big and heavy, like other sauropods'."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.96, 1.83, -0.59],
+      "fact": "It stood on four thick, pillar-like legs."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.39, 2.34, -3.5],
+      "fact": "Its long tail balanced its long neck."
+    }
+  ],
+  "quiz": ["q-datousaurus-001", "q-datousaurus-002", "q-datousaurus-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/datousaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/datousaurus.json), a simplified reconstruction. 14 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/datousaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/datousaurus-call.mp3",
+      "description": "Deep, booming rumbles.",
+      "credit": "dinoverse-datousaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/datousaurus-footsteps.mp3",
+      "description": "Slow, heavy thuds on four feet.",
+      "credit": "dinoverse-datousaurus-sounds"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "chasmosaurus",
+  "name": "Chasmosaurus",
+  "length": 4.8,
+  "plan": "quad",
+  "foot": "quad",
+  "call": "grunt",
+  "body": {
+    "hip": 1.9,
+    "shoulder": 1.6,
+    "torso": 2.6,
+    "bulk": 1.15,
+    "depth": 0.95,
+    "neck": 0.6,
+    "neck_angle": 12,
+    "neck_r": 0.46,
+    "head": 2.2,
+    "head_h": 0.7,
+    "head_w": 0.52,
+    "snout": 0.5,
+    "head_tilt": -12,
+    "tail": 3.3,
+    "tail_r": 0.5,
+    "tail_droop": 0.4,
+    "feet": "toes",
+    "toes": 4,
+    "front_toes": 4,
+    "leg_r": 0.36,
+    "arm_r": 0.33,
+    "toe_len": 0.8
+  },
+  "extras": [
+    {
+      "kind": "horn",
+      "a": 0.35,
+      "len": 0.25,
+      "r": 0.08,
+      "up": 0.9,
+      "pair": true,
+      "x": 0.45,
+      "dir": [0.15, 1, 0.4],
+      "name": "horn"
+    },
+    {
+      "kind": "horn",
+      "a": 0.8,
+      "len": 0.18,
+      "r": 0.1,
+      "up": 1.0,
+      "pair": false,
+      "x": 0.5,
+      "dir": [0, 1, 0.3],
+      "name": "nose-horn"
+    },
+    {
+      "kind": "frill",
+      "a": 0.05,
+      "w": 1.2,
+      "h": 1.6,
+      "angle": 42,
+      "thick": 0.1
+    }
+  ],
+  "colours": {
+    "back": "#7a6240",
+    "side": "#a88c5c",
+    "belly": "#e6d9b4",
+    "mottle": 0.28,
+    "frill": "#a04a2a",
+    "accent": "#e0a040",
+    "horn": "#e8dcc0",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84
+  }
+}

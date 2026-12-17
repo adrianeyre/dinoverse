@@ -1,0 +1,129 @@
+{
+  "id": "beipiaosaurus",
+  "name": "Beipiaosaurus",
+  "pronunciation": {
+    "text": "BAY-pyow-SORE-us",
+    "audio": "audio/names/beipiaosaurus.mp3"
+  },
+  "meaning": "Beipiao lizard",
+  "group": "dinosaur",
+  "diet": "omnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 126,
+    "to": 124
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 2.2,
+    "heightM": 1.7,
+    "weightKg": 30
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Beipiaosaurus was a feathered dinosaur from China, about 2 m long.",
+      "It was covered in fluffy, downy feathers, with some long, stiff ones too.",
+      "Tiny colour parts in its fossil feathers suggest it was brownish.",
+      "It had long, curved claws on its hands."
+    ],
+    "expert": [
+      "It had unusual long, stiff feathers: single, unbranched strands about 10 to 15 cm long, maybe used for display.",
+      "Fossil skin flakes show it shed its skin in small bits, like dandruff, as birds and mammals do.",
+      "It was a therizinosaur. Its feathers helped show that this odd group were feathered theropods.",
+      "A farmer found it in 1996. Its species name, inexpectus, means \"unexpected\"."
+    ]
+  },
+  "confidence": {
+    "colour": "likely",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/beipiaosaurus.svg",
+    "alt": "A drawing of Beipiaosaurus standing side-on on two legs, a fluffy, feathered dinosaur with a large head, long arms with curved claws, a round body and a feathered tail.",
+    "credit": "dinoverse-beipiaosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/beipiaosaurus.svg",
+    "alt": "A footprint with three slim toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/beipiaosaurus-life.glb",
+      "lod": "models/beipiaosaurus-life-lod.glb",
+      "print": "models/print/beipiaosaurus-life.stl",
+      "credit": "dinoverse-beipiaosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.58, 0.93],
+      "fact": "Its head was large and its neck short compared with other therizinosaurs."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.05, 1.41, 1],
+      "fact": "Its leaf-shaped teeth suggest it mostly ate plants."
+    },
+    {
+      "id": "feathers",
+      "label": "Feathers",
+      "view": "life",
+      "position": [0.03, 1.12, 0.11],
+      "fact": "Some of its feathers were long, stiff single strands, maybe for showing off."
+    },
+    {
+      "id": "claws",
+      "label": "Claws",
+      "view": "life",
+      "position": [-0.17, 0.44, 0.71],
+      "fact": "Its hand claws were long and curved; the middle claw was the biggest."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.08, 0.8, -0.49],
+      "fact": "Its tail had fuzzy feathers 4 to 7 cm long, but no feather fan."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.19, 0.05, 0.16],
+      "fact": "It walked on three main toes; later relatives used four."
+    }
+  ],
+  "quiz": ["q-beipiaosaurus-001", "q-beipiaosaurus-002", "q-beipiaosaurus-003"],
+  "tags": ["theropod", "feathered"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/beipiaosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/beipiaosaurus.json), a simplified reconstruction. 2.2 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/beipiaosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/beipiaosaurus-call.mp3",
+      "description": "Low hoots and soft grunts.",
+      "credit": "dinoverse-beipiaosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/beipiaosaurus-footsteps.mp3",
+      "description": "Slow, padding steps on two feet.",
+      "credit": "dinoverse-beipiaosaurus-sounds"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "giganotosaurus",
+  "name": "Giganotosaurus",
+  "pronunciation": {
+    "text": "GIG-a-NOH-toh-SOR-us",
+    "audio": "audio/names/giganotosaurus.mp3"
+  },
+  "meaning": "Giant southern lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 112,
+    "to": 106
+  },
+  "regions": ["South America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 13,
+    "heightM": 5.4,
+    "weightKg": 7000
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 4,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Giganotosaurus was one of the biggest meat-eating dinosaurs ever found.",
+      "It was about 13 m long, a little longer than T. rex but more lightly built.",
+      "Its name means 'giant southern lizard', because it was found in the south of South America.",
+      "It was found in Argentina in 1993 by a fossil hunter called Rubén Carolini."
+    ],
+    "expert": [
+      "It is a carcharodontosaurid (a family of huge meat-eaters with blade-like teeth). Its closest relatives include Mapusaurus and Carcharodontosaurus.",
+      "Its teeth were thin and serrated (saw-edged), made for slicing flesh. Its bite was weaker than T. rex's, which crushed bone.",
+      "Its skull was about 1.6 m long, about as long as T. rex's.",
+      "Scientists disagree about its prey. Some think groups hunted young sauropods (long-necked plant-eaters); others think it chose smaller animals."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/giganotosaurus.svg",
+    "alt": "A drawing of Giganotosaurus standing side-on, a huge meat-eater with a long, low head full of teeth, short arms, strong back legs and a long tail held out straight.",
+    "credit": "dinoverse-giganotosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/giganotosaurus.svg",
+    "alt": "A very large footprint with three thick toes ending in sharp claw marks.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/giganotosaurus-life.glb",
+      "lod": "models/giganotosaurus-life-lod.glb",
+      "print": "models/print/giganotosaurus-life.stl",
+      "credit": "dinoverse-giganotosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Long head",
+      "view": "life",
+      "position": [0, 5.22, 5.05],
+      "fact": "Its long, low head was about as long as a grown-up is tall."
+    },
+    {
+      "id": "mouth",
+      "label": "Slicing teeth",
+      "view": "life",
+      "position": [-0.34, 4.01, 5.73],
+      "fact": "Its teeth were thin and saw-edged, like steak knives, for slicing meat."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.72, 2.55, 2.46],
+      "fact": "Its arms were short. Only parts of its shoulder have been found, so the arms are copied from close relatives."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-1.04, 2.7, 0.86],
+      "fact": "Its huge thigh bone was a little longer than the famous T. rex 'Sue'."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.41, 3.4, -2.75],
+      "fact": "Its long, heavy tail balanced its big head as it walked."
+    }
+  ],
+  "quiz": ["q-giganotosaurus-001", "q-giganotosaurus-002", "q-giganotosaurus-003"],
+  "tags": ["theropod", "popular"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/giganotosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/giganotosaurus.json), a simplified reconstruction. 13 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/giganotosaurus-call.mp3",
+      "description": "A deep, rolling roar that ends in a rattling growl.",
+      "credit": "dinoverse-giganotosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/giganotosaurus-footsteps.mp3",
+      "description": "Huge, heavy, pounding steps on two feet.",
+      "credit": "dinoverse-giganotosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/giganotosaurus.webp"
+}

@@ -1,0 +1,136 @@
+{
+  "id": "pachycephalosaurus",
+  "name": "Pachycephalosaurus",
+  "pronunciation": {
+    "text": "PAK-ee-SEF-a-loh-SAW-rus",
+    "audio": "audio/names/pachycephalosaurus.mp3"
+  },
+  "meaning": "Thick-headed lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 70,
+    "to": 66
+  },
+  "regions": ["North America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 4.5,
+    "heightM": 1.8,
+    "weightKg": 450
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 2
+  },
+  "facts": {
+    "easy": [
+      "Pachycephalosaurus had a thick, round dome of bone on top of its head.",
+      "Bony bumps and short spikes grew around its dome and on its nose.",
+      "It walked on two legs and ate mostly plants.",
+      "It lived at the same time as T. rex and Triceratops."
+    ],
+    "expert": [
+      "Its name means 'thick-headed lizard'. The bone of its skull dome was up to about 25 centimetres thick.",
+      "Scientists argue about the dome. Some think rivals butted heads like rams or shoved each other's sides; others think it was for display (showing off). Injuries found on some domes suggest they did fight.",
+      "Its small, leaf-shaped teeth were serrated (saw-edged). It probably ate leaves, seeds and fruit, but some front teeth look like a meat-eater's, so it may have eaten some meat too.",
+      "Dinosaurs once called Dracorex and Stygimoloch may really be young Pachycephalosaurus. Their spikes shrank and their domes grew as they got older."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/pachycephalosaurus.svg",
+    "alt": "A drawing of Pachycephalosaurus standing side-on on two legs, with a big, round dome on its head ringed by little bumps, short arms and a stiff tail.",
+    "credit": "dinoverse-pachycephalosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/pachycephalosaurus.svg",
+    "alt": "A small footprint with three slim, pointed toes, the middle one longest.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/pachycephalosaurus-life.glb",
+      "lod": "models/pachycephalosaurus-life-lod.glb",
+      "print": "models/print/pachycephalosaurus-life.stl",
+      "credit": "seirogan-pachycephalosaurus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "dome",
+      "label": "Dome",
+      "view": "life",
+      "position": [0, 2.26, 1.8],
+      "fact": "The bone of its dome was up to about 25 centimetres thick: nearly as long as a school ruler!"
+    },
+    {
+      "id": "knobs",
+      "label": "Bony knobs",
+      "view": "life",
+      "position": [0.29, 1.98, 1.5],
+      "fact": "A ring of bony knobs and bumps ran round the back of its dome. Young animals had longer spikes here."
+    },
+    {
+      "id": "beak",
+      "label": "Beak and snout",
+      "view": "life",
+      "position": [0, 1.75, 2.29],
+      "fact": "Short, blunt spikes pointed up from its snout. A small beak at the front cropped leaves."
+    },
+    {
+      "id": "eyes",
+      "label": "Eyes",
+      "view": "life",
+      "position": [0.3, 1.96, 1.88],
+      "fact": "Its big eye sockets faced forwards, so it could probably judge distances well, like we can."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [0.4, 0.66, 1.51],
+      "fact": "Its arms were short, with five fingers on each hand."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.56, 0.7, 0.62],
+      "fact": "It walked on two long, strong back legs. Some scientists think it may even have kicked rivals, a bit like a kangaroo."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [0, 1.28, -1.42],
+      "fact": "Like its relatives, it probably had a heavy tail stiffened by bony rods called ossified tendons."
+    }
+  ],
+  "quiz": ["q-pachy-001", "q-pachy-002", "q-pachy-003"],
+  "tags": ["popular", "pachycephalosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/pachycephalosaurus-life-ar.glb"
+    },
+    "notes": "Life: seirogan's Pachycephalosaurus (CC BY 4.0), decimated. 4.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/pachycephalosaurus-call.mp3",
+      "description": "Three short, snorting grunts, like a goat huffing before a head-butt.",
+      "credit": "dinoverse-pachycephalosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/pachycephalosaurus-footsteps.mp3",
+      "description": "Quick, light steps on two feet.",
+      "credit": "dinoverse-pachycephalosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/pachycephalosaurus.webp"
+}

@@ -1,0 +1,125 @@
+.howTo {
+  margin-bottom: var(--gap-section);
+  padding: var(--inset-panel);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.howTo ol {
+  padding-left: var(--space-5);
+}
+
+.howTo li + li {
+  margin-top: var(--gap-inline);
+}
+
+.howTo > :last-child {
+  margin-bottom: 0;
+}
+
+.note {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-controls);
+  font-weight: var(--font-weight-bold);
+}
+
+.filter select {
+  padding: 0 var(--space-3);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.count {
+  margin: var(--gap-inline) 0 var(--gap-block);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.list {
+  display: grid;
+  gap: var(--gap-grid);
+  margin: 0 0 var(--gap-section);
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: grid;
+  gap: var(--gap-controls);
+  padding: var(--inset-card);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.card > * {
+  margin: 0;
+}
+
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--gap-inline) var(--gap-controls);
+  font-size: var(--font-size-md);
+}
+
+/* The id follows the name at a fixed gap rather than being pushed to the far edge. */
+.id {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+}
+
+.variants {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--gap-controls) var(--gap-block);
+}
+
+.variant h4 {
+  margin: 0 0 var(--gap-pair);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.text {
+  margin-bottom: var(--gap-inline);
+  font-weight: var(--font-weight-bold);
+}
+
+.options {
+  margin: 0;
+  padding-left: var(--space-5);
+}
+
+/* The right answer: a tick in place of the bullet, in the success colour. */
+.options li[data-answer='true'] {
+  list-style: none;
+}
+
+.tick {
+  margin: 0 var(--gap-inline) 0 calc(-1 * var(--icon-sm) - var(--gap-inline));
+  color: var(--color-success);
+  vertical-align: -0.15em;
+}
+
+.hint,
+.picture {
+  margin: 0;
+}

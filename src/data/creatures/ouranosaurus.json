@@ -1,0 +1,123 @@
+{
+  "id": "ouranosaurus",
+  "name": "Ouranosaurus",
+  "pronunciation": {
+    "text": "oo-RAH-noh-SOR-us",
+    "audio": "audio/names/ouranosaurus.mp3"
+  },
+  "meaning": "Brave monitor lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 115,
+    "to": 112
+  },
+  "regions": ["Africa"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 7,
+    "heightM": 3.2,
+    "weightKg": 2200
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Ouranosaurus had a tall sail or hump along its back.",
+      "It was a plant-eater about 7 m long.",
+      "It lived in what is now the Sahara Desert in Niger, when the land had rivers.",
+      "It had a wide, flat beak, a bit like a duck's."
+    ],
+    "expert": [
+      "Its sail was held up by tall neural spines (bony prongs on top of the backbone) up to 63 cm long. Some scientists think it was a fatty hump instead, like a bison's.",
+      "Bertozzo and colleagues think the sail was probably for display (showing off to its own kind).",
+      "It had two small rounded bumps on its snout, made by its nasal bones. No other ornithopod has them.",
+      "Philippe Taquet named it in 1976 from a nearly complete skeleton found in Niger."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative",
+    "posture": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/ouranosaurus.svg",
+    "alt": "A drawing of Ouranosaurus standing side-on on four legs, a large plant-eater with a long, flat head and wide beak, a tall sail running along its back and onto its tail, short arms and long back legs.",
+    "credit": "dinoverse-ouranosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/ouranosaurus.svg",
+    "alt": "A large footprint with three broad, blunt toes, and a small hoof-like hand print in front.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/ouranosaurus-life.glb",
+      "lod": "models/ouranosaurus-life-lod.glb",
+      "print": "models/print/ouranosaurus-life.stl",
+      "credit": "dinoverse-ouranosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "sail",
+      "label": "Sail",
+      "view": "life",
+      "position": [-0.03, 2.81, 0.09],
+      "fact": "Tall bony spines held up a sail along its back. It may have been for showing off."
+    },
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.16, 1.24, 3.17],
+      "fact": "Its wide, flat beak could crop lots of plants at once."
+    },
+    {
+      "id": "snout",
+      "label": "Nose bumps",
+      "view": "life",
+      "position": [0.01, 1.19, 3.48],
+      "fact": "Two small rounded bumps sat on top of its snout."
+    },
+    {
+      "id": "hand",
+      "label": "Thumb spike",
+      "view": "life",
+      "position": [-0.39, 0.09, 1.85],
+      "fact": "It had a small thumb spike, much smaller than Iguanodon's. Its middle fingers ended in little hooves."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.55, 1.25, -0.08],
+      "fact": "Its arms were about half as long as its legs, so it may have walked on two legs or on four."
+    }
+  ],
+  "quiz": ["q-ouranosaurus-001", "q-ouranosaurus-002", "q-ouranosaurus-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/ouranosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/ouranosaurus.json), a simplified reconstruction. 7 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/ouranosaurus-call.mp3",
+      "description": "Low, mooing honks, like a cow and a goose together.",
+      "credit": "dinoverse-ouranosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/ouranosaurus-footsteps.mp3",
+      "description": "Heavy, steady steps on four legs.",
+      "credit": "dinoverse-ouranosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/ouranosaurus.webp"
+}

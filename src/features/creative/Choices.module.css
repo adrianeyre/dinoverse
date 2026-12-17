@@ -1,0 +1,133 @@
+/* Pickers for Design a Dinosaur and Paint: a legend over a row of chips or picture tiles. */
+.group {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.group legend {
+  margin-bottom: var(--gap-controls);
+  padding: 0;
+  font-family: var(--font-display);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-heavy);
+  line-height: var(--line-height-heading);
+}
+
+/* Chips in a row sit 8px apart; picture tiles are a toolbar of their own, 12px apart. */
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-inline);
+}
+
+/*
+ * Picture tiles: one column per option (set as --count), so every row ends full. On a phone
+ * they are two to a row.
+ */
+.options.tiles {
+  display: grid;
+  grid-template-columns: repeat(var(--count, 4), minmax(0, 1fr));
+  gap: var(--gap-controls);
+}
+
+@media (max-width: 30rem) {
+  .options.tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Three options: the third spans the row, so no row ends with a gap. */
+  .options.tiles[data-count='3'] > :last-child {
+    grid-column: 1 / -1;
+  }
+
+  /* The wide tile lies on its side: the picture at a column's size, its words beside it. */
+  .options.tiles[data-count='3'] > :last-child {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  .options.tiles[data-count='3'] > :last-child > :first-child {
+    flex: 0 0 calc(50% - var(--space-2) - var(--gap-controls) / 2);
+  }
+
+  .options.tiles[data-count='3'] > :last-child .text {
+    flex: 1;
+    padding: 0;
+  }
+}
+
+.colour {
+  gap: var(--gap-inline);
+  min-height: var(--tap-target);
+  padding-inline: var(--space-4);
+  font-size: var(--font-size-sm);
+}
+
+/* The chosen option: a solid ring and a tick, so it does not rely on colour. */
+.colour[aria-pressed='true'],
+.choice[aria-pressed='true'] {
+  border-color: var(--color-primary);
+  background: var(--color-surface-alt);
+  box-shadow: var(--ring-selected);
+}
+
+.colour[aria-pressed='true']::after,
+.choice[aria-pressed='true'] .name::after {
+  content: ' ✓';
+}
+
+.swatch {
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 2px solid var(--color-text);
+  border-radius: 50%;
+}
+
+/* A picture tile: the part in a tinted art panel, then its name over its meta as one item. */
+.choice {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: var(--space-2);
+  width: 100%;
+  min-height: var(--tap-target);
+  padding: var(--space-2);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.art,
+.choice > :first-child {
+  display: block;
+  overflow: hidden;
+  /* Concentric with the tile: its radius minus the 8px inset. */
+  border-radius: calc(var(--radius-md) - var(--space-2));
+}
+
+.art {
+  background: linear-gradient(160deg, var(--color-viewer-top), var(--color-viewer-bottom));
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-pair);
+  padding: 0 0 var(--space-1);
+  line-height: 1.25;
+  hyphens: auto;
+}
+
+.name {
+  font-size: var(--font-size-sm);
+}
+
+.choice small {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.3;
+}
