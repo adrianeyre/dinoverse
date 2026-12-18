@@ -1,0 +1,229 @@
+/* The size pages: title, choices, the result, the scene, then the way on, a block apart. */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-block);
+}
+
+.page > h1 {
+  margin: 0;
+}
+
+.stage {
+  position: relative;
+  height: clamp(18rem, 55vh, 34rem);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--color-viewer-top), var(--color-viewer-bottom));
+}
+
+.canvas {
+  touch-action: none;
+}
+
+.loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-weight: var(--font-weight-bold);
+}
+
+.flat {
+  width: 100%;
+  max-height: 24rem;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-alt);
+  color: var(--color-text);
+}
+
+.flatCreature {
+  fill: var(--color-primary);
+}
+
+.flatReference {
+  fill: var(--color-accent);
+}
+
+.flat text {
+  fill: var(--color-text);
+}
+
+/*
+ * The choices: one panel, one row per question (legend, then its chips), as on Browse.
+ */
+.filters {
+  display: flex;
+  flex-direction: column;
+}
+
+.group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--gap-inline) var(--gap-controls);
+  min-width: 0;
+  margin: 0;
+  padding: var(--gap-controls) 0;
+  border: 0;
+  border-top: 2px solid var(--color-border-subtle);
+}
+
+.group:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.group:last-child {
+  padding-bottom: 0;
+}
+
+/* Floated, the legend is laid out as an ordinary item in the row, not drawn on the border. */
+.group legend {
+  float: left;
+  flex: 0 0 9rem;
+  padding: 0;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-heavy);
+  /* As tall as a chip, so it lines up with the first row of chips however many rows there are. */
+  line-height: var(--tap-target);
+}
+
+.chips {
+  display: flex;
+  flex: 1 1 0;
+  flex-wrap: wrap;
+  gap: var(--gap-inline);
+  min-width: min(100%, 16rem);
+}
+
+@media (max-width: 40rem) {
+  .group legend {
+    flex-basis: 100%;
+    line-height: 1.35;
+  }
+}
+
+/* A chip: a pill at the dense-control size, filled while it is chosen. */
+.choice {
+  padding-inline: var(--space-4);
+  font-size: var(--font-size-sm);
+  white-space: nowrap;
+}
+
+.choice[aria-pressed='false'] {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.choice[aria-pressed='false']:hover {
+  background: var(--color-surface-alt);
+}
+
+/* The answer: the sentence with the button that reads it, then the cars line, as one item. */
+.result {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-areas:
+    'sentence read'
+    'cars cars';
+  justify-content: start;
+  align-items: center;
+  gap: var(--gap-pair) var(--gap-controls);
+}
+
+.result p {
+  margin: 0;
+}
+
+.readSize {
+  grid-area: read;
+}
+
+.sentence {
+  grid-area: sentence;
+  font-family: var(--font-display);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-heavy);
+  line-height: var(--line-height-heading);
+}
+
+.cars {
+  grid-area: cars;
+  display: flex;
+  align-items: center;
+  gap: var(--gap-inline);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+}
+
+.cars svg {
+  flex: none;
+  color: var(--color-primary);
+}
+
+/* The habitat switch, the scene and its caption belong together. */
+.scene {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-controls);
+}
+
+.caption {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-inline);
+}
+
+.measures {
+  max-width: var(--measure);
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.45;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 2px solid var(--color-border-subtle);
+  text-align: left;
+}
+
+.table thead th {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* On a phone the four columns fit at 320px: smaller text, tighter cells. */
+@media (max-width: 40rem) {
+  .table {
+    font-size: var(--font-size-sm);
+  }
+
+  .table th,
+  .table td {
+    padding-inline: var(--space-1);
+  }
+}
+
+/* What the habitat photo shows, and who took it. */
+.habitat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-pair);
+  padding: var(--inset-tile) var(--inset-card);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+}
+
+.habitat p {
+  margin: 0;
+}

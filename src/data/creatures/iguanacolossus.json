@@ -1,0 +1,122 @@
+{
+  "id": "iguanacolossus",
+  "name": "Iguanacolossus",
+  "pronunciation": {
+    "text": "ig-WAH-noh-koh-LOSS-us",
+    "audio": "audio/names/iguanacolossus.mp3"
+  },
+  "meaning": "Iguana colossus",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 139,
+    "to": 130
+  },
+  "regions": ["North America"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 9,
+    "heightM": 3,
+    "weightKg": 5000
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Iguanacolossus was a big plant-eater from Utah, USA, about 9 m long.",
+      "Its name means \"mighty iguana colossus\": its teeth looked like an iguana's, and it was huge.",
+      "It was a relative of Iguanodon, and about the same size.",
+      "All its main bones came from just one animal."
+    ],
+    "expert": [
+      "It was a large, heavy-bodied iguanodontian with sturdy legs, weighing about 5 tonnes.",
+      "The front of its hip bone ends in a flat \"boot\" shape, one of the features that mark it out.",
+      "It was named in 2010 in the same study as a smaller relative, Hippodraco, from slightly younger rocks.",
+      "Before these two finds, North America's early iguanodonts were known mostly from Tenontosaurus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/iguanacolossus.svg",
+    "alt": "A drawing of Iguanacolossus standing side-on on four legs, a big, heavy plant-eater with a long head, a bulky body, sturdy legs and a thick tail.",
+    "credit": "dinoverse-iguanacolossus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/iguanacolossus.svg",
+    "alt": "A large footprint with three broad, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/iguanacolossus-life.glb",
+      "lod": "models/iguanacolossus-life-lod.glb",
+      "print": "models/print/iguanacolossus-life.stl",
+      "credit": "dinoverse-iguanacolossus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.18, 1.78, 4.09],
+      "fact": "Its teeth looked like an iguana's teeth, which gave it its name."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 2.54, 3.78],
+      "fact": "Only a few pieces of its skull have been found."
+    },
+    {
+      "id": "body",
+      "label": "Body",
+      "view": "life",
+      "position": [-0.02, 3, 0.78],
+      "fact": "It was large and heavy-bodied, weighing about 5 tonnes."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.75, 2.71, -0.26],
+      "fact": "The front of its hip bone ended in a flat, boot-like shape."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.84, 1.67, -0.11],
+      "fact": "Its legs were sturdy: one lower-leg bone is 63 cm long."
+    }
+  ],
+  "quiz": ["q-iguanacolossus-001", "q-iguanacolossus-002", "q-iguanacolossus-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/iguanacolossus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/iguanacolossus.json), a simplified reconstruction. 9 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/iguanacolossus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/iguanacolossus-call.mp3",
+      "description": "Deep honks and grunts.",
+      "credit": "dinoverse-iguanacolossus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/iguanacolossus-footsteps.mp3",
+      "description": "Heavy, steady thuds.",
+      "credit": "dinoverse-iguanacolossus-sounds"
+    }
+  }
+}

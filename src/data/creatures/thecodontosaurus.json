@@ -1,0 +1,122 @@
+{
+  "id": "thecodontosaurus",
+  "name": "Thecodontosaurus",
+  "pronunciation": {
+    "text": "THEE-koh-DON-toh-SOR-us",
+    "audio": "audio/names/thecodontosaurus.mp3"
+  },
+  "meaning": "Socket-toothed lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 230,
+    "to": 225
+  },
+  "regions": ["Europe"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 1.5,
+    "heightM": 0.7,
+    "weightKg": 15
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Thecodontosaurus is known as the Bristol Dinosaur, because it was found in Bristol, England.",
+      "It was a small plant-eater, about as long as a grown-up is tall.",
+      "It lived on tropical islands where Bristol is today.",
+      "It walked on two legs and had big eyes."
+    ],
+    "expert": [
+      "Its name means \"socket-toothed lizard\", because the roots of its teeth sat in separate sockets in the jaw, as ours do.",
+      "Named in 1836, it was one of the first dinosaurs ever named, before the word \"dinosaur\" even existed.",
+      "The original jaw used to name it was destroyed when Bristol was bombed in 1940, but most of its bones were saved.",
+      "Its fossils come from fissure fills (old cave cracks in limestone filled with sediment), and its small size may be insular dwarfism (animals shrinking on islands)."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/thecodontosaurus.svg",
+    "alt": "A drawing of Thecodontosaurus standing side-on on two legs, a small dinosaur with a fairly large head and big eyes, a short neck, short arms and a very long tail.",
+    "credit": "dinoverse-thecodontosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/thecodontosaurus.svg",
+    "alt": "A small footprint with four slim toes, the inner one shortest.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/thecodontosaurus-life.glb",
+      "lod": "models/thecodontosaurus-life-lod.glb",
+      "print": "models/print/thecodontosaurus-life.stl",
+      "credit": "dinoverse-thecodontosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.03, 0.58, 0.69],
+      "fact": "Its leaf-shaped teeth sat in sockets in the jaw, which gave it its name."
+    },
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.04, 0.65, 0.61],
+      "fact": "It had big eyes in a fairly large head."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.08, 0.27, 0.49],
+      "fact": "Its long, narrow hands had five fingers with claws."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.1, 0.35, 0.1],
+      "fact": "It walked on its two back legs. Its arms were much shorter."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.05, 0.44, -0.32],
+      "fact": "Its tail was longer than its head, neck and body put together!"
+    }
+  ],
+  "quiz": ["q-thecodontosaurus-001", "q-thecodontosaurus-002", "q-thecodontosaurus-003"],
+  "tags": ["sauropodomorph", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/thecodontosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/thecodontosaurus.json), a simplified reconstruction. 1.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/thecodontosaurus-call.mp3",
+      "description": "Gentle chirps and soft clucks.",
+      "credit": "dinoverse-thecodontosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/thecodontosaurus-footsteps.mp3",
+      "description": "Light, quick steps on two small feet.",
+      "credit": "dinoverse-thecodontosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/thecodontosaurus.webp"
+}

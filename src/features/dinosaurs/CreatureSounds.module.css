@@ -1,0 +1,41 @@
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--gap-grid);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* A text card: title, its button, what it sounds like, then the Honesty label. */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--gap-controls);
+  padding: var(--inset-card);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.name {
+  margin: 0;
+  font-size: var(--font-size-lg);
+}
+
+.description {
+  margin: 0;
+}
+
+/* At the card's foot, so the labels in a row of cards line up rather than leave a band below. */
+.label {
+  width: 100%;
+  margin: auto 0 0;
+  padding: var(--space-2) var(--space-3);
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  line-height: 1.4;
+}

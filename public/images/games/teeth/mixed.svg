@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" role="img" aria-label="Some pointed teeth at the front and some flat, bumpy teeth at the back">
+  <rect width="200" height="120" fill="#f6ecd6" rx="12"/>
+  <path fill="#d98c7c" stroke="#6b4f2e" stroke-width="2" d="M8 8 H192 V30 Q100 40 8 30 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M17 32 L24 79 Q26 82 28 79 L35 32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M41 32 L48 71 Q50 74 52 71 L59 32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M70 32 V64 Q76 72 82 64 Q88 72 94 64 V32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M100 32 V64 Q106 72 112 64 Q118 72 124 64 V32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M130 32 V64 Q136 72 142 64 Q148 72 154 64 V32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M160 32 V64 Q166 72 172 64 Q178 72 184 64 V32 Z"/>
+</svg>

@@ -1,0 +1,61 @@
+{
+  "id": "sinornithosaurus",
+  "name": "Sinornithosaurus",
+  "length": 1.2,
+  "plan": "biped",
+  "foot": "bird",
+  "call": "chirp",
+  "body": {
+    "bulk": 0.75,
+    "hip": 2.7,
+    "torso": 1.7,
+    "neck": 1.3,
+    "neck_angle": 45,
+    "neck_r": 0.27,
+    "head": 1.1,
+    "head_h": 0.42,
+    "head_w": 0.3,
+    "snout": 0.32,
+    "tail": 5.2,
+    "tail_r": 0.36,
+    "arm": 1.5,
+    "arm_r": 0.1,
+    "fingers": 3,
+    "finger_len": 1.4,
+    "hallux": true,
+    "thigh_r": 0.38
+  },
+  "extras": [
+    {
+      "kind": "wings",
+      "w": 0.7,
+      "len": 0.9
+    },
+    {
+      "kind": "tail_fan",
+      "t0": 0.6,
+      "w": 0.35,
+      "extra": 0.3
+    },
+    {
+      "kind": "fuzz",
+      "z0": -1.0,
+      "z1": 2.6,
+      "n": 14,
+      "h": 0.22,
+      "r": 0.08
+    }
+  ],
+  "colours": {
+    "back": "#6a3b26",
+    "side": "#a0603a",
+    "belly": "#e2c49c",
+    "mottle": 0.28,
+    "feather": "#7a4630",
+    "featherBands": {
+      "colour": "#3a2418",
+      "period": 0.4,
+      "width": 0.3
+    }
+  }
+}

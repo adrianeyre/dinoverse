@@ -1,0 +1,143 @@
+{
+  "id": "regaliceratops",
+  "name": "Regaliceratops",
+  "pronunciation": {
+    "text": "re-GAL-ee-SERR-a-tops",
+    "audio": "audio/names/regaliceratops.mp3"
+  },
+  "meaning": "Royal horned face",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 68.5,
+    "to": 67.5
+  },
+  "regions": ["North America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 5,
+    "heightM": 2,
+    "weightKg": 2000
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 2,
+    "armour": 3
+  },
+  "facts": {
+    "easy": [
+      "Regaliceratops had a frill ringed with big, pointed plates, like a crown.",
+      "It had one big horn on its nose and two tiny horns above its eyes.",
+      "Scientists nicknamed it 'Hellboy', after a comic-book hero with short horns.",
+      "It was a plant-eating cousin of Triceratops."
+    ],
+    "expert": [
+      "Its name means 'royal horned face'. 'Royal' is for its crown-like frill and for the Royal Tyrrell Museum in Canada, which dug it up.",
+      "Geologist Peter Hews spotted its skull sticking out of a cliff by the Oldman River in Alberta, Canada, in 2005. Its species name, peterhewsi, honours him.",
+      "It is a chasmosaurine, in the same group as Triceratops, but its big nose horn and frill plates look like those of a different group, the centrosaurines. Scientists call this convergent evolution (two groups evolving the same features separately).",
+      "Only one skull has been found. Getting it out of the very hard rock was so difficult that the team nicknamed it Hellboy."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/regaliceratops.svg",
+    "alt": "A drawing of Regaliceratops standing side-on on four legs, with a big nose horn, two tiny horns above its eyes and a frill edged with large pointed plates like a crown.",
+    "credit": "dinoverse-regaliceratops-image"
+  },
+  "footprint": {
+    "file": "images/footprints/regaliceratops.svg",
+    "alt": "A rounded footprint with four short, blunt toes in a fan and a broad heel.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/regaliceratops-life.glb",
+      "lod": "models/regaliceratops-life-lod.glb",
+      "print": "models/print/regaliceratops-life.stl",
+      "credit": "freddyfoxfreddy-regaliceratops"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "frill",
+      "label": "Crown frill",
+      "view": "life",
+      "position": [0.17, 2.23, 0.99],
+      "fact": "Big, five-sided plates ran round the edge of its frill, like the points of a crown. That is why its name means 'royal horned face'."
+    },
+    {
+      "id": "nose-horn",
+      "label": "Nose horn",
+      "view": "life",
+      "position": [0, 1.62, 2.38],
+      "fact": "Its nose horn was the biggest horn on its head. Scientists think it was about 24 to 28 centimetres tall when complete."
+    },
+    {
+      "id": "brow-horns",
+      "label": "Brow horns",
+      "view": "life",
+      "position": [-0.14, 1.67, 2.01],
+      "fact": "The two horns above its eyes were tiny, a bit like the stubby horns of the comic-book hero Hellboy."
+    },
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [0, 0.92, 2.56],
+      "fact": "Like its relative Triceratops, it probably snipped tough plants with a sharp, toothless beak. Its lower jaw has not been found."
+    },
+    {
+      "id": "skull",
+      "label": "Skull",
+      "view": "life",
+      "position": [0.34, 1.22, 1.8],
+      "fact": "Only one skull is known. It was found sticking out of a cliff by the Oldman River in Alberta, Canada, in 2005."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.52, 0.64, 0.52],
+      "fact": "No body bones have been found, so its four sturdy legs and body are modelled on relatives such as Triceratops."
+    },
+    {
+      "id": "size",
+      "label": "Size",
+      "view": "life",
+      "position": [0.08, 1.96, 0.02],
+      "fact": "From its skull, scientists estimate it was about 5 metres long and weighed about 2 tonnes: as heavy as a big car."
+    },
+    {
+      "id": "skin",
+      "label": "Skin",
+      "view": "life",
+      "position": [0.65, 1.15, -0.43],
+      "fact": "No one knows what colour Regaliceratops was. The dark grey skin on this model is the artist's guess."
+    }
+  ],
+  "quiz": ["q-regali-001", "q-regali-002", "q-regali-003"],
+  "tags": ["ceratopsian"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/regaliceratops-life-ar.glb"
+    },
+    "notes": "Life: Julian Johnson-Mortimer's (FreddyFoxFreddy) Regaliceratops (CC BY 4.0), welded and decimated. 5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/regaliceratops-call.mp3",
+      "description": "Two deep, snorting bellows, like a big rhino huffing.",
+      "credit": "dinoverse-regaliceratops-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/regaliceratops-footsteps.mp3",
+      "description": "Heavy, plodding steps on four sturdy legs.",
+      "credit": "dinoverse-regaliceratops-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/regaliceratops.webp"
+}

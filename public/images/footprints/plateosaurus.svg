@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A large footprint with four long toes pointing forwards, each with a claw.">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="160" rx="38" ry="32"/>
+    <path d="M108.7 143.2 Q93.3 123.5 78.7 113.8 L62.1 101.5 L70.0 120.6 Q75.9 137.1 91.3 156.8 Z"/>
+    <path d="M111.1 147.4 Q101.9 107.8 90.3 82.7 L80.2 64.0 L79.2 85.3 Q79.8 112.9 88.9 152.6 Z"/>
+    <path d="M110.6 152.2 Q119.6 109.9 120.3 80.6 L119.0 60.4 L109.7 78.3 Q98.4 105.4 89.4 147.8 Z"/>
+    <path d="M108.6 156.3 Q127.5 130.2 135.8 109.8 L142.8 91.1 L127.2 103.5 Q110.3 117.7 91.4 143.7 Z"/>
+  </g>
+</svg>

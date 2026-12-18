@@ -1,0 +1,197 @@
+/*
+ * Settings, Progress and the Question bank's grown-up panels. Every group is a panel (DESIGN.md,
+ * Panels and fieldsets): an even inset, a title inside it, and one gap between its rows.
+ */
+.group {
+  /* Radios and switches are drawn at 28px inside a 48px target (--tap-target). */
+  --control-size: 28px;
+  --control-margin: calc((var(--tap-target) - var(--control-size)) / 2);
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-controls);
+  min-width: 0;
+  margin: 0 0 var(--gap-block);
+  padding: var(--inset-panel);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+/* The legend is the panel's title, inside the panel rather than cut into its border. */
+.group legend,
+.title {
+  float: left;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-display);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-heavy);
+  line-height: var(--line-height-heading);
+}
+
+/* A panel's title and its first line of explanation are one item. */
+.group legend + .hint,
+.title + .hint {
+  margin-top: calc(var(--gap-pair) - var(--gap-controls));
+}
+
+/* The panel's gap owns the spacing between its rows, including cards from other features. */
+.group > *,
+.group p {
+  margin-block: 0;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-inline);
+}
+
+/* The control's drawn edge lines up with the text above it; its target reaches into the inset. */
+.row,
+.radio {
+  margin-inline-start: calc(-1 * var(--control-margin));
+}
+
+.switch,
+.radio input {
+  width: var(--control-size);
+  height: var(--control-size);
+  min-height: var(--control-size);
+  margin: var(--control-margin);
+  accent-color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-pair);
+  min-height: var(--tap-target);
+  justify-content: center;
+  font-weight: var(--font-weight-bold);
+  line-height: 1.35;
+}
+
+.hint {
+  color: var(--color-text-muted);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-sm);
+  line-height: 1.5;
+}
+
+.radio {
+  display: flex;
+  align-items: center;
+  min-height: var(--tap-target);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.35;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-inline);
+}
+
+.text {
+  max-width: 24rem;
+  padding: 0 var(--space-3);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.inline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-controls);
+}
+
+/* A status line with its one action: the line, then the button below it. */
+.status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--gap-inline);
+}
+
+/* Visually hidden but still focusable; the label is the visible button (R5). */
+.fileInput {
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  position: absolute;
+  width: 1px;
+}
+
+.fileInput:focus-visible + * {
+  outline: var(--focus-ring-width) solid currentColor;
+}
+
+.confirm {
+  display: grid;
+  gap: var(--gap-inline);
+}
+
+/*
+ * A set of radios: its label on its own line, then the options in even columns, so the six voices
+ * end in full rows (three and three) and the speed options line up under them.
+ */
+.choices {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: var(--gap-controls);
+}
+
+.choices > .label {
+  grid-column: 1 / -1;
+  min-height: 0;
+  margin-bottom: var(--gap-pair);
+}
+
+@media (min-width: 36rem) {
+  .choices {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 56rem) {
+  .choices {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* The links to the other grown-up pages, then the lock, which ends the page. */
+.more {
+  margin-bottom: var(--gap-block);
+}
+
+.lock {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-controls);
+}
+
+.lock > p {
+  margin: 0;
+}
+
+/* The Import label is drawn as a button, so it lays out its icon like one. */
+.fileButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* The status line is small print; its button is a full-size button like every other. */
+.status > button {
+  font-size: var(--font-size-md);
+}

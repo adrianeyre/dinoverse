@@ -1,0 +1,22 @@
+.lead {
+  max-width: var(--measure);
+}
+
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-inline);
+  max-width: var(--measure);
+  margin: var(--gap-block) 0 0;
+}
+
+/* Sits on the first line of the sentence. */
+.noteIcon {
+  flex: none;
+  margin-top: 0.3em;
+  color: var(--color-primary);
+}
+
+.more {
+  margin: var(--gap-section) 0 0;
+}

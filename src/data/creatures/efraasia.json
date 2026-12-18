@@ -1,0 +1,122 @@
+{
+  "id": "efraasia",
+  "name": "Efraasia",
+  "pronunciation": {
+    "text": "eh-FRAHS-ee-ah",
+    "audio": "audio/names/efraasia.mp3"
+  },
+  "meaning": "Named after Eberhard Fraas, who collected it",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 211,
+    "to": 209
+  },
+  "regions": ["Europe"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 6.5,
+    "heightM": 3,
+    "weightKg": 600
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Efraasia was a long-necked plant-eater from Germany, about 6.5 m long.",
+      "Scientists once thought it was small, because the best fossils were youngsters.",
+      "It had long fingers for grabbing plants.",
+      "It is named after Eberhard Fraas, who collected its bones over 100 years ago."
+    ],
+    "expert": [
+      "It was a lightly built early sauropodomorph (relative of the giant long-necked dinosaurs), more advanced than Thecodontosaurus but less than Plateosaurus.",
+      "Its bones were given many different names over the years, including Teratosaurus minor, until Adam Yates showed in 2003 that they were one animal: Efraasia minor.",
+      "Von Huene first thought it was a carnosaur (a big meat-eater), but later studies showed it was a plant-eater.",
+      "Its hands had long fingers and mobile thumbs for grasping food; it may sometimes have walked on all fours, though some scientists think it walked only on two legs."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/efraasia.svg",
+    "alt": "A drawing of Efraasia standing side-on on two legs, a slim plant-eater with a small pointed head, a thin neck, arms with long-fingered hands and a long tail.",
+    "credit": "dinoverse-efraasia-image"
+  },
+  "footprint": {
+    "file": "images/footprints/efraasia.svg",
+    "alt": "A long footprint with four slender toes, the first toe only a little shorter than the others.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/efraasia-life.glb",
+      "lod": "models/efraasia-life-lod.glb",
+      "print": "models/print/efraasia-life.stl",
+      "credit": "dinoverse-efraasia-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 2.98, 2.89],
+      "fact": "Its small head was pointed and triangular."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.17, 2.37, 2.05],
+      "fact": "Its neck was thin and fairly long, good for reaching plants."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.32, 1.07, 1.74],
+      "fact": "Long fingers and bendy thumbs helped it grab plants."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.41, 1.4, 0.17],
+      "fact": "It mostly walked on two legs, but may sometimes have dropped onto all fours."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.18, 1.76, -1.52],
+      "fact": "Its long tail balanced its neck and body."
+    }
+  ],
+  "quiz": ["q-efraasia-001", "q-efraasia-002", "q-efraasia-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/efraasia-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/efraasia.json), a simplified reconstruction. 6.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/efraasia-call.mp3",
+      "description": "Low, breathy honks.",
+      "credit": "dinoverse-efraasia-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/efraasia-footsteps.mp3",
+      "description": "Steady, soft thumps on two feet.",
+      "credit": "dinoverse-efraasia-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/efraasia.webp"
+}

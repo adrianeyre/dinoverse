@@ -1,0 +1,129 @@
+{
+  "id": "scelidosaurus",
+  "name": "Scelidosaurus",
+  "pronunciation": {
+    "text": "skel-EYE-doh-SOR-us",
+    "audio": "audio/names/scelidosaurus.mp3"
+  },
+  "meaning": "Limb lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 194,
+    "to": 190
+  },
+  "regions": ["Europe"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 4,
+    "heightM": 1.2,
+    "weightKg": 270
+  },
+  "stats": {
+    "speedKph": 8,
+    "biteForce": 1,
+    "armour": 3
+  },
+  "facts": {
+    "easy": [
+      "Scelidosaurus was the first nearly complete dinosaur skeleton ever found.",
+      "It was found on the beach cliffs at Charmouth in Dorset, England.",
+      "Rows of bony studs and spikes covered its back, sides and tail.",
+      "It was a plant-eater about 4 m long that walked on four legs."
+    ],
+    "expert": [
+      "It is an early ancestor of the ankylosaurs (the heavily armoured \"tank\" dinosaurs), according to David Norman's 2020 studies.",
+      "Its osteoderms (bony plates in the skin) were oval and keeled (with a ridge), arranged in rows, with tiny bony granules in between.",
+      "Fossil skin shows rounded scales that did not overlap, a bit like a Gila monster lizard's skin.",
+      "Its bones are found in sea rocks; scientists think floods washed some animals out to sea, where they drowned and were buried."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/scelidosaurus.svg",
+    "alt": "A drawing of Scelidosaurus standing side-on on four legs, a low armoured plant-eater with a small head, rows of bony studs along its back and sides, back legs longer than its front legs, and a long tail.",
+    "credit": "dinoverse-scelidosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/scelidosaurus.svg",
+    "alt": "A broad footprint with four short, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/scelidosaurus-life.glb",
+      "lod": "models/scelidosaurus-life-lod.glb",
+      "print": "models/print/scelidosaurus-life.stl",
+      "credit": "dinoverse-scelidosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "armour",
+      "label": "Armour",
+      "view": "life",
+      "position": [-0.1, 1.07, -0.24],
+      "fact": "Rows of bony, ridged studs ran along its back and sides."
+    },
+    {
+      "id": "head",
+      "label": "Head horns",
+      "view": "life",
+      "position": [0, 0.83, 1.79],
+      "fact": "Small bony horns stuck out from the back of its skull. Nobody knew until 2020!"
+    },
+    {
+      "id": "neck",
+      "label": "Neck spikes",
+      "view": "life",
+      "position": [-0.19, 0.68, 1.51],
+      "fact": "A pair of three-pointed bony plates sat just behind its head."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.07, 0.62, 1.88],
+      "fact": "Its small, leaf-shaped teeth cropped low plants such as ferns."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.37, 0.61, 0.03],
+      "fact": "Its back legs were longer than its front legs. It walked on all fours."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.1, 0.8, -0.91],
+      "fact": "Four rows of bony studs ran along its long tail."
+    }
+  ],
+  "quiz": ["q-scelidosaurus-001", "q-scelidosaurus-002", "q-scelidosaurus-003"],
+  "tags": ["armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/scelidosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/scelidosaurus.json), a simplified reconstruction. 4 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/scelidosaurus-call.mp3",
+      "description": "Low, snorting grunts.",
+      "credit": "dinoverse-scelidosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/scelidosaurus-footsteps.mp3",
+      "description": "Slow, plodding steps on four short legs.",
+      "credit": "dinoverse-scelidosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/scelidosaurus.webp"
+}

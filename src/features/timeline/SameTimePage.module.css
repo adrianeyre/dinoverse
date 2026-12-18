@@ -1,0 +1,95 @@
+.page section {
+  margin-bottom: var(--gap-section);
+}
+
+/* The way back sits above the title, a clear step away from it. */
+.back {
+  gap: var(--gap-inline);
+  margin-bottom: var(--gap-inline);
+}
+
+.lead {
+  max-width: var(--measure);
+}
+
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-inline);
+  max-width: var(--measure);
+  margin: var(--gap-block) 0 0;
+  color: var(--color-text-muted);
+}
+
+/* Sits on the first line of the sentence. */
+.noteIcon {
+  flex: none;
+  margin-top: 0.3em;
+  color: var(--color-primary);
+}
+
+.facts {
+  display: grid;
+  gap: var(--gap-controls);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* A text card: the headline and its detail are one item; the read-aloud button keeps a fixed gap. */
+.fact {
+  display: flex;
+  gap: var(--gap-controls);
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: var(--inset-card);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 2px solid var(--color-accent);
+}
+
+.headline {
+  display: block;
+  margin-bottom: var(--gap-pair);
+  font-size: var(--font-size-md);
+  line-height: 1.35;
+}
+
+.others {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  gap: var(--gap-controls);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.other {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--gap-pair);
+  height: 100%;
+  min-height: var(--tap-target);
+  padding: var(--inset-tile);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 2px solid var(--color-border-subtle);
+  color: var(--color-text);
+  text-decoration: none;
+  line-height: 1.35;
+}
+
+.other:hover {
+  border-color: var(--color-primary);
+}
+
+.otherName {
+  font-weight: var(--font-weight-bold);
+}
+
+.otherWhen {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}

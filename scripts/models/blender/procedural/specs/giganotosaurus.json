@@ -1,0 +1,50 @@
+{
+  "id": "giganotosaurus",
+  "name": "Giganotosaurus",
+  "length": 12.5,
+  "plan": "biped",
+  "foot": "theropod",
+  "call": "rumble",
+  "body": {
+    "bulk": 1.12,
+    "hip": 2.6,
+    "head": 1.75,
+    "head_h": 0.66,
+    "head_w": 0.46,
+    "snout": 0.42,
+    "arm": 0.75,
+    "neck": 1.15,
+    "neck_angle": 32,
+    "neck_r": 0.38,
+    "tail": 5.0,
+    "tail_r": 0.55
+  },
+  "extras": [
+    {
+      "kind": "crest",
+      "outline": [
+        [0.4, 0.0],
+        [0.55, 0.12],
+        [0.85, 0.12],
+        [1.0, 0.0]
+      ],
+      "thick": 0.06,
+      "x": [0.1, -0.1]
+    }
+  ],
+  "colours": {
+    "back": "#7a6240",
+    "side": "#a88c5c",
+    "belly": "#e6d9b4",
+    "mottle": 0.28,
+    "accent": "#5d4a2e",
+    "bands": {
+      "colour": "#5d4a2e",
+      "period": 0.75,
+      "width": 0.25,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

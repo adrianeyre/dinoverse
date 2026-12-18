@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Tyrannosaurus rex, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="250" ry="14" fill="#d9c9a3"/>
+  <g fill="#4a5a26" stroke="#2f3a17" stroke-width="3" stroke-linejoin="round">
+    <!-- tail -->
+    <path d="M250 175 C190 170 120 175 40 200 C110 205 190 215 255 220 Z"/>
+    <!-- back leg -->
+    <path d="M285 200 C300 240 290 270 300 320 L335 322 C330 300 330 270 320 250 C335 230 330 205 320 195 Z"/>
+    <!-- body -->
+    <path d="M240 170 C270 135 360 130 420 150 C450 160 455 200 430 225 C390 255 300 250 255 225 C235 210 228 185 240 170 Z"/>
+    <!-- front leg -->
+    <path d="M350 225 C360 255 352 285 360 322 L392 322 C385 295 388 262 380 232 Z"/>
+    <!-- neck and head -->
+    <path d="M405 150 C430 120 455 100 490 95 C530 90 575 95 590 112 C600 125 595 140 580 146 L520 152 C510 165 485 175 455 185 Z"/>
+    <!-- lower jaw -->
+    <path d="M505 150 L582 148 C585 160 570 170 548 170 C530 170 515 164 505 150 Z"/>
+    <!-- arm -->
+    <path d="M440 190 C455 195 462 205 458 215 L450 214 C450 206 444 200 436 198 Z" stroke-width="2"/>
+  </g>
+  <!-- teeth -->
+  <g fill="#fff8e6">
+    <path d="M525 150 l4 8 l4 -8 z"/><path d="M540 149 l4 8 l4 -8 z"/><path d="M555 149 l4 8 l4 -8 z"/><path d="M570 148 l3 7 l3 -7 z"/>
+  </g>
+  <circle cx="545" cy="112" r="6" fill="#1b1b1b"/>
+  <circle cx="547" cy="110" r="2" fill="#ffffff"/>
+</svg>

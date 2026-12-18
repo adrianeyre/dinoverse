@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" role="img" aria-label="A row of thin, straight teeth like pencils, lined up like a comb">
+  <rect width="200" height="120" fill="#f6ecd6" rx="12"/>
+  <path fill="#d98c7c" stroke="#6b4f2e" stroke-width="2" d="M8 8 H192 V30 Q100 40 8 30 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M17 32 V84 Q22 92 27 84 V32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M34 32 V80 Q39 88 44 80 V32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M51 32 V76 Q56 84 61 76 V32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M68 32 V84 Q73 92 78 84 V32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M85 32 V80 Q90 88 95 80 V32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M102 32 V76 Q107 84 112 76 V32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M119 32 V84 Q124 92 129 84 V32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M136 32 V80 Q141 88 146 80 V32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M153 32 V76 Q158 84 163 76 V32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M170 32 V84 Q175 92 180 84 V32 Z"/>
+</svg>

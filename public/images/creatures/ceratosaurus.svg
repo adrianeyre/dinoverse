@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Ceratosaurus, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="250" ry="14" fill="#d9c9a3"/>
+  <g fill="#5f7a3e" stroke="#2f3f1e" stroke-width="3" stroke-linejoin="round">
+    <!-- deep tail -->
+    <path d="M250 160 C190 158 120 168 36 184 C110 196 186 214 254 222 Z"/>
+    <!-- far leg -->
+    <path d="M296 204 C308 240 300 274 314 320 L346 322 C340 298 340 268 330 248 C342 228 340 206 330 194 Z" fill="#4e6633"/>
+    <!-- body -->
+    <path d="M236 166 C264 132 354 128 414 144 C444 154 448 196 424 220 C386 246 298 244 252 222 C232 208 226 184 236 166 Z"/>
+    <!-- near leg -->
+    <path d="M330 216 C346 250 336 284 348 322 L380 322 C372 294 376 262 370 230 Z"/>
+    <!-- neck and head -->
+    <path d="M400 150 C422 124 446 108 478 102 C512 96 556 100 580 116 C588 124 586 136 574 140 L522 146 C508 160 482 172 450 184 Z"/>
+    <!-- lower jaw -->
+    <path d="M510 146 L576 140 C578 152 562 162 542 163 C526 164 514 158 510 146 Z"/>
+    <!-- short arm -->
+    <path d="M430 188 C446 192 456 202 456 214 L449 216 C447 206 440 200 428 198 Z" stroke-width="2"/>
+  </g>
+  <!-- pale belly -->
+  <path d="M262 222 C302 240 384 242 424 220 C410 236 330 248 262 222 Z" fill="#c9d1b0"/>
+  <!-- nose horn and brow ridge -->
+  <path d="M540 102 C548 84 560 82 566 104 Z" fill="#3e5226" stroke="#2f3f1e" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M500 104 C504 92 514 92 518 104 Z" fill="#3e5226" stroke="#2f3f1e" stroke-width="2" stroke-linejoin="round"/>
+  <!-- row of small bony plates -->
+  <g fill="#c48a3a" stroke="#2f3f1e" stroke-width="1.5">
+    <path d="M440 120 l5 -7 l5 7 z"/><path d="M412 136 l5 -7 l5 7 z"/><path d="M384 132 l5 -7 l5 7 z"/><path d="M356 130 l5 -7 l5 7 z"/><path d="M328 130 l5 -7 l5 7 z"/><path d="M300 134 l5 -7 l5 7 z"/><path d="M272 142 l5 -7 l5 7 z"/><path d="M226 158 l4 -6 l4 6 z"/><path d="M190 160 l4 -6 l4 6 z"/><path d="M154 164 l4 -6 l4 6 z"/><path d="M118 170 l4 -6 l4 6 z"/>
+  </g>
+  <!-- long blade teeth -->
+  <g fill="#fff8e6">
+    <path d="M524 145 l3 11 l3 -11 z"/><path d="M537 144 l3 11 l3 -11 z"/><path d="M550 143 l3 10 l3 -10 z"/><path d="M563 142 l3 8 l3 -8 z"/>
+  </g>
+  <circle cx="512" cy="114" r="5.5" fill="#1b1b1b"/>
+  <circle cx="514" cy="112" r="1.8" fill="#ffffff"/>
+</svg>

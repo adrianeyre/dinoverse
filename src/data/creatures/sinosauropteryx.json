@@ -1,0 +1,122 @@
+{
+  "id": "sinosauropteryx",
+  "name": "Sinosauropteryx",
+  "pronunciation": {
+    "text": "SY-noh-sor-OP-ter-iks",
+    "audio": "audio/names/sinosauropteryx.mp3"
+  },
+  "meaning": "Chinese lizard wing",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 125,
+    "to": 122
+  },
+  "regions": ["Asia"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 1,
+    "heightM": 0.4,
+    "weightKg": 1
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 0,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Sinosauropteryx was the first dinosaur found with feathers that was not a close cousin of birds.",
+      "It was covered in fuzzy, hair-like feathers.",
+      "Its tail had light and dark stripes, and it was darker on top than underneath.",
+      "It was only about 1 m long, and most of that was tail."
+    ],
+    "expert": [
+      "It was the first dinosaur whose colour pattern was worked out from melanosomes (tiny pigment parcels in its feathers). It was probably reddish-brown, with a striped tail.",
+      "It had countershading (dark back, pale belly) and a dark \"bandit mask\" around its eyes, like a raccoon. This may have helped it hide.",
+      "It had 64 tail vertebrae (tail bones), giving it the longest tail for its size of any known theropod.",
+      "One fossil has a lizard in its stomach, and another has two unlaid eggs inside it, so we know it was female."
+    ]
+  },
+  "confidence": {
+    "colour": "likely",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/sinosauropteryx.svg",
+    "alt": "A drawing of Sinosauropteryx standing side-on on two thin legs, a small fuzzy feathered dinosaur with a small head, short arms and a very long tail with stripes.",
+    "credit": "dinoverse-sinosauropteryx-image"
+  },
+  "footprint": {
+    "file": "images/footprints/sinosauropteryx.svg",
+    "alt": "A tiny, slim footprint with three thin toes, like a small bird's.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/sinosauropteryx-life.glb",
+      "lod": "models/sinosauropteryx-life-lod.glb",
+      "print": "models/print/sinosauropteryx-life.stl",
+      "credit": "dinoverse-sinosauropteryx-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "plates",
+      "label": "Fuzzy feathers",
+      "view": "life",
+      "position": [0, 0.32, -0.01],
+      "fact": "Soft, hair-like feathers about 3–4 cm long covered its back, neck and tail."
+    },
+    {
+      "id": "eye",
+      "label": "Bandit mask",
+      "view": "life",
+      "position": [-0.02, 0.4, 0.4],
+      "fact": "A dark stripe around its eyes looked like a raccoon's mask."
+    },
+    {
+      "id": "tail",
+      "label": "Striped tail",
+      "view": "life",
+      "position": [-0.02, 0.26, -0.18],
+      "fact": "Its very long tail had light and dark bands, like a red panda's tail."
+    },
+    {
+      "id": "hand",
+      "label": "Thumb claw",
+      "view": "life",
+      "position": [-0.03, 0.19, 0.29],
+      "fact": "Its short arms had a big, strong claw on the first finger."
+    },
+    {
+      "id": "belly",
+      "label": "Pale belly",
+      "view": "life",
+      "position": [-0.03, 0.23, 0.17],
+      "fact": "Its belly was paler than its back. This helped it blend in."
+    }
+  ],
+  "quiz": ["q-sinosauropteryx-001", "q-sinosauropteryx-002", "q-sinosauropteryx-003"],
+  "tags": ["theropod", "feathered"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/sinosauropteryx-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/sinosauropteryx.json), a simplified reconstruction. 1 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/sinosauropteryx-call.mp3",
+      "description": "High, squeaky chirps and little hisses.",
+      "credit": "dinoverse-sinosauropteryx-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/sinosauropteryx-footsteps.mp3",
+      "description": "Tiny, quick, pattering steps.",
+      "credit": "dinoverse-sinosauropteryx-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/sinosauropteryx.webp"
+}

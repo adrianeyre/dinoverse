@@ -1,0 +1,42 @@
+{
+  "id": "nqwebasaurus",
+  "name": "Nqwebasaurus",
+  "length": 1.0,
+  "plan": "biped",
+  "foot": "theropod",
+  "call": "chirp",
+  "body": {
+    "bulk": 0.72,
+    "hip": 2.8,
+    "head": 1.0,
+    "head_h": 0.36,
+    "head_w": 0.27,
+    "snout": 0.36,
+    "arm": 1.2,
+    "neck": 1.9,
+    "neck_angle": 45,
+    "neck_r": 0.23,
+    "tail": 5.6,
+    "tail_r": 0.38,
+    "thigh_r": 0.36
+  },
+  "extras": [
+    {
+      "kind": "fuzz",
+      "z0": -2.5,
+      "z1": 2.6,
+      "n": 16,
+      "h": 0.22,
+      "r": 0.06
+    }
+  ],
+  "colours": {
+    "back": "#7a6240",
+    "side": "#a88c5c",
+    "belly": "#e6d9b4",
+    "mottle": 0.28,
+    "feather": "#8a7050",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84
+  }
+}

@@ -1,0 +1,42 @@
+.game {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+/* A muddy path with the prints walking up it. */
+.trail {
+  position: relative;
+  width: min(100%, 22rem);
+  height: 20rem;
+  margin: 0 auto;
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(ellipse at 30% 20%, var(--color-surface-alt) 0 10%, transparent 30%),
+    radial-gradient(ellipse at 70% 75%, var(--color-surface-alt) 0 8%, transparent 28%),
+    var(--color-ground);
+  border: 2px solid var(--color-border-subtle);
+  overflow: hidden;
+}
+
+.print {
+  position: absolute;
+  width: 5rem;
+  height: auto;
+}
+
+.hint {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-controls);
+  margin: var(--gap-controls) 0 0;
+  padding: var(--inset-card);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+  font-size: var(--font-size-md);
+}
+
+.hintIcon {
+  flex: none;
+  margin-top: var(--space-1);
+  color: var(--color-primary);
+}

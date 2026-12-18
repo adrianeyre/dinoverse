@@ -1,0 +1,73 @@
+/*
+ * The valley behind the top of the page. It sits under the header (which is see-through over it)
+ * and fades into the parchment page, so content below never sits on the picture.
+ */
+.backdrop {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  /* While the picture loads, the sky's own colours. */
+  background: linear-gradient(180deg, var(--color-sky) 0%, var(--color-bg) 100%);
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Home: the hero. Tall, clear, and fading into the page only at its very foot. */
+.backdrop[data-variant='hero'] {
+  height: clamp(36rem, 88vh, 54rem);
+  mask-image: linear-gradient(180deg, #000 78%, transparent 100%);
+}
+
+.backdrop[data-variant='hero'] .image {
+  /* Keep the lake, the sauropods and the volcano in frame as the page gets narrower. */
+  object-position: 62% 58%;
+}
+
+/*
+ * Other pages: a short band of sky and mountains behind the title, washed with the page colour so
+ * every line of text over it keeps its contrast.
+ */
+.backdrop[data-variant='band'] {
+  height: 22rem;
+  mask-image: linear-gradient(180deg, #000 30%, transparent 100%);
+}
+
+.backdrop[data-variant='band'] .image {
+  object-position: 62% 30%;
+  opacity: 0.55;
+}
+
+.backdrop[data-variant='band']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--color-bg) 20%, transparent) 0%,
+    var(--color-bg) 100%
+  );
+}
+
+/* High contrast, Windows Contrast Themes and paper: no picture behind the text. */
+:global(:root[data-contrast='high']) .backdrop {
+  display: none;
+}
+
+@media (forced-colors: active) {
+  .backdrop {
+    display: none;
+  }
+}
+
+@media print {
+  .backdrop {
+    display: none;
+  }
+}

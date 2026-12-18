@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A tiny, bird-like footprint with three thin forward toes and one small back toe.">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="168" rx="15" ry="13"/>
+    <path d="M105.9 164.3 Q85.5 131.3 68.9 111.2 L59.3 102.3 L63.0 114.8 Q73.6 138.7 94.1 171.7 Z"/>
+    <path d="M107.0 168.0 Q107.0 120.6 103.5 89.1 L100.0 76.6 L96.5 89.1 Q93.0 120.6 93.0 168.0 Z"/>
+    <path d="M105.9 171.7 Q126.4 138.7 137.0 114.8 L140.7 102.3 L131.1 111.2 Q114.5 131.3 94.1 164.3 Z"/>
+    <path d="M95.0 176.0 Q95.0 194.0 97.5 206.0 L100.0 215.0 L102.5 206.0 Q105.0 194.0 105.0 176.0 Z"/>
+  </g>
+</svg>

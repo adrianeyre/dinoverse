@@ -1,0 +1,123 @@
+{
+  "id": "riojasaurus",
+  "name": "Riojasaurus",
+  "pronunciation": {
+    "text": "ree-OH-hah-SOR-us",
+    "audio": "audio/names/riojasaurus.mp3"
+  },
+  "meaning": "La Rioja lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 225,
+    "to": 213
+  },
+  "regions": ["South America"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 6.6,
+    "heightM": 2,
+    "weightKg": 800
+  },
+  "stats": {
+    "speedKph": 12,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Riojasaurus was a big plant-eater from Argentina, longer than a minibus.",
+      "It had a long neck, a heavy body and a long tail.",
+      "More than 20 skeletons have been found, of adults and young ones.",
+      "It probably walked slowly on all four legs."
+    ],
+    "expert": [
+      "It was one of the largest animals of its time, a sauropodomorph (early relative of the giant long-necked dinosaurs) named by José Bonaparte in 1969.",
+      "Its vertebrae (backbones) had hollow spaces that made them lighter, but its leg bones were unusually dense and heavy.",
+      "Its front and back legs were nearly the same length, so many scientists think it was quadrupedal (walked on all fours), though some features of its hands and shoulders do not fit this.",
+      "Its scleral rings (bony rings in the eyes) suggest it may have been cathemeral (active in short bursts during both day and night)."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative",
+    "posture": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/riojasaurus.svg",
+    "alt": "A drawing of Riojasaurus standing side-on on four sturdy legs, with a bulky body, a long neck, a small head and a long tail.",
+    "credit": "dinoverse-riojasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/riojasaurus.svg",
+    "alt": "A broad, rounded footprint with four short, clawed toes, and a smaller hand print in front.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/riojasaurus-life.glb",
+      "lod": "models/riojasaurus-life-lod.glb",
+      "print": "models/print/riojasaurus-life.stl",
+      "credit": "dinoverse-riojasaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.21, 1.47, 2.06],
+      "fact": "Its neck bones were long, giving it a long reach for leaves."
+    },
+    {
+      "id": "back",
+      "label": "Backbone",
+      "view": "life",
+      "position": [0.02, 1.92, 0.4],
+      "fact": "Hollow spaces inside its backbones made them lighter."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.56, 0.96, -0.11],
+      "fact": "Its leg bones were thick and heavy, to hold up its big body."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.11, 1.63, 3.09],
+      "fact": "Its leaf-shaped, saw-edged teeth were good for cutting plants."
+    },
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.17, 1.87, 2.83],
+      "fact": "Bones in its eyes suggest it may have been awake in short bursts, day and night."
+    }
+  ],
+  "quiz": ["q-riojasaurus-001", "q-riojasaurus-002", "q-riojasaurus-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/riojasaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/riojasaurus.json), a simplified reconstruction. 6.6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/riojasaurus-call.mp3",
+      "description": "A deep, rumbling moo.",
+      "credit": "dinoverse-riojasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/riojasaurus-footsteps.mp3",
+      "description": "Slow, heavy thuds on four legs.",
+      "credit": "dinoverse-riojasaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/riojasaurus.webp"
+}

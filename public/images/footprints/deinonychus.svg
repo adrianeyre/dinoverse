@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A medium-sized footprint with two long, slim toes side by side, and a small dot beside them where a raised claw was kept off the ground">
+  <g fill="#6b4f2e">
+    <ellipse cx="104" cy="154" rx="22" ry="27"/>
+    <path d="M92 150 L86 74 L94 52 L102 74 L108 150 Z"/>
+    <path d="M110 152 L128 82 L140 62 L141 84 L124 156 Z"/>
+    <ellipse cx="76" cy="128" rx="8" ry="10"/>
+  </g>
+</svg>

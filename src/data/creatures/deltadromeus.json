@@ -1,0 +1,122 @@
+{
+  "id": "deltadromeus",
+  "name": "Deltadromeus",
+  "pronunciation": {
+    "text": "DEL-tah-DROH-mee-us",
+    "audio": "audio/names/deltadromeus.mp3"
+  },
+  "meaning": "Delta runner",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 99,
+    "to": 95
+  },
+  "regions": ["Africa"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 8,
+    "heightM": 3.7,
+    "weightKg": 1000
+  },
+  "stats": {
+    "speedKph": 40,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Deltadromeus was a long-legged meat-eater that lived in Morocco, in North Africa.",
+      "Its name means \"delta runner\", because its long, slim legs look built for running.",
+      "It was about 8 m long, about as long as two cars.",
+      "It shared its world with the giant meat-eaters Spinosaurus and Carcharodontosaurus."
+    ],
+    "expert": [
+      "It is known from a single partial skeleton, named in 1996 by Paul Sereno and colleagues.",
+      "No skull has ever been found, so every picture of its head, including ours, is a guess.",
+      "Its shin bone was almost as long as its thigh bone, a sign of a fast runner.",
+      "Scientists still argue about its family: studies have placed it among coelurosaurs, ceratosaurs and early ornithomimosaurs."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/deltadromeus.svg",
+    "alt": "A drawing of Deltadromeus standing side-on on two very long, slim legs, a lean meat-eater with a long, low head, fairly long arms and a long tail held out straight.",
+    "credit": "dinoverse-deltadromeus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/deltadromeus.svg",
+    "alt": "A long, narrow footprint with three slender toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/deltadromeus-life.glb",
+      "lod": "models/deltadromeus-life-lod.glb",
+      "print": "models/print/deltadromeus-life.stl",
+      "credit": "dinoverse-deltadromeus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 3.62, 3.31],
+      "fact": "No skull has been found, so the shape of its head is a guess."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.36, 1.76, 1.71],
+      "fact": "Its arms were fairly long for a big meat-eater, less shrunken than an Allosaurus's."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.34, 2.78, 0.44],
+      "fact": "The bottom of its hip bone ended in a large, wide \"foot\"."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.48, 1.92, 0.86],
+      "fact": "Its long, slender legs suggest it was a fast runner."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.22, 2.44, -1.54],
+      "fact": "Its tail bones had hollow spaces that probably held air sacs."
+    }
+  ],
+  "quiz": ["q-deltadromeus-001", "q-deltadromeus-002", "q-deltadromeus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/deltadromeus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/deltadromeus.json), a simplified reconstruction. 8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/deltadromeus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/deltadromeus-call.mp3",
+      "description": "Deep, rumbling growls.",
+      "credit": "dinoverse-deltadromeus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/deltadromeus-footsteps.mp3",
+      "description": "Long, fast strides on two clawed feet.",
+      "credit": "dinoverse-deltadromeus-sounds"
+    }
+  }
+}

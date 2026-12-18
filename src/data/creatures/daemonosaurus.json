@@ -1,0 +1,122 @@
+{
+  "id": "daemonosaurus",
+  "name": "Daemonosaurus",
+  "pronunciation": {
+    "text": "DEE-mon-oh-SORE-us",
+    "audio": "audio/names/daemonosaurus.mp3"
+  },
+  "meaning": "Evil spirit lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 206,
+    "to": 204
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 1.5,
+    "heightM": 0.7,
+    "weightKg": 15
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Daemonosaurus was a small meat-eater from Ghost Ranch in New Mexico, USA.",
+      "Its full name means something like \"buck-toothed evil spirit\".",
+      "It had big front teeth that slanted forward out of its mouth.",
+      "Only its skull and some neck bones have been found."
+    ],
+    "expert": [
+      "Its skull was short and deep, only about 14 cm long, with large eye sockets.",
+      "It lived about 205 million years ago, showing that early kinds of dinosaur lasted longer than scientists had thought.",
+      "It was found in a block of rock full of Coelophysis bones. A volunteer spotted it while preparing the block.",
+      "A 2026 study placed it in a new group called Morphoraptora, with Tawa and Chindesaurus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/daemonosaurus.svg",
+    "alt": "A drawing of Daemonosaurus standing side-on on two legs, a small meat-eater with a short, deep head, big forward-slanting front teeth, short arms and a long tail.",
+    "credit": "dinoverse-daemonosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/daemonosaurus.svg",
+    "alt": "A small, slender footprint with three clawed toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/daemonosaurus-life.glb",
+      "lod": "models/daemonosaurus-life-lod.glb",
+      "print": "models/print/daemonosaurus-life.stl",
+      "credit": "dinoverse-daemonosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.64, 0.65],
+      "fact": "Its skull was short and deep, only about 14 cm long."
+    },
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.05, 0.6, 0.61],
+      "fact": "It had big, round eye sockets for the size of its skull."
+    },
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [0, 0.54, 0.75],
+      "fact": "Its snout was short, a shape never seen before in a Triassic dinosaur."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.03, 0.53, 0.69],
+      "fact": "Its long front teeth slanted forward, like buck teeth."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.04, 0.48, 0.52],
+      "fact": "Some neck bones had hollows linked to its breathing system."
+    }
+  ],
+  "quiz": ["q-daemonosaurus-001", "q-daemonosaurus-002", "q-daemonosaurus-003"],
+  "tags": ["theropod", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/daemonosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/daemonosaurus.json), a simplified reconstruction. 1.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/daemonosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/daemonosaurus-call.mp3",
+      "description": "Snappy hisses and short, sharp barks.",
+      "credit": "dinoverse-daemonosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/daemonosaurus-footsteps.mp3",
+      "description": "Quick, light steps on two feet.",
+      "credit": "dinoverse-daemonosaurus-sounds"
+    }
+  }
+}

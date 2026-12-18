@@ -1,0 +1,122 @@
+{
+  "id": "hungarosaurus",
+  "name": "Hungarosaurus",
+  "pronunciation": {
+    "text": "HUNG-gah-roh-SOR-us",
+    "audio": "audio/names/hungarosaurus.mp3"
+  },
+  "meaning": "Hungarian lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 86,
+    "to": 84
+  },
+  "regions": ["Europe"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 4.5,
+    "heightM": 1.4,
+    "weightKg": 800
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 4
+  },
+  "facts": {
+    "easy": [
+      "Hungarosaurus was an armoured plant-eater from Hungary.",
+      "Its back was covered in hundreds of bony plates.",
+      "It was about 4.5 m long, about as long as a car.",
+      "It walked on four legs and ate low-growing plants."
+    ],
+    "expert": [
+      "It is the most completely known armoured dinosaur from the Late Cretaceous of Europe. Its first skeleton has about 450 bones.",
+      "Unusually for an ankylosaur, its front legs were almost as long as its back legs, so its front end stood higher.",
+      "Its brain had a large cerebellum. Some scientists think this means it moved in a more agile way than other ankylosaurs, but others disagree.",
+      "Wear on its teeth shows it sliced its food rather than mashing it."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/hungarosaurus.svg",
+    "alt": "A drawing of Hungarosaurus standing side-on on four sturdy legs, a low, wide armoured plant-eater with a small head, rows of bony plates along its back, spikes on its sides and a long tail.",
+    "credit": "dinoverse-hungarosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/hungarosaurus.svg",
+    "alt": "A rounded footprint with short, blunt toes, and a hand print almost as big in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/hungarosaurus-life.glb",
+      "lod": "models/hungarosaurus-life-lod.glb",
+      "print": "models/print/hungarosaurus-life.stl",
+      "credit": "dinoverse-hungarosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.12, 1.9],
+      "fact": "Its small head had bumps and plates on top."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.16, 0.78, 2.03],
+      "fact": "Its teeth sliced through plants with a shearing bite."
+    },
+    {
+      "id": "armour",
+      "label": "Armour",
+      "view": "life",
+      "position": [-0.15, 1.25, -0.35],
+      "fact": "Over 100 bony plates, called osteoderms, were found with its first skeleton."
+    },
+    {
+      "id": "spikes",
+      "label": "Spikes",
+      "view": "life",
+      "position": [-0.22, 1.17, 1.3],
+      "fact": "The spikes on our model are a guess: the exact pattern of its armour is not known."
+    },
+    {
+      "id": "front-legs",
+      "label": "Front legs",
+      "view": "life",
+      "position": [-0.57, 0.62, 1.3],
+      "fact": "Its front legs were nearly as long as its back legs, unusual for an armoured dinosaur."
+    }
+  ],
+  "quiz": ["q-hungarosaurus-001", "q-hungarosaurus-002", "q-hungarosaurus-003"],
+  "tags": ["armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/hungarosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/hungarosaurus.json), a simplified reconstruction. 4.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/hungarosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/hungarosaurus-call.mp3",
+      "description": "Low grunts and snorts.",
+      "credit": "dinoverse-hungarosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/hungarosaurus-footsteps.mp3",
+      "description": "Slow, heavy, shuffling steps on four feet.",
+      "credit": "dinoverse-hungarosaurus-sounds"
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "kulindadromeus",
+  "name": "Kulindadromeus",
+  "pronunciation": {
+    "text": "koo-LIN-dah-DROH-mee-us",
+    "audio": "audio/names/kulindadromeus.mp3"
+  },
+  "meaning": "Kulinda runner",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 169,
+    "to": 165
+  },
+  "regions": ["Asia"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 1.5,
+    "heightM": 0.6,
+    "weightKg": 2
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 0,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Kulindadromeus was a small, fast plant-eater from Siberia, in Russia.",
+      "It had fuzzy feathers on its body and scales on its tail and lower legs.",
+      "It was about 1.5 m long and weighed about as much as a bag of sugar.",
+      "Hundreds of skeletons have been found at one site."
+    ],
+    "expert": [
+      "It was the first ornithischian (the 'bird-hipped' plant-eating dinosaur group) found with both feather-like filaments and scales, named by Godefroit and colleagues in 2014.",
+      "It had three kinds of filaments: hair-like fuzz on the head, neck and body; tufts of 6–7 filaments on the upper arms and thighs; and unique ribbon-like bundles on the upper shins.",
+      "This suggests feather-like coverings may go back to the earliest dinosaurs. Some scientists disagree and think the filaments could be rotted collagen (skin fibres).",
+      "Its fossils were preserved in volcanic ash and dated to the Bathonian (about 168–166 million years ago), making it the oldest known dinosaur with feather-like structures."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/kulindadromeus.svg",
+    "alt": "A drawing of Kulindadromeus running side-on on two long legs, a small plant-eater with a short head, a fuzzy body, short arms with tufts, scaly lower legs and a long tail with rows of scales on top.",
+    "credit": "dinoverse-kulindadromeus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/kulindadromeus.svg",
+    "alt": "A small, narrow footprint with three slim toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/kulindadromeus-life.glb",
+      "lod": "models/kulindadromeus-life-lod.glb",
+      "print": "models/print/kulindadromeus-life.stl",
+      "credit": "dinoverse-kulindadromeus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "plates",
+      "label": "Fuzzy tufts",
+      "view": "life",
+      "position": [0, 0.51, 0.23],
+      "fact": "Little tufts of 6 or 7 filaments grew on its upper arms and thighs, like the down of some chicken breeds."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.54, 0.65],
+      "fact": "Its short head and back were covered in short, hair-like bristles."
+    },
+    {
+      "id": "tail",
+      "label": "Tail scales",
+      "view": "life",
+      "position": [-0.04, 0.38, -0.24],
+      "fact": "Five rows of overlapping scales ran along the top of its tail."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.09, 0.3, 0.24],
+      "fact": "Its back legs were long for running. The tops of its shins had strange ribbon-like bundles of filaments."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.08, 0.02, 0.26],
+      "fact": "Its feet and ankles were covered in tiny round scales, like a bird's legs."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.06, 0.26, 0.5],
+      "fact": "Its short arms had five sturdy fingers."
+    }
+  ],
+  "quiz": ["q-kulindadromeus-001", "q-kulindadromeus-002", "q-kulindadromeus-003"],
+  "tags": ["feathered"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/kulindadromeus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/kulindadromeus.json), a simplified reconstruction. 1.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/kulindadromeus-call.mp3",
+      "description": "Quick, chirping squeaks and soft trills.",
+      "credit": "dinoverse-kulindadromeus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/kulindadromeus-footsteps.mp3",
+      "description": "Very light, fast patters on two small feet.",
+      "credit": "dinoverse-kulindadromeus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/kulindadromeus.webp"
+}

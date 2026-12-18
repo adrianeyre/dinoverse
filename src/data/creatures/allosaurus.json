@@ -1,0 +1,136 @@
+{
+  "id": "allosaurus",
+  "name": "Allosaurus",
+  "pronunciation": {
+    "text": "AL-oh-SAW-rus",
+    "audio": "audio/names/allosaurus.mp3"
+  },
+  "meaning": "Different lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 155,
+    "to": 145
+  },
+  "regions": ["North America", "Europe"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 8.5,
+    "heightM": 2.7,
+    "weightKg": 2000
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 3,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Allosaurus was a big meat-eater that walked on two strong legs.",
+      "It had three fingers on each hand, with big curved claws.",
+      "It had two little horns, one above each eye.",
+      "It lived in the Jurassic, millions of years before T. rex."
+    ],
+    "expert": [
+      "Its name means \"different lizard\". Othniel Marsh named it in 1877 because its backbones looked different from other reptiles': they were unusually light.",
+      "Its teeth were like daggers with serrated (saw-like) edges. Worn or broken teeth fell out and new ones grew in their place.",
+      "Allosaurus and T. rex look alike, but they were not close relatives. They lived about 80 million years apart.",
+      "Stegosaurus bones have been found with wounds from Allosaurus, so these two Jurassic giants really did meet."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/allosaurus.svg",
+    "alt": "A drawing of Allosaurus standing side-on, with a big head, small horns above its eyes, short three-fingered arms and a long tail.",
+    "credit": "dinoverse-allosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/allosaurus.svg",
+    "alt": "A big, narrow footprint with three long, slim toes ending in sharp claw points.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/allosaurus-life.glb",
+      "lod": "models/allosaurus-life-lod.glb",
+      "print": "models/print/allosaurus-life.stl",
+      "credit": "pusztaiandras-allosaurus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "horns",
+      "label": "Horns",
+      "view": "life",
+      "position": [0.14, 2.63, 3.62],
+      "fact": "It had a small horn above and in front of each eye. Nobody knows for sure what they were for: perhaps showing off, or shading its eyes."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [0, 2.14, 4.31],
+      "fact": "It had around 70 sharp, curved teeth with saw-like edges, perfect for slicing meat."
+    },
+    {
+      "id": "claws",
+      "label": "Claws",
+      "view": "life",
+      "position": [0.86, 1.27, 2.13],
+      "fact": "Each hand had three fingers with big, curved claws. The thumb claw was the biggest of all."
+    },
+    {
+      "id": "eyes",
+      "label": "Eyes",
+      "view": "life",
+      "position": [0.32, 2.46, 3.36],
+      "fact": "Its eyes were on the sides of its head, giving it a wide view of its surroundings."
+    },
+    {
+      "id": "thighs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.88, 1.33, 0.1],
+      "fact": "It walked on two strong legs and was lighter, and probably quicker, than T. rex."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [0.89, 0.05, 0.22],
+      "fact": "Each foot had three big toes for walking, each tipped with a claw."
+    },
+    {
+      "id": "tail-tip",
+      "label": "Tail",
+      "view": "life",
+      "position": [0.12, 2.19, -2.22],
+      "fact": "Its long tail balanced the weight of its head and body as it walked."
+    }
+  ],
+  "quiz": ["q-allo-001", "q-allo-002", "q-allo-003"],
+  "tags": ["popular", "theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/allosaurus-life-ar.glb"
+    },
+    "notes": "Life: PAndras' (PusztaiAndras) sculpt (CC BY 4.0), 8.5 m long along +Z, feet on y=0, origin at ground centre. No Fossil model: no CC BY or CC0 Allosaurus skeleton is in Objaverse 1.0. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/allosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/allosaurus-call.mp3",
+      "description": "A low, growly rumble that rises a little, like a big bird clearing its throat.",
+      "credit": "dinoverse-allosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/allosaurus-footsteps.mp3",
+      "description": "Quick, heavy steps on two clawed feet.",
+      "credit": "dinoverse-allosaurus-sounds"
+    }
+  }
+}

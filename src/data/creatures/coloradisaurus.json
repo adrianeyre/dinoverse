@@ -1,0 +1,122 @@
+{
+  "id": "coloradisaurus",
+  "name": "Coloradisaurus",
+  "pronunciation": {
+    "text": "KOL-oh-RAH-dee-SORE-us",
+    "audio": "audio/names/coloradisaurus.mp3"
+  },
+  "meaning": "Los Colorados lizard",
+  "group": "dinosaur",
+  "diet": "omnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 215,
+    "to": 210
+  },
+  "regions": ["South America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 4,
+    "heightM": 1.9,
+    "weightKg": 100
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Coloradisaurus was a long-necked dinosaur about 4 m long, from Argentina.",
+      "Its name means \"Los Colorados lizard\", after the rocks where it was found.",
+      "All its bones were found in 1971.",
+      "Its best fossil is a skull that is almost complete on one side."
+    ],
+    "expert": [
+      "It was first named Coloradia in 1979, but a moth already had that name, so it needed a new one.",
+      "Who first named Coloradisaurus properly was muddled. A 2020 study gave the credit to Peter Galton, in 1990.",
+      "Most scientists now think it was a massospondylid, closely related to Lufengosaurus from China and Glacialisaurus from Antarctica.",
+      "It is known from two fossils: a skull with part of a skeleton, and another partial skeleton."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/coloradisaurus.svg",
+    "alt": "A drawing of Coloradisaurus standing side-on on two strong legs, with a small head, a long neck, shorter arms and a long tail.",
+    "credit": "dinoverse-coloradisaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/coloradisaurus.svg",
+    "alt": "A broad footprint with four toes, three of them long and clawed.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/coloradisaurus-life.glb",
+      "lod": "models/coloradisaurus-life-lod.glb",
+      "print": "models/print/coloradisaurus-life.stl",
+      "credit": "dinoverse-coloradisaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.85, 1.77],
+      "fact": "The right side of its skull is well preserved, but the left side is squashed."
+    },
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.1, 1.78, 1.7],
+      "fact": "The bones behind its eye may look like Sarahsaurus's, but the skull is too squashed to be sure."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [0, 1.43, 0.22],
+      "fact": "A second skeleton includes most of its back bones."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.26, 0.87, 0.12],
+      "fact": "Its thigh bone shares special features with Lufengosaurus and Glacialisaurus."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.24, 0.07, 0.17],
+      "fact": "Its foot bones also show it was a close relative of Lufengosaurus."
+    }
+  ],
+  "quiz": ["q-coloradisaurus-001", "q-coloradisaurus-002", "q-coloradisaurus-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/coloradisaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/coloradisaurus.json), a simplified reconstruction. 4 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/coloradisaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/coloradisaurus-call.mp3",
+      "description": "Low, rumbling grunts.",
+      "credit": "dinoverse-coloradisaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/coloradisaurus-footsteps.mp3",
+      "description": "Heavy, steady steps on two feet.",
+      "credit": "dinoverse-coloradisaurus-sounds"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Psittacosaurus, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="230" ry="14" fill="#d9c9a3"/>
+  <!-- tail bristles -->
+  <g stroke="#3e2c19" stroke-width="2.5" stroke-linecap="round">
+    <path d="M110 190 L100 160"/><path d="M135 184 L128 152"/><path d="M160 178 L156 146"/>
+    <path d="M185 172 L184 140"/><path d="M210 168 L212 136"/>
+  </g>
+  <g fill="#6e5332" stroke="#3e2c19" stroke-width="3" stroke-linejoin="round">
+    <!-- tail -->
+    <path d="M250 165 C200 168 140 185 70 212 C140 214 205 212 258 205 Z"/>
+    <!-- far leg -->
+    <path d="M290 195 C300 240 288 282 290 322 L318 322 C318 285 330 245 322 205 Z" fill="#5c442a"/>
+    <!-- body -->
+    <path d="M235 170 C260 135 340 126 400 140 C430 150 440 185 420 210 C388 232 310 232 270 220 C245 208 228 190 235 170 Z"/>
+    <!-- pale belly -->
+    <path d="M272 216 C310 228 370 228 410 214 C390 224 320 230 272 216 Z" fill="#e3d0a2"/>
+    <!-- near leg -->
+    <path d="M320 185 C345 228 322 274 332 322 L366 322 C358 285 368 245 355 195 Z"/>
+    <!-- arm with four-fingered hand -->
+    <path d="M408 190 C420 210 426 228 420 246 L432 248 C440 228 434 205 422 186 Z"/>
+    <!-- neck and short, deep head -->
+    <path d="M395 150 C412 128 430 112 452 104 C478 96 505 100 520 115 C530 126 528 150 515 160 C498 170 474 170 458 172 C442 182 430 194 422 204 Z"/>
+    <!-- parrot beak -->
+    <path d="M512 112 C532 112 544 126 540 146 C536 156 526 160 516 156 C522 140 520 124 512 112 Z" fill="#3e2c19"/>
+  </g>
+  <!-- cheek horn -->
+  <path d="M472 156 L456 172 L480 166 Z" fill="#e3d0a2" stroke="#3e2c19" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="490" cy="122" r="5" fill="#1b1b1b"/>
+  <circle cx="491" cy="120" r="1.6" fill="#ffffff"/>
+</svg>

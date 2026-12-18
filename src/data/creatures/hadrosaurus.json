@@ -1,0 +1,122 @@
+{
+  "id": "hadrosaurus",
+  "name": "Hadrosaurus",
+  "pronunciation": {
+    "text": "HAD-roh-SOR-us",
+    "audio": "audio/names/hadrosaurus.mp3"
+  },
+  "meaning": "Bulky lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 80,
+    "to": 77
+  },
+  "regions": ["North America"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 8,
+    "heightM": 2.6,
+    "weightKg": 3000
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Hadrosaurus was a duck-billed plant-eater that cropped leaves with its beak.",
+      "It was the first dinosaur skeleton ever put together and shown in a museum, in 1868.",
+      "It is the state dinosaur of New Jersey, USA, thanks to a class of school children.",
+      "It was about 8 m long, as long as a bus."
+    ],
+    "expert": [
+      "Joseph Leidy named it in 1858, from bones found in a marl pit (a pit dug for clay-rich soil) in Haddonfield, New Jersey.",
+      "It was the first dinosaur from North America known from more than just teeth, and the first hadrosaur ever named.",
+      "Leidy said it walked on two legs, which was a surprising idea at the time, when dinosaurs were drawn on four legs.",
+      "Its skeleton was found in sea-floor rocks, so its body was probably washed out to sea by a river."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/hadrosaurus.svg",
+    "alt": "A drawing of Hadrosaurus standing side-on on all fours, a big duck-billed plant-eater with a long, flat beak, a deep body, sturdy legs and a long, thick tail.",
+    "credit": "dinoverse-hadrosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/hadrosaurus.svg",
+    "alt": "A broad footprint with three short, rounded toes like a big clover leaf.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/hadrosaurus-life.glb",
+      "lod": "models/hadrosaurus-life-lod.glb",
+      "print": "models/print/hadrosaurus-life.stl",
+      "credit": "dinoverse-hadrosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Missing skull",
+      "view": "life",
+      "position": [0.03, 2.38, 3.38],
+      "fact": "Almost none of its skull has been found, so its head is copied from close relatives."
+    },
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.22, 1.62, 3.61],
+      "fact": "It snipped leaves with a toothless beak, then ground them with rows of teeth further back."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.51, 1.03, 1.98],
+      "fact": "Its arms were lighter than its legs, but long enough to walk on all fours."
+    },
+    {
+      "id": "leg",
+      "label": "Strong legs",
+      "view": "life",
+      "position": [-0.62, 1.49, -0.07],
+      "fact": "Its leg bones were unusually thick and strong for a duck-billed dinosaur."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.23, 1.97, -1.9],
+      "fact": "Its long, stiff tail helped it balance when it walked on two legs."
+    }
+  ],
+  "quiz": ["q-hadrosaurus-001", "q-hadrosaurus-002", "q-hadrosaurus-003"],
+  "tags": ["hadrosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/hadrosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/hadrosaurus.json), a simplified reconstruction. 8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/hadrosaurus-call.mp3",
+      "description": "Low, honking bellows, like a big trumpet.",
+      "credit": "dinoverse-hadrosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/hadrosaurus-footsteps.mp3",
+      "description": "Heavy, plodding steps, sometimes on two feet and sometimes on four.",
+      "credit": "dinoverse-hadrosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/hadrosaurus.webp"
+}

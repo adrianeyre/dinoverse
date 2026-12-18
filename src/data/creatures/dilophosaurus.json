@@ -1,0 +1,129 @@
+{
+  "id": "dilophosaurus",
+  "name": "Dilophosaurus",
+  "pronunciation": {
+    "text": "die-LOAF-oh-SORE-us",
+    "audio": "audio/names/dilophosaurus.mp3"
+  },
+  "meaning": "Two-crested lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 195,
+    "to": 184
+  },
+  "regions": ["North America"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 7,
+    "heightM": 2.3,
+    "weightKg": 400
+  },
+  "stats": {
+    "speedKph": 40,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Dilophosaurus had two thin crests on top of its head.",
+      "It was one of the biggest meat-eaters of its time, about as heavy as a big brown bear.",
+      "In films it spits venom and opens a neck frill, but those were made up.",
+      "It lived in the Early Jurassic, more than 100 million years before T. rex."
+    ],
+    "expert": [
+      "Its name means \"two-crested lizard\". The crests were thin and fragile, so they were probably for display rather than fighting.",
+      "A notch in its upper jaw left a gap in its teeth. Scientists once thought its bite was weak, but later studies found its jaws were stronger than expected.",
+      "Each hand had four fingers: the first was short and strong with a big claw, and the fourth was tiny.",
+      "Jesse Williams, a Navajo man, found the first skeletons in Arizona in 1940. Samuel Welles first thought they were a kind of Megalosaurus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/dilophosaurus.svg",
+    "alt": "A drawing of Dilophosaurus standing side-on, with two thin crests on its head, a slim body, clawed hands and a very long tail.",
+    "credit": "dinoverse-dilophosaurus-image"
+  },
+  "models": {
+    "life": {
+      "file": "models/dilophosaurus-life.glb",
+      "lod": "models/dilophosaurus-life-lod.glb",
+      "print": "models/print/dilophosaurus-life.stl",
+      "credit": "iagomendez-dilophosaurus-wetherilli"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crests",
+      "label": "Crests",
+      "view": "life",
+      "position": [-0.12, 2.3, 3.17],
+      "fact": "Its two thin crests were probably covered in keratin (like your fingernails), so in life they may have been even bigger than the bones."
+    },
+    {
+      "id": "snout-notch",
+      "label": "Snout notch",
+      "view": "life",
+      "position": [0.12, 1.92, 3.34],
+      "fact": "A notch in its upper jaw left a gap in its long, thin, curved teeth, just behind the tip of its snout."
+    },
+    {
+      "id": "hands",
+      "label": "Hands",
+      "view": "life",
+      "position": [0.36, 0.92, 1.81],
+      "fact": "Each hand had four fingers. The first was short and strong, with a big curved claw."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.35, 1.37, 0.7],
+      "fact": "Its light, slim build suggests it was a fast hunter that chased its prey."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [0.45, 0.03, 0.46],
+      "fact": "It walked on three big clawed toes. Fossil footprints called Eubrontes may have been made by Dilophosaurus or a close cousin."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [0, 1.86, -1.95],
+      "fact": "Its long tail had about 45 bones and helped it balance as it ran."
+    }
+  ],
+  "quiz": ["q-dilo-001", "q-dilo-002", "q-dilo-003"],
+  "tags": ["popular", "theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/dilophosaurus-life-ar.glb"
+    },
+    "notes": "Life: DanielWalsh's (IagoMendez) sculpt (CC BY 4.0), 7.0 m long along +Z, feet on y=0, origin at ground centre. No Fossil model: no CC BY or CC0 Dilophosaurus skeleton is in Objaverse 1.0. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "footprint": {
+    "file": "images/footprints/dilophosaurus.svg",
+    "alt": "A slender footprint with three long toes spread apart, each with a sharp claw tip.",
+    "credit": "dinoverse-footprints"
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/dilophosaurus-call.mp3",
+      "description": "A hooting, bird-like call that rises and falls, echoing a little through its crests.",
+      "credit": "dinoverse-dilophosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/dilophosaurus-footsteps.mp3",
+      "description": "Light, quick steps on three clawed toes.",
+      "credit": "dinoverse-dilophosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/dilophosaurus.webp"
+}

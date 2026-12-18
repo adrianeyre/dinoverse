@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Minmi, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="250" ry="14" fill="#d9c9a3"/>
+  <g fill="#6e6c45" stroke="#3a3922" stroke-width="3" stroke-linejoin="round">
+    <!-- tapering tail -->
+    <path d="M200 210 C160 216 110 228 60 246 C112 246 162 242 208 240 Z"/>
+    <!-- far legs -->
+    <path d="M246 240 L244 318 L270 318 L272 244 Z" fill="#5a5838"/>
+    <path d="M400 240 L400 318 L424 318 L426 242 Z" fill="#5a5838"/>
+    <!-- fairly long near legs -->
+    <path d="M222 236 L218 318 L252 318 L256 242 Z"/>
+    <path d="M424 234 L424 318 L454 318 L456 232 Z"/>
+    <!-- arched armoured body -->
+    <path d="M190 236 C196 176 260 140 334 138 C408 138 466 168 480 222 C482 252 420 262 334 262 C250 262 192 258 190 236 Z"/>
+    <!-- small low head -->
+    <path d="M470 214 C492 202 524 204 546 218 C556 226 556 240 544 246 L508 250 C490 250 476 242 470 232 Z"/>
+  </g>
+  <!-- small bony plates -->
+  <g fill="#a39e6c" stroke="#3a3922" stroke-width="2">
+    <circle cx="250" cy="186" r="6"/><circle cx="286" cy="166" r="6"/><circle cx="326" cy="156" r="6"/><circle cx="366" cy="158" r="6"/><circle cx="406" cy="168" r="6"/><circle cx="442" cy="188" r="6"/>
+    <circle cx="268" cy="212" r="5"/><circle cx="308" cy="198" r="5"/><circle cx="348" cy="194" r="5"/><circle cx="388" cy="198" r="5"/><circle cx="426" cy="212" r="5"/>
+    <circle cx="170" cy="216" r="4"/><circle cx="135" cy="224" r="4"/><circle cx="100" cy="234" r="3.5"/>
+  </g>
+  <circle cx="520" cy="222" r="4.5" fill="#1b1b1b"/>
+  <circle cx="521" cy="220" r="1.5" fill="#ffffff"/>
+</svg>

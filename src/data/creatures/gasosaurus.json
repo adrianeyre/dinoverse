@@ -1,0 +1,122 @@
+{
+  "id": "gasosaurus",
+  "name": "Gasosaurus",
+  "pronunciation": {
+    "text": "GAS-oh-SOR-us",
+    "audio": "audio/names/gasosaurus.mp3"
+  },
+  "meaning": "Gas lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 170,
+    "to": 162
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 4,
+    "heightM": 1.7,
+    "weightKg": 150
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Gasosaurus was a meat-eater about 4 m long.",
+      "It is called 'gas lizard' because its bones were found by workers building a gas site.",
+      "It had strong legs and short arms.",
+      "Its skull has never been found."
+    ],
+    "expert": [
+      "Dong Zhiming and Tang Zilu named it in 1985. Its species name, constructus, refers to the gas company construction work that uncovered it.",
+      "It is known from one partial skeleton without a skull: some teeth, backbones, upper arm bones and worn hip and leg bones.",
+      "It is one of the oldest definite tetanurans (the large group of meat-eating dinosaurs that includes Allosaurus and birds), but its exact place in that group is still uncertain.",
+      "It shared its home at Dashanpu, Sichuan, with plant-eaters such as Shunosaurus, Omeisaurus and the stegosaur Huayangosaurus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/gasosaurus.svg",
+    "alt": "A drawing of Gasosaurus standing side-on on two strong legs, a medium-sized meat-eater with a long head, short arms and a long tail.",
+    "credit": "dinoverse-gasosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/gasosaurus.svg",
+    "alt": "A medium-sized footprint with three slim, clawed toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/gasosaurus-life.glb",
+      "lod": "models/gasosaurus-life-lod.glb",
+      "print": "models/print/gasosaurus-life.stl",
+      "credit": "dinoverse-gasosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.62, 1.64],
+      "fact": "No skull has been found, so its head is a reconstruction based on relatives."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.08, 1.33, 1.81],
+      "fact": "Its teeth were flat from side to side, like little blades, for cutting meat."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.2, 0.75, 0.85],
+      "fact": "Its arms were short. Both upper arm bones have been found."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.26, 0.82, 0.37],
+      "fact": "Its legs were strong, good for walking and running on two feet."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.11, 1.04, -0.78],
+      "fact": "Its long tail balanced its body."
+    }
+  ],
+  "quiz": ["q-gasosaurus-001", "q-gasosaurus-002", "q-gasosaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/gasosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/gasosaurus.json), a simplified reconstruction. 4 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/gasosaurus-call.mp3",
+      "description": "Short, gravelly barks and hisses.",
+      "credit": "dinoverse-gasosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/gasosaurus-footsteps.mp3",
+      "description": "Quick, firm steps on two feet.",
+      "credit": "dinoverse-gasosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/gasosaurus.webp"
+}

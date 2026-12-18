@@ -1,0 +1,122 @@
+{
+  "id": "yunnanosaurus",
+  "name": "Yunnanosaurus",
+  "pronunciation": {
+    "text": "yoo-NAN-oh-SORE-us",
+    "audio": "audio/names/yunnanosaurus.mp3"
+  },
+  "meaning": "Yunnan lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 199,
+    "to": 190
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 7,
+    "heightM": 3.3,
+    "weightKg": 700
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Yunnanosaurus was a long-necked plant-eater about 7 m long, from China.",
+      "It is named after Yunnan, the part of China where it was found.",
+      "Over 20 skeletons have been found, of both young and grown-up animals.",
+      "It usually walked on four legs, but it could also walk on two."
+    ],
+    "expert": [
+      "It had more than 60 spoon-shaped teeth that sharpened themselves by rubbing together as it ate.",
+      "Its teeth were like a sauropod's, but the rest of its body was like its earlier relatives. Scientists think the teeth evolved separately.",
+      "Tiny marks on its teeth suggest it ate softer plants than later sauropods did.",
+      "A bigger species, Yunnanosaurus youngi, may have reached 13 m long."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/yunnanosaurus.svg",
+    "alt": "A drawing of Yunnanosaurus standing side-on on its two back legs, a big plant-eater with a small head, a long neck, shorter arms and a long tail.",
+    "credit": "dinoverse-yunnanosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/yunnanosaurus.svg",
+    "alt": "A broad footprint with four toes, three of them long and clawed.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/yunnanosaurus-life.glb",
+      "lod": "models/yunnanosaurus-life-lod.glb",
+      "print": "models/print/yunnanosaurus-life.stl",
+      "credit": "dinoverse-yunnanosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 3.21, 3.11],
+      "fact": "Two skulls were found in the first finds."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.12, 2.87, 3.28],
+      "fact": "Its spoon-shaped teeth wore against each other, which kept them sharp."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.19, 2.55, 2.21],
+      "fact": "In the big species Yunnanosaurus youngi, the sixth neck bone was the longest in the backbone."
+    },
+    {
+      "id": "arm",
+      "label": "Front legs",
+      "view": "life",
+      "position": [-0.4, 1.43, 1.17],
+      "fact": "It usually walked on all fours, with its front legs on the ground."
+    },
+    {
+      "id": "leg",
+      "label": "Back legs",
+      "view": "life",
+      "position": [-0.51, 1.51, 0.18],
+      "fact": "Its strong back legs let it walk on two legs too."
+    }
+  ],
+  "quiz": ["q-yunnanosaurus-001", "q-yunnanosaurus-002", "q-yunnanosaurus-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/yunnanosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/yunnanosaurus.json), a simplified reconstruction. 7 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/yunnanosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/yunnanosaurus-call.mp3",
+      "description": "Low, rumbling honks.",
+      "credit": "dinoverse-yunnanosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/yunnanosaurus-footsteps.mp3",
+      "description": "Heavy, slow, plodding steps.",
+      "credit": "dinoverse-yunnanosaurus-sounds"
+    }
+  }
+}

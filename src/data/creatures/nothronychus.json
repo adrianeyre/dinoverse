@@ -1,0 +1,130 @@
+{
+  "id": "nothronychus",
+  "name": "Nothronychus",
+  "pronunciation": {
+    "text": "NOH-thron-IK-us",
+    "audio": "audio/names/nothronychus.mp3"
+  },
+  "meaning": "Sloth-like claw",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 94,
+    "to": 90
+  },
+  "regions": ["North America"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 5.3,
+    "heightM": 3.9,
+    "weightKg": 1000
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Nothronychus was a pot-bellied plant-eater, even though it was related to meat-eaters like T. rex.",
+      "It had long, curved claws on its hands, up to 30 cm long.",
+      "It was about 5 m long and weighed as much as a small car.",
+      "It was the first therizinosaur ever found in North America."
+    ],
+    "expert": [
+      "It is a therizinosaur (a group of plant-eating theropods with long claws and small heads). Its name means 'sloth-like claw'.",
+      "Its leaf-shaped teeth, beak, long neck and big gut all suggest it ate plants.",
+      "A study of its claws found they were best for hooking and pulling down branches, not for digging.",
+      "No feathers have been found with it, but close relatives such as Beipiaosaurus had fluffy feathers, so it probably did too."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative",
+    "posture": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/nothronychus.svg",
+    "alt": "A drawing of Nothronychus standing side-on and fairly upright, with a small head, a long neck, a big round belly, long arms with long curved claws, short sturdy legs and a short tail, covered in fluffy feathers.",
+    "credit": "dinoverse-nothronychus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/nothronychus.svg",
+    "alt": "A wide footprint with four short, spread-out toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/nothronychus-life.glb",
+      "lod": "models/nothronychus-life-lod.glb",
+      "print": "models/print/nothronychus-life.stl",
+      "credit": "dinoverse-nothronychus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "plates",
+      "label": "Feathers",
+      "view": "life",
+      "position": [0.01, 2.66, 0],
+      "fact": "It was probably covered in fluffy, hair-like feathers, like its close relatives."
+    },
+    {
+      "id": "hand",
+      "label": "Long claws",
+      "view": "life",
+      "position": [-0.41, 1.06, 1.7],
+      "fact": "Its curved hand claws were up to 30 cm long, good for pulling down leafy branches."
+    },
+    {
+      "id": "belly",
+      "label": "Pot belly",
+      "view": "life",
+      "position": [-0.42, 1.46, 0.68],
+      "fact": "It had a big, round belly to hold lots of leaves while they were digested."
+    },
+    {
+      "id": "neck",
+      "label": "Long neck",
+      "view": "life",
+      "position": [-0.21, 3, 1.69],
+      "fact": "Its long, bendy neck helped it reach high leaves."
+    },
+    {
+      "id": "head",
+      "label": "Small head",
+      "view": "life",
+      "position": [0, 3.8, 2.23],
+      "fact": "Its head was small, with a beak at the front and leaf-shaped teeth behind."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.46, 0.13, 0.38],
+      "fact": "Unlike most theropods, it walked on four-toed feet and probably waddled slowly."
+    }
+  ],
+  "quiz": ["q-nothronychus-001", "q-nothronychus-002", "q-nothronychus-003"],
+  "tags": ["theropod", "feathered"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/nothronychus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/nothronychus.json), a simplified reconstruction. 5.3 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/nothronychus-call.mp3",
+      "description": "Soft, hooting honks, like a big emu.",
+      "credit": "dinoverse-nothronychus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/nothronychus-footsteps.mp3",
+      "description": "Slow, waddling, heavy steps on two feet.",
+      "credit": "dinoverse-nothronychus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/nothronychus.webp"
+}

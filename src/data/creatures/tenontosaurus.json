@@ -1,0 +1,122 @@
+{
+  "id": "tenontosaurus",
+  "name": "Tenontosaurus",
+  "pronunciation": {
+    "text": "ten-ON-toh-SOR-us",
+    "audio": "audio/names/tenontosaurus.mp3"
+  },
+  "meaning": "Sinew lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 115,
+    "to": 108
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 7,
+    "heightM": 1.8,
+    "weightKg": 900
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Tenontosaurus had a very long, thick tail.",
+      "It was a plant-eater about 7 m long.",
+      "It could walk on four legs or stand up on two.",
+      "It was the most common plant-eating dinosaur where it lived."
+    ],
+    "expert": [
+      "Its name means \"sinew lizard\", after the network of ossified tendons (tendons turned to bone) that stiffened its back and tail.",
+      "Its fossils are often found with teeth and bones of the raptor Deinonychus, which probably hunted young Tenontosaurus.",
+      "One female had medullary bone (special bone for making eggshell), showing she could lay eggs at about 8 years old, before she was fully grown.",
+      "It had a toothless beak at the front and chopping cheek teeth behind."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/tenontosaurus.svg",
+    "alt": "A drawing of Tenontosaurus standing side-on on four legs, a large plant-eater with a deep beaked head, a long neck, longer back legs than front legs and a very long, thick tail.",
+    "credit": "dinoverse-tenontosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/tenontosaurus.svg",
+    "alt": "A footprint with three broad, blunt toes, and a small hand print with short fingers in front.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/tenontosaurus-life.glb",
+      "lod": "models/tenontosaurus-life-lod.glb",
+      "print": "models/print/tenontosaurus-life.stl",
+      "credit": "dinoverse-tenontosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.18, 1.32, -1.38],
+      "fact": "Its tail was extra long and wide, stiffened by bony tendons."
+    },
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.13, 1.04, 3.24],
+      "fact": "It snipped plants with a beak, then chopped them with cheek teeth."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.34, 0.08, 2.1],
+      "fact": "Its hands could grasp, but could also carry weight when it walked on all fours."
+    },
+    {
+      "id": "back",
+      "label": "Stiff back",
+      "view": "life",
+      "position": [-0.01, 1.81, 1.03],
+      "fact": "Bony tendons ran along its back like ropes, keeping it stiff."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.47, 1.01, 0.42],
+      "fact": "It could rear up on its back legs to reach plants up to about 3 m high."
+    }
+  ],
+  "quiz": ["q-tenontosaurus-001", "q-tenontosaurus-002", "q-tenontosaurus-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/tenontosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/tenontosaurus.json), a simplified reconstruction. 7 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/tenontosaurus-call.mp3",
+      "description": "Low honks and grunting bellows.",
+      "credit": "dinoverse-tenontosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/tenontosaurus-footsteps.mp3",
+      "description": "Steady, heavy steps on four legs.",
+      "credit": "dinoverse-tenontosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/tenontosaurus.webp"
+}

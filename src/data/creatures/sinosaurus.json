@@ -1,0 +1,129 @@
+{
+  "id": "sinosaurus",
+  "name": "Sinosaurus",
+  "pronunciation": {
+    "text": "SY-noh-SOR-us",
+    "audio": "audio/names/sinosaurus.mp3"
+  },
+  "meaning": "Chinese lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 201,
+    "to": 193
+  },
+  "regions": ["Asia"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 5.8,
+    "heightM": 2.7,
+    "weightKg": 810
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Sinosaurus was a big meat-eater from China with two thin crests on its head.",
+      "It was nearly 6 m long, about as long as a minibus.",
+      "It was one of the biggest hunters of its time in China.",
+      "One Sinosaurus had lost a tooth, and the hole in its jaw had healed."
+    ],
+    "expert": [
+      "Its two crests were made from the nasal and lacrimal bones (bones of the snout and around the eye), and look a bit like those of Dilophosaurus. They were too thin to be used for fighting.",
+      "It was once called Dilophosaurus sinensis. Later study showed it was the same animal as Sinosaurus triassicus, named by C. C. Young in 1940.",
+      "A 2013 study found the first case of alveolar remodelling (a tooth socket healing over after a tooth was lost) in any dinosaur.",
+      "A 2024 study built a digital 3D skeleton of Sinosaurus and estimated it weighed about 800 kg and was a fast runner that used its strong arms and jaws to catch prey."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/sinosaurus.svg",
+    "alt": "A drawing of Sinosaurus standing side-on on two long legs, a meat-eating dinosaur with two thin crests along the top of its snout, a notch near the front of its jaw, strong arms and a long tail.",
+    "credit": "dinoverse-sinosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/sinosaurus.svg",
+    "alt": "A large footprint with three long, narrow toes ending in sharp claw marks.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/sinosaurus-life.glb",
+      "lod": "models/sinosaurus-life-lod.glb",
+      "print": "models/print/sinosaurus-life.stl",
+      "credit": "dinoverse-sinosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Crests",
+      "view": "life",
+      "position": [0.03, 2.66, 2.35],
+      "fact": "Two thin, bony crests ran along the top of its snout. They were probably for showing off, not fighting."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.12, 1.92, 2.62],
+      "fact": "Its teeth were flat, curved and saw-edged. One fossil shows a tooth socket that healed after a tooth fell out."
+    },
+    {
+      "id": "snout",
+      "label": "Snout notch",
+      "view": "life",
+      "position": [0, 1.95, 2.9],
+      "fact": "There was a notch near the front of its upper jaw, like in Dilophosaurus."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.29, 1.08, 1.21],
+      "fact": "It had fairly big, strong arms, which it may have used to grab prey."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.4, 1.2, 0.52],
+      "fact": "Its slim body and long lower legs suggest it was a good runner."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.16, 1.5, -1.15],
+      "fact": "Its long tail balanced its body as it ran."
+    }
+  ],
+  "quiz": ["q-sinosaurus-001", "q-sinosaurus-002", "q-sinosaurus-003"],
+  "tags": ["theropod", "crested"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/sinosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/sinosaurus.json), a simplified reconstruction. 5.8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/sinosaurus-call.mp3",
+      "description": "A harsh, rattling screech followed by low clicks.",
+      "credit": "dinoverse-sinosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/sinosaurus-footsteps.mp3",
+      "description": "Fast, firm steps on two long legs.",
+      "credit": "dinoverse-sinosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/sinosaurus.webp"
+}

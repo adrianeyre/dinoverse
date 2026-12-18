@@ -1,0 +1,122 @@
+{
+  "id": "saturnalia",
+  "name": "Saturnalia",
+  "pronunciation": {
+    "text": "SAT-ur-NAY-lee-ah",
+    "audio": "audio/names/saturnalia.mp3"
+  },
+  "meaning": "Named after Saturnalia, a Roman festival, because it was found at carnival time",
+  "group": "dinosaur",
+  "diet": "omnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 233,
+    "to": 230
+  },
+  "regions": ["South America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 1.5,
+    "heightM": 0.7,
+    "weightKg": 8
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Saturnalia was one of the oldest dinosaurs ever found.",
+      "It was an early cousin of the giant long-necked dinosaurs, but it was only about 1.5 m long.",
+      "Its name comes from a festival, because some of its bones were dug up at carnival time.",
+      "It had a small head and walked on two legs."
+    ],
+    "expert": [
+      "It is one of the earliest sauropodomorphs (the group that led to giant sauropods like Brachiosaurus), from rocks about 233 million years old in southern Brazil.",
+      "Its teeth were recurved (bent backwards) with fine serrations, so scientists think it may have eaten small animals as well as plants.",
+      "A scan of its braincase showed a big flocculus (a brain part that keeps the eyes and head steady), which may have helped it snap at small, quick prey.",
+      "Its neck was only a little longer than in its ancestors, about 60% of the length of its body, much shorter than in later long-necked relatives."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/saturnalia.svg",
+    "alt": "A drawing of Saturnalia standing side-on on two legs, a small, slender dinosaur with a small head, a fairly long neck, short arms and a long tail.",
+    "credit": "dinoverse-saturnalia-image"
+  },
+  "footprint": {
+    "file": "images/footprints/saturnalia.svg",
+    "alt": "A small footprint with three slim toes in front and a short fourth toe at the side.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/saturnalia-life.glb",
+      "lod": "models/saturnalia-life-lod.glb",
+      "print": "models/print/saturnalia-life.stl",
+      "credit": "dinoverse-saturnalia-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.69, 0.67],
+      "fact": "Its head was small, with a skull only about 10 cm long."
+    },
+    {
+      "id": "eye",
+      "label": "Steady eyes",
+      "view": "life",
+      "position": [-0.04, 0.66, 0.64],
+      "fact": "Part of its brain helped keep its eyes steady, which may have helped it catch small, quick animals."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.04, 0.55, 0.5],
+      "fact": "Its neck was fairly long, but much shorter than its giant long-necked relatives' necks."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.09, 0.33, 0.08],
+      "fact": "It walked on two legs. Old models showing it on four legs are out of date."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.04, 0.42, -0.33],
+      "fact": "Its long tail helped it balance on two legs."
+    }
+  ],
+  "quiz": ["q-saturnalia-001", "q-saturnalia-002", "q-saturnalia-003"],
+  "tags": ["sauropodomorph", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/saturnalia-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/saturnalia.json), a simplified reconstruction. 1.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/saturnalia-call.mp3",
+      "description": "Soft, clicking trills.",
+      "credit": "dinoverse-saturnalia-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/saturnalia-footsteps.mp3",
+      "description": "Light, quick steps on two small feet.",
+      "credit": "dinoverse-saturnalia-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/saturnalia.webp"
+}

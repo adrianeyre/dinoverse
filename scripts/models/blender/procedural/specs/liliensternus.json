@@ -1,0 +1,53 @@
+{
+  "id": "liliensternus",
+  "name": "Liliensternus",
+  "length": 5.2,
+  "plan": "biped",
+  "foot": "theropod",
+  "call": "chirp",
+  "body": {
+    "bulk": 0.82,
+    "hip": 2.8,
+    "head": 1.4,
+    "head_h": 0.44,
+    "head_w": 0.27,
+    "snout": 0.3,
+    "arm": 1.1,
+    "neck": 1.7,
+    "neck_angle": 45,
+    "neck_r": 0.23,
+    "tail": 5.6,
+    "tail_r": 0.38,
+    "thigh_r": 0.36
+  },
+  "extras": [
+    {
+      "kind": "crest",
+      "outline": [
+        [0.25, 0.0],
+        [0.35, 0.3],
+        [0.55, 0.42],
+        [0.75, 0.28],
+        [0.92, 0.03]
+      ],
+      "thick": 0.05,
+      "x": [0.07, -0.07]
+    }
+  ],
+  "colours": {
+    "back": "#7c5a1e",
+    "side": "#b68a3c",
+    "belly": "#ecdcae",
+    "mottle": 0.28,
+    "accent": "#a03a22",
+    "accent2": "#e0a050",
+    "bands": {
+      "colour": "#5a3f12",
+      "period": 0.6,
+      "width": 0.25,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

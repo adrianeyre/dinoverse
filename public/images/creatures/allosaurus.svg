@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Allosaurus, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="250" ry="14" fill="#d9c9a3"/>
+  <g fill="#8a5a3c" stroke="#4a2e1c" stroke-width="3" stroke-linejoin="round">
+    <!-- long tail, held level -->
+    <path d="M245 170 C185 165 115 160 30 165 C100 182 180 200 250 215 Z"/>
+    <!-- back leg -->
+    <path d="M280 195 C292 235 285 270 298 320 L332 322 C326 298 326 268 316 248 C332 228 328 202 318 190 Z"/>
+    <!-- body -->
+    <path d="M235 168 C262 132 352 128 412 146 C442 156 448 196 424 220 C386 248 298 245 252 222 C232 208 225 184 235 168 Z"/>
+    <!-- front leg -->
+    <path d="M345 222 C355 252 348 284 356 322 L388 322 C380 294 384 260 376 228 Z"/>
+    <!-- neck and long, low head -->
+    <path d="M400 148 C424 122 446 104 480 98 C522 92 572 98 596 114 C604 124 600 136 586 140 L522 146 C510 160 484 172 452 182 Z"/>
+    <!-- lower jaw -->
+    <path d="M508 146 L588 142 C590 154 574 164 552 165 C532 166 516 160 508 146 Z"/>
+    <!-- arm with three clawed fingers -->
+    <path d="M432 186 C452 192 466 204 466 220 L458 222 C456 210 446 202 430 198 Z" stroke-width="2"/>
+  </g>
+  <!-- claws -->
+  <g fill="none" stroke="#4a2e1c" stroke-width="2.5" stroke-linecap="round">
+    <path d="M458 222 q2 8 -4 12 M463 221 q4 7 0 13 M467 218 q6 5 4 12"/>
+  </g>
+  <!-- horn above the eye -->
+  <path d="M528 98 L536 82 L546 97 Z" fill="#6b4329" stroke="#4a2e1c" stroke-width="2" stroke-linejoin="round"/>
+  <!-- stripes on the back -->
+  <g fill="none" stroke="#6b4329" stroke-width="4" stroke-linecap="round">
+    <path d="M300 140 l-8 22 M330 135 l-6 22 M360 135 l-4 22 M390 140 l-2 20 M200 168 l-6 14 M160 166 l-5 12"/>
+  </g>
+  <!-- teeth -->
+  <g fill="#fff8e6">
+    <path d="M528 146 l4 8 l4 -8 z"/><path d="M542 145 l4 8 l4 -8 z"/><path d="M556 144 l4 8 l4 -8 z"/><path d="M570 143 l3 7 l3 -7 z"/>
+  </g>
+  <circle cx="540" cy="108" r="6" fill="#1b1b1b"/>
+  <circle cx="542" cy="106" r="2" fill="#ffffff"/>
+</svg>

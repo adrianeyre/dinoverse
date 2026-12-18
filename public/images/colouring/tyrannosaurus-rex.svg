@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 664 384" role="img" aria-label="Tyrannosaurus rex colouring page"><title>Tyrannosaurus rex colouring page</title>
+  <g fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M250 175 C190 170 120 175 40 200 C110 205 190 215 255 220 Z"/>
+  <path d="M285 200 C300 240 290 270 300 320 L335 322 C330 300 330 270 320 250 C335 230 330 205 320 195 Z"/>
+  <path d="M240 170 C270 135 360 130 420 150 C450 160 455 200 430 225 C390 255 300 250 255 225 C235 210 228 185 240 170 Z"/>
+  <path d="M350 225 C360 255 352 285 360 322 L392 322 C385 295 388 262 380 232 Z"/>
+  <path d="M405 150 C430 120 455 100 490 95 C530 90 575 95 590 112 C600 125 595 140 580 146 L520 152 C510 165 485 175 455 185 Z"/>
+  <path d="M505 150 L582 148 C585 160 570 170 548 170 C530 170 515 164 505 150 Z"/>
+  <path d="M440 190 C455 195 462 205 458 215 L450 214 C450 206 444 200 436 198 Z" stroke-width="2.5"/>
+  </g>
+  <g fill="#ffffff">
+  <path d="M525 150 l4 8 l4 -8 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/><path d="M540 149 l4 8 l4 -8 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/><path d="M555 149 l4 8 l4 -8 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/><path d="M570 148 l3 7 l3 -7 z" stroke="#000000" stroke-width="1.75" stroke-linejoin="round"/>
+  </g>
+  <circle cx="545" cy="112" r="6" fill="#000000"/>
+  <circle cx="547" cy="110" r="2" fill="#ffffff"/>
+</svg>

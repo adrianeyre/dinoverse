@@ -1,0 +1,49 @@
+{
+  "id": "falcarius",
+  "name": "Falcarius",
+  "length": 4.0,
+  "plan": "biped",
+  "foot": "bird",
+  "call": "hoot",
+  "body": {
+    "bulk": 1.0,
+    "hip": 2.6,
+    "torso": 1.9,
+    "torso_tilt": 12,
+    "belly": 0.25,
+    "neck": 1.6,
+    "neck_angle": 55,
+    "neck_r": 0.28,
+    "head": 0.85,
+    "head_h": 0.38,
+    "head_w": 0.28,
+    "snout": 0.5,
+    "tail": 4.5,
+    "tail_r": 0.45,
+    "arm": 1.5,
+    "arm_r": 0.12,
+    "finger_len": 1.8,
+    "hand_claw": 1.6,
+    "toes": 4,
+    "arms_down": 0.4
+  },
+  "extras": [
+    {
+      "kind": "fuzz",
+      "z0": -2.0,
+      "z1": 2.5,
+      "n": 16,
+      "h": 0.25,
+      "r": 0.08
+    }
+  ],
+  "colours": {
+    "back": "#7c5a1e",
+    "side": "#b68a3c",
+    "belly": "#ecdcae",
+    "mottle": 0.28,
+    "feather": "#6b4f22",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84
+  }
+}

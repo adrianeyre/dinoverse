@@ -1,0 +1,122 @@
+{
+  "id": "timurlengia",
+  "name": "Timurlengia",
+  "pronunciation": {
+    "text": "TEE-moor-LENG-ee-ah",
+    "audio": "audio/names/timurlengia.mp3"
+  },
+  "meaning": "Named after Timur, a famous ruler of Central Asia",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 92,
+    "to": 90
+  },
+  "regions": ["Asia"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 3.5,
+    "heightM": 1.5,
+    "weightKg": 200
+  },
+  "stats": {
+    "speedKph": 40,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Timurlengia was a horse-sized cousin of T. rex from Uzbekistan, in Central Asia.",
+      "It had long legs and was probably a fast runner.",
+      "Its teeth were thin and sharp, like blades for slicing meat.",
+      "Its species name, euotica, means \"well-eared\", because it had very good hearing."
+    ],
+    "expert": [
+      "It lived about 90 million years ago and fills a 20 million year gap in the tyrannosaur fossil record.",
+      "Scans of its braincase show a long cochlea (the hearing part of the inner ear), so it could probably hear low sounds well.",
+      "It already had a big brain and keen senses, so tyrannosaurs seem to have got smart before they got big.",
+      "It is not a direct ancestor of T. rex, but T. rex's ancestors probably looked a lot like it."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/timurlengia.svg",
+    "alt": "A drawing of Timurlengia standing side-on on two long legs, a slim meat-eater with a long head, small arms, a long tail and a light covering of fuzz.",
+    "credit": "dinoverse-timurlengia-image"
+  },
+  "footprint": {
+    "file": "images/footprints/timurlengia.svg",
+    "alt": "A slim footprint with three narrow toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/timurlengia-life.glb",
+      "lod": "models/timurlengia-life-lod.glb",
+      "print": "models/print/timurlengia-life.stl",
+      "credit": "dinoverse-timurlengia-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.43, 1.44],
+      "fact": "Its inner ear was large, with a long part for hearing low sounds."
+    },
+    {
+      "id": "eye",
+      "label": "Eye",
+      "view": "life",
+      "position": [-0.13, 1.35, 1.34],
+      "fact": "Its brain shows it probably had keen eyesight and a good sense of smell."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.07, 1.17, 1.59],
+      "fact": "Its slim, blade-like teeth were good for slicing meat."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [0, 1.15, 0.39],
+      "fact": "Its back bones and other bones were found one by one, from several animals."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.2, 0.73, 0.34],
+      "fact": "Its long legs suggest it was a fast, nimble hunter."
+    }
+  ],
+  "quiz": ["q-timurlengia-001", "q-timurlengia-002", "q-timurlengia-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/timurlengia-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/timurlengia.json), a simplified reconstruction. 3.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/timurlengia.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/timurlengia-call.mp3",
+      "description": "Low, booming hoots.",
+      "credit": "dinoverse-timurlengia-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/timurlengia-footsteps.mp3",
+      "description": "Quick, light steps on two long legs.",
+      "credit": "dinoverse-timurlengia-sounds"
+    }
+  }
+}

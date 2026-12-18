@@ -1,0 +1,129 @@
+{
+  "id": "segisaurus",
+  "name": "Segisaurus",
+  "pronunciation": {
+    "text": "SAY-ghee-SORE-us",
+    "audio": "audio/names/segisaurus.mp3"
+  },
+  "meaning": "Tsegi Canyon lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 195,
+    "to": 185
+  },
+  "regions": ["North America"],
+  "habitat": "desert",
+  "size": {
+    "lengthM": 1,
+    "heightM": 0.5,
+    "weightKg": 5
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Segisaurus was a small meat-eater about 1 m long, about the size of a goose.",
+      "It is named after Tsegi Canyon in Arizona, USA, where it was found.",
+      "It lived among sand dunes and probably ate insects.",
+      "Its only skeleton was found in 1933 by Max Littlesalt, a Navajo man who kept animals in the canyon."
+    ],
+    "expert": [
+      "It had a furcula (wishbone), like a bird's. It was one of the first non-bird dinosaurs found with one.",
+      "For years people thought its bones were solid. A 2005 study showed they were hollow, like Coelophysis's.",
+      "It was found lying like a sitting hen, and may have been buried by sand.",
+      "No skull has been found, and it is the only dinosaur ever dug up in Tsegi Canyon."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/segisaurus.svg",
+    "alt": "A drawing of Segisaurus standing side-on on two long legs, a small, slim meat-eater with a long, flexible neck, fairly long arms and a long tail.",
+    "credit": "dinoverse-segisaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/segisaurus.svg",
+    "alt": "A small footprint with three slender, clawed toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/segisaurus-life.glb",
+      "lod": "models/segisaurus-life-lod.glb",
+      "print": "models/print/segisaurus-life.stl",
+      "credit": "dinoverse-segisaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.02, 0.34, 0.33],
+      "fact": "It had a long, flexible neck, like a bird's."
+    },
+    {
+      "id": "belly",
+      "label": "Wishbone",
+      "view": "life",
+      "position": [-0.04, 0.25, 0.16],
+      "fact": "Its chest had a wishbone (furcula), the same bone birds have."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.04, 0.2, 0.23],
+      "fact": "Its arms were fairly long for a small meat-eater."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.05, 0.22, 0.12],
+      "fact": "Its powerful legs were long compared with its body."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.05, 0.02, 0.13],
+      "fact": "It walked on three toes."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.02, 0.28, -0.18],
+      "fact": "It had a long tail for balance."
+    }
+  ],
+  "quiz": ["q-segisaurus-001", "q-segisaurus-002", "q-segisaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/segisaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/segisaurus.json), a simplified reconstruction. 1 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/segisaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/segisaurus-call.mp3",
+      "description": "Thin, high chirps and peeps.",
+      "credit": "dinoverse-segisaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/segisaurus-footsteps.mp3",
+      "description": "Quick, light pattering on two feet.",
+      "credit": "dinoverse-segisaurus-sounds"
+    }
+  }
+}

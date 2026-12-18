@@ -1,0 +1,122 @@
+{
+  "id": "hylaeosaurus",
+  "name": "Hylaeosaurus",
+  "pronunciation": {
+    "text": "hy-LEE-oh-SOR-us",
+    "audio": "audio/names/hylaeosaurus.mp3"
+  },
+  "meaning": "Woodland lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 140,
+    "to": 136
+  },
+  "regions": ["Europe"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 5,
+    "heightM": 1.5,
+    "weightKg": 2000
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 4
+  },
+  "facts": {
+    "easy": [
+      "Hylaeosaurus was one of the first three animals ever called dinosaurs.",
+      "It was found in 1832, after a blast in a quarry in Sussex, England.",
+      "It had long, sharp spikes on its shoulders.",
+      "It was about 5 m long and ate plants."
+    ],
+    "expert": [
+      "Gideon Mantell named it in 1833. Its species name, armatus, means \"armed\", because of its spikes and plates.",
+      "Richard Owen used it as one of the three founding genera (groups of species) when he named the Dinosauria in 1842.",
+      "It is an ankylosaur (armoured dinosaur), but scientists still argue whether it was a nodosaurid (club-less kind) or an early ankylosaurid.",
+      "The holotype (the fossil the name is based on) is still in its block of rock at the Natural History Museum in London. Most of its head is missing."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/hylaeosaurus.svg",
+    "alt": "A drawing of Hylaeosaurus standing side-on, a low, wide armoured dinosaur on four short legs, with long spikes sticking out from its shoulders, rows of bony plates on its back and a long tail with no club.",
+    "credit": "dinoverse-hylaeosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/hylaeosaurus.svg",
+    "alt": "A wide, rounded footprint with three short, blunt toes, and a smaller hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/hylaeosaurus-life.glb",
+      "lod": "models/hylaeosaurus-life-lod.glb",
+      "print": "models/print/hylaeosaurus-life.stl",
+      "credit": "dinoverse-hylaeosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "spikes",
+      "label": "Shoulder spikes",
+      "view": "life",
+      "position": [-0.58, 0.79, 1.28],
+      "fact": "It had at least three long spikes on each shoulder. The longest was over 40 cm long!"
+    },
+    {
+      "id": "armour",
+      "label": "Armour",
+      "view": "life",
+      "position": [-0.17, 1.26, -0.39],
+      "fact": "Bony plates called osteoderms protected its back, like a suit of armour."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.15, 2.11],
+      "fact": "Only a few broken pieces of its skull have been found, so its head shape is a guess."
+    },
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.15, 0.78, 2.26],
+      "fact": "It probably had a beak for snipping low-growing plants."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.14, 0.87, -1.29],
+      "fact": "It had no tail club. Its tail was probably covered in rows of small plates."
+    }
+  ],
+  "quiz": ["q-hylaeosaurus-001", "q-hylaeosaurus-002", "q-hylaeosaurus-003"],
+  "tags": ["armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/hylaeosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/hylaeosaurus.json), a simplified reconstruction. 5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/hylaeosaurus-call.mp3",
+      "description": "Low, rumbling grunts and snorts, like a big tortoise mixed with a pig.",
+      "credit": "dinoverse-hylaeosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/hylaeosaurus-footsteps.mp3",
+      "description": "Slow, heavy, thudding steps on four short legs.",
+      "credit": "dinoverse-hylaeosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/hylaeosaurus.webp"
+}

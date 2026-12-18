@@ -1,0 +1,129 @@
+{
+  "id": "aquilops",
+  "name": "Aquilops",
+  "pronunciation": {
+    "text": "ACK-will-ops",
+    "audio": "audio/names/aquilops.mp3"
+  },
+  "meaning": "Eagle face",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 109,
+    "to": 104
+  },
+  "regions": ["North America"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 0.6,
+    "heightM": 0.2,
+    "weightKg": 1.5
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Aquilops was a tiny plant-eater from Montana, USA, about the size of a house cat.",
+      "Its name means \"eagle face\", because of its hooked, bird-like beak.",
+      "It was an early relative of Triceratops.",
+      "It is known from just one small skull, about the size of a lemon."
+    ],
+    "expert": [
+      "It is one of the oldest known ceratopsians from North America, about 40 million years older than Triceratops.",
+      "Its closest relatives lived in Asia, so its ancestors probably crossed from Asia, perhaps over a land bridge.",
+      "Its beak tip hooked down at nearly a right angle. A small bump on the front of the beak is found in no other known ceratopsian.",
+      "Scott Madsen found the skull in 1997. At first he thought it belonged to another dinosaur, Zephyrosaurus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/aquilops.svg",
+    "alt": "A drawing of Aquilops standing side-on on two legs, a tiny plant-eater with a rounded head, a small hooked beak, short arms and a long, tapering tail.",
+    "credit": "dinoverse-aquilops-image"
+  },
+  "footprint": {
+    "file": "images/footprints/aquilops.svg",
+    "alt": "A tiny footprint with three short, slim toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/aquilops-life.glb",
+      "lod": "models/aquilops-life-lod.glb",
+      "print": "models/print/aquilops-life.stl",
+      "credit": "dinoverse-aquilops-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "beak-hook",
+      "label": "Hooked beak",
+      "view": "life",
+      "position": [0, 0.18, 0.3],
+      "fact": "Its upper beak hooked sharply downwards, like an eagle's."
+    },
+    {
+      "id": "snout",
+      "label": "Beak bump",
+      "view": "life",
+      "position": [0, 0.19, 0.3],
+      "fact": "A small bump on the front of its beak is found in no other known ceratopsian."
+    },
+    {
+      "id": "mouth",
+      "label": "Mouth",
+      "view": "life",
+      "position": [-0.01, 0.18, 0.27],
+      "fact": "It used its hooked beak to nip at plants."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.23, 0.25],
+      "fact": "Its whole skull was only about 8 cm long, and triangular when seen from above."
+    },
+    {
+      "id": "frill",
+      "label": "Frill",
+      "view": "life",
+      "position": [-0.01, 0.23, 0.22],
+      "fact": "The back of its skull is missing, so the size of its frill is a guess."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.04, 0.12, 0.08],
+      "fact": "It probably walked on two legs."
+    }
+  ],
+  "quiz": ["q-aquilops-001", "q-aquilops-002", "q-aquilops-003"],
+  "tags": ["ceratopsian"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/aquilops-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/aquilops.json), a simplified reconstruction. 0.6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/aquilops.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/aquilops-call.mp3",
+      "description": "Soft chirps and squeaks.",
+      "credit": "dinoverse-aquilops-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/aquilops-footsteps.mp3",
+      "description": "Tiny, quick pattering steps.",
+      "credit": "dinoverse-aquilops-sounds"
+    }
+  }
+}

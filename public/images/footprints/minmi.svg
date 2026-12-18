@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A small, neat footprint with three blunt, spread toes, and a little rounded hand print with stubby fingers in front of it">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="56" rx="30" ry="18"/>
+    <circle cx="72" cy="40" r="7"/><circle cx="88" cy="30" r="7"/><circle cx="104" cy="27" r="7"/><circle cx="120" cy="31" r="7"/><circle cx="132" cy="42" r="6"/>
+    <path d="M70 160 C70 132 130 132 130 160 C130 192 116 204 100 204 C84 204 70 192 70 160 Z"/>
+    <ellipse cx="66" cy="120" rx="12" ry="22" transform="rotate(-24 66 120)"/>
+    <ellipse cx="100" cy="104" rx="12" ry="24"/>
+    <ellipse cx="134" cy="120" rx="12" ry="22" transform="rotate(24 134 120)"/>
+  </g>
+</svg>

@@ -1,0 +1,149 @@
+/* Shared pieces for Guess the Dino and Footprint Tracker. */
+.footprint {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* On the black high-contrast background the prints are drawn white. */
+:global(:root[data-contrast='high']) .footprint {
+  filter: brightness(0) invert(1);
+}
+
+/*
+ * The answer choices: three to a row on a wide screen and two on a phone, so six options make
+ * full rows. Four make two pairs. An odd last row is centred, never left with an empty slot.
+ */
+.choices {
+  --per-row: 3;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gap-controls);
+  margin: var(--gap-controls) 0 var(--gap-block);
+  padding: 0;
+  list-style: none;
+}
+
+.choices > li {
+  flex: 0 0 calc((100% - (var(--per-row) - 1) * var(--gap-controls)) / var(--per-row));
+  min-width: 0;
+}
+
+.choices[data-count='4'],
+.choices[data-count='2'] {
+  --per-row: 2;
+}
+
+@media (max-width: 40rem) {
+  .choices {
+    --per-row: 2;
+  }
+}
+
+.choice {
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 100%;
+  height: 100%;
+  min-height: var(--tap-target);
+  padding: var(--inset-tile);
+  border-radius: var(--radius-md);
+  text-align: center;
+  gap: var(--gap-inline);
+}
+
+.choice[data-tried='true'] {
+  cursor: default;
+  border-style: dashed;
+  color: var(--color-text-muted);
+  background: var(--color-surface-alt);
+}
+
+.choice[data-tried='true'] .choicePicture {
+  opacity: 0.45;
+}
+
+.choicePicture {
+  width: 100%;
+  max-height: 6rem;
+  object-fit: contain;
+  /* Concentric with the button: its radius minus the 12px inset. */
+  border-radius: calc(var(--radius-md) - var(--space-3));
+}
+
+/* Long names (Pachycephalosaurus) break at a syllable with a hyphen, not mid-letter. */
+.choiceName {
+  font-size: var(--font-size-md);
+  line-height: 1.2;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 40rem) {
+  .choiceName {
+    font-size: var(--font-size-sm);
+  }
+}
+
+.notThis {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+}
+
+.reveal {
+  display: grid;
+  justify-items: center;
+  gap: var(--gap-controls);
+  text-align: center;
+}
+
+.reveal h2 {
+  margin: 0;
+  font-size: var(--font-size-xl);
+}
+
+.reveal h2:focus {
+  outline: none;
+}
+
+.revealPicture {
+  width: min(100%, 24rem);
+  max-height: 16rem;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gap-controls);
+  margin-top: var(--gap-controls);
+}
+
+.progress {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-weight: var(--font-weight-bold);
+}
+
+.prompt {
+  margin: var(--gap-pair) 0 var(--gap-block);
+  font-size: var(--font-size-lg);
+}
+
+.prompt:focus {
+  outline: none;
+}
+
+.feedback {
+  min-height: 1.6em;
+  margin: var(--gap-controls) 0;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+}

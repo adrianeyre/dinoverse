@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 664 384" role="img" aria-label="Therizinosaurus colouring page"><title>Therizinosaurus colouring page</title>
+  <g fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M272 214 C262 246 270 268 284 280 L278 322 L304 324 L310 276 C302 260 304 240 308 220 Z" fill="#ffffff"/>
+  <path d="M232 210 C180 220 120 236 70 262 C130 254 190 246 244 240 Z"/>
+  <path d="M226 214 C228 160 280 118 340 112 C380 108 400 130 398 170 C396 220 360 262 300 266 C254 268 224 248 226 214 Z"/>
+  <path d="M300 222 C290 254 298 276 314 288 L306 322 L336 324 L342 284 C332 266 334 246 338 226 Z"/>
+  <path d="M354 122 C372 96 392 72 412 54 C424 44 436 40 448 42 L452 62 C440 66 430 76 418 92 C404 112 392 136 384 160 Z"/>
+  <path d="M440 44 C452 32 474 32 490 40 C506 44 520 50 530 58 C524 64 512 66 496 66 L462 66 C450 64 442 58 440 44 Z"/>
+  </g>
+  <g fill="#ffffff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M370 140 C396 150 416 170 424 196 L430 214 L414 216 C406 196 394 178 376 166 Z"/>
+  </g>
+  <g fill="#ffffff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M414 212 C420 240 418 270 404 300 C414 274 414 246 406 216 Z"/>
+  <path d="M422 212 C432 242 434 274 424 306 C430 276 428 246 416 214 Z"/>
+  <path d="M428 210 C442 236 448 266 444 296 C444 266 438 240 422 214 Z"/>
+  </g>
+  <g fill="#ffffff" stroke="#000000" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M272 320 L310 318 L312 326 L270 326 Z"/>
+  <path d="M302 320 L346 318 L348 326 L300 326 Z"/>
+  </g>
+  <circle cx="474" cy="46" r="5" fill="#000000"/>
+  <circle cx="475" cy="44" r="1.8" fill="#ffffff"/>
+</svg>

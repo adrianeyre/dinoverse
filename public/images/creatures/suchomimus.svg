@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Suchomimus, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="260" ry="14" fill="#d9c9a3"/>
+  <!-- low ridge on the back, highest over the hips -->
+  <path d="M190 176 C220 140 260 128 300 132 C340 136 380 150 410 172 Z" fill="#8a7448" stroke="#4a3c22" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#a58c5c" stroke="#4a3c22" stroke-width="3" stroke-linejoin="round">
+    <!-- long tail -->
+    <path d="M226 172 C170 168 110 170 30 186 C100 198 170 212 232 218 Z"/>
+    <!-- far leg -->
+    <path d="M262 206 C274 242 266 276 280 320 L310 322 C304 298 304 270 296 250 C306 230 304 208 294 196 Z" fill="#8f7850"/>
+    <!-- body -->
+    <path d="M214 172 C244 146 340 142 400 160 C430 170 434 204 410 222 C372 244 280 244 236 224 C214 212 206 188 214 172 Z"/>
+    <!-- near leg -->
+    <path d="M294 216 C310 250 300 284 312 322 L344 322 C336 294 340 262 334 230 Z"/>
+    <!-- neck -->
+    <path d="M388 166 C410 146 432 128 458 122 L476 128 C470 150 448 176 420 196 Z"/>
+    <!-- long, narrow crocodile-like snout -->
+    <path d="M448 122 C470 112 496 114 520 120 L604 128 C614 130 614 140 604 142 L516 146 C496 148 476 148 456 150 Z"/>
+    <!-- strong arm -->
+    <path d="M404 196 C424 204 440 222 444 244 L434 246 C428 228 416 214 400 208 Z" stroke-width="2"/>
+  </g>
+  <!-- big thumb claw and fingers -->
+  <g fill="none" stroke="#4a3c22" stroke-width="3" stroke-linecap="round">
+    <path d="M434 246 q-4 12 4 18 M440 246 q2 9 -2 14 M445 243 q6 6 3 13"/>
+  </g>
+  <!-- bands -->
+  <g fill="none" stroke="#6b5a3a" stroke-width="5" stroke-linecap="round">
+    <path d="M270 150 l-4 22 M300 146 l-2 24 M330 148 l0 22 M360 152 l2 18 M190 174 l-3 14 M150 176 l-3 12"/>
+  </g>
+  <!-- teeth -->
+  <g fill="#fff8e6">
+    <path d="M530 145 l3 6 l3 -6 z"/><path d="M546 144 l3 6 l3 -6 z"/><path d="M562 143 l3 6 l3 -6 z"/><path d="M578 142 l3 6 l3 -6 z"/><path d="M594 141 l3 7 l3 -7 z"/>
+  </g>
+  <circle cx="470" cy="126" r="5" fill="#1b1b1b"/>
+  <circle cx="471" cy="124" r="1.6" fill="#ffffff"/>
+</svg>

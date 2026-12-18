@@ -1,0 +1,122 @@
+{
+  "id": "unenlagia",
+  "name": "Unenlagia",
+  "pronunciation": {
+    "text": "OON-en-LAHG-ee-ah",
+    "audio": "audio/names/unenlagia.mp3"
+  },
+  "meaning": "Half bird",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 90,
+    "to": 88
+  },
+  "regions": ["South America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 2.5,
+    "heightM": 1.2,
+    "weightKg": 30
+  },
+  "stats": {
+    "speedKph": 40,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Unenlagia was a bird-like meat-eater from Argentina.",
+      "Its name means \"half bird\" in Mapudungun, the language of the Mapuche people.",
+      "It was about 2.5 m long, with long legs and a long tail.",
+      "No skull has been found, but its relatives had long, narrow snouts."
+    ],
+    "expert": [
+      "Its hip bone looks very like that of Archaeopteryx, one of the earliest birds.",
+      "Its shoulder let its arms move through a wide range. Some scientists thought it could flap them, but others disagree.",
+      "It belongs to a group of South American raptors called unenlagiines, with Buitreraptor and Austroraptor.",
+      "Size estimates range from about 2 m to over 3 m, because mostly its legs and hips are known."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/unenlagia.svg",
+    "alt": "A drawing of Unenlagia standing side-on on two long legs, a bird-like dinosaur with a narrow head, long feathered arms folded like wings, a feathered tail fan and a light coat of fuzz.",
+    "credit": "dinoverse-unenlagia-image"
+  },
+  "footprint": {
+    "file": "images/footprints/unenlagia.svg",
+    "alt": "A slim, bird-like footprint with three narrow toes and a small back toe.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/unenlagia-life.glb",
+      "lod": "models/unenlagia-life-lod.glb",
+      "print": "models/print/unenlagia-life.stl",
+      "credit": "dinoverse-unenlagia-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.17, 1.07],
+      "fact": "No skull has been found; its head is based on long-snouted relatives like Buitreraptor."
+    },
+    {
+      "id": "wings",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.16, 0.4, 0.52],
+      "fact": "Its shoulder let its arms move widely. Some scientists think it could flap them."
+    },
+    {
+      "id": "tail-feathers",
+      "label": "Tail feathers",
+      "view": "life",
+      "position": [-0.07, 0.74, -1.05],
+      "fact": "No feathers were found with it; the tail fan on our model is a guess based on bird-like relatives."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.1, 0.87, 0.24],
+      "fact": "Its hip bone is very like that of the early bird Archaeopteryx."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.14, 0.61, 0.37],
+      "fact": "Its long legs are the best-known part of its skeleton."
+    }
+  ],
+  "quiz": ["q-unenlagia-001", "q-unenlagia-002", "q-unenlagia-003"],
+  "tags": ["theropod", "feathered"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/unenlagia-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/unenlagia.json), a simplified reconstruction. 2.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/unenlagia.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/unenlagia-call.mp3",
+      "description": "Sharp chirps and clicks.",
+      "credit": "dinoverse-unenlagia-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/unenlagia-footsteps.mp3",
+      "description": "Light, quick, springy steps.",
+      "credit": "dinoverse-unenlagia-sounds"
+    }
+  }
+}

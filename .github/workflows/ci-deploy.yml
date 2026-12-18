@@ -1,0 +1,135 @@
+# Builds, checks and deploys Dinoverse to GitHub Pages (PRD §12.3, ADR 0001, ADR 0005).
+# Every CI gate must pass before Pages deploys. Pull requests run the same checks without deploying.
+#
+# Every check runs as its own parallel job, and the unit and end-to-end tests are sharded, so the
+# whole run takes about as long as its slowest shard (aim: under 5 minutes). On main the Pages
+# build runs alongside the checks, so deploy can start as soon as they all pass.
+name: CI and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-deploy-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  checks:
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: ESLint
+            run: npx eslint .
+          - name: Prettier
+            run: npx prettier --check .
+          - name: Type-check
+            run: npm run typecheck
+          # CI gates 1–3, 5 and 6 (PRD §9.2b): content schema, credit coverage, AR scale (±5%),
+          # solid and manifold 3D-print files, small CC0 or self-made audio.
+          - name: 'Gates 1–3, 5, 6'
+            run: npm run check:gates
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+      - run: ${{ matrix.run }}
+
+  unit:
+    name: Unit tests (${{ matrix.shard }}/3)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+      - run: npx vitest run --shard=${{ matrix.shard }}/3
+
+  # The Pages build. Full history without old file contents, so the sitemap's lastmod dates come
+  # from git (ADR 0009). Gate 4 warns at 700 MB (still deploys), fails at 900 MB, and lists the
+  # 10 largest files.
+  build:
+    name: Build and size budget
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          filter: blob:none
+      - uses: ./.github/actions/setup
+      - run: npm run build
+      - name: 'Gate 4: published size budget'
+        run: npm run check:size
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  # Each shard builds its own copy of the site (a few seconds) rather than downloading the
+  # ~800 MB dist folder. A shallow checkout is fine here: the sitemap just dates pages today.
+  # Runners have no GPU, so every 3D page draws WebGL on the CPU (SwiftShader). One test at a time
+  # per runner keeps frame-rate, drag and timing checks from starving each other, and more shards
+  # make up the time.
+  e2e:
+    name: End-to-end (${{ matrix.shard }}/12)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          playwright: 'true'
+      - run: npm run build
+      - run: npx playwright test --shard=${{ matrix.shard }}/12 --workers=1
+      - name: Upload Playwright report
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report-${{ matrix.shard }}
+          path: |
+            playwright-report
+            test-results
+          retention-days: 7
+
+  # One check for branch protection, passing only when every job above passed.
+  ci:
+    name: CI passed
+    if: always()
+    needs: [checks, unit, build, e2e]
+    runs-on: ubuntu-latest
+    steps:
+      - if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') || contains(needs.*.result, 'skipped')
+        run: exit 1
+      - run: echo "Every check passed."
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: ci
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

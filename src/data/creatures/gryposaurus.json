@@ -1,0 +1,122 @@
+{
+  "id": "gryposaurus",
+  "name": "Gryposaurus",
+  "pronunciation": {
+    "text": "GRIP-oh-SOR-us",
+    "audio": "audio/names/gryposaurus.mp3"
+  },
+  "meaning": "Hook-nosed lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 80,
+    "to": 75
+  },
+  "regions": ["North America"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 8,
+    "heightM": 2.6,
+    "weightKg": 3000
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Gryposaurus was a duck-billed dinosaur with a big bump on its nose.",
+      "Its name means \"hook-nosed lizard\".",
+      "It was about 8 m long and ate tough plants.",
+      "It lived in what is now Canada and the USA."
+    ],
+    "expert": [
+      "Its nose bones formed a tall arch, like a Roman nose. It may have been used for display or pushing contests.",
+      "Skin impressions show a row of pointed scales along its back and larger, limpet-shaped scales on its sides and tail.",
+      "Its jaws held hundreds of teeth that were always being replaced, for grinding plants.",
+      "It was named by Lawrence Lambe in 1914, from a skull found along the Red Deer River in Alberta."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/gryposaurus.svg",
+    "alt": "A drawing of Gryposaurus standing side-on on four legs, a duck-billed plant-eater with a long head, a big hump on its snout, a thick neck, strong back legs and a long, deep tail.",
+    "credit": "dinoverse-gryposaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/gryposaurus.svg",
+    "alt": "A wide footprint with three short, rounded toes, and a small hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/gryposaurus-life.glb",
+      "lod": "models/gryposaurus-life-lod.glb",
+      "print": "models/print/gryposaurus-life.stl",
+      "credit": "dinoverse-gryposaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "nose",
+      "label": "Nose arch",
+      "view": "life",
+      "position": [-0.01, 1.57, 3.99],
+      "fact": "The bony arch on its snout made a big \"Roman nose\"."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.22, 1.63, 3.59],
+      "fact": "Hundreds of teeth packed into its jaws ground up tough plants."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.3, 1.8, 2.56],
+      "fact": "It could feed from the ground up to about 4 m high."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [0, 2.61, 0.76],
+      "fact": "A row of flat, pointed scales ran down the middle of its back."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.23, 1.97, -1.9],
+      "fact": "Limpet-shaped scales up to about 4 cm long covered its sides and tail."
+    }
+  ],
+  "quiz": ["q-gryposaurus-001", "q-gryposaurus-002", "q-gryposaurus-003"],
+  "tags": ["ornithopod", "hadrosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/gryposaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/gryposaurus.json), a simplified reconstruction. 8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/gryposaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/gryposaurus-call.mp3",
+      "description": "Loud, deep honks.",
+      "credit": "dinoverse-gryposaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/gryposaurus-footsteps.mp3",
+      "description": "Heavy, steady steps on two or four feet.",
+      "credit": "dinoverse-gryposaurus-sounds"
+    }
+  }
+}

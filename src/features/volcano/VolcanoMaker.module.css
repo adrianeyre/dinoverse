@@ -1,0 +1,436 @@
+/* Volcano Maker (V-M5): the Volcano large on top, big tabs below, chunky sliders and buttons. */
+
+/* What the Volcano does on the left, how you look at it on the right, one gap throughout. */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-controls);
+}
+
+.toolbarMain,
+.toolbarEnd {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+}
+
+.toolbarEnd {
+  margin-inline-start: auto;
+}
+
+/*
+ * On a phone: Erupt! gets the whole first row, then two even buttons per row, so no button
+ * sits alone at a ragged length.
+ */
+@media (max-width: 30rem) {
+  .toolbar,
+  .toolbarMain,
+  .toolbarEnd {
+    flex: 1 1 100%;
+  }
+
+  .toolbarMain > *,
+  .toolbarEnd > * {
+    flex: 1 1 0;
+    justify-content: center;
+    padding-inline: var(--space-3);
+    font-size: var(--font-size-sm);
+  }
+
+  .toolbarMain > .erupt {
+    flex-basis: 100%;
+  }
+}
+
+/* The Volcano is the star: a tall stage, taller on big screens. */
+.stage {
+  height: min(72vh, 44rem);
+  min-height: 18rem;
+  background: #10131c;
+}
+
+button.erupt {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-size: var(--font-size-md);
+}
+
+/* One step darker under the pointer, never a grey swap. */
+button.erupt:hover {
+  background: color-mix(in srgb, var(--color-accent) 88%, var(--color-text));
+}
+
+.describe {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-controls);
+  margin-bottom: var(--gap-block);
+  padding: var(--inset-card);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+}
+
+.describe p {
+  flex: 1 1 20rem;
+  margin: 0;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+}
+
+.captions {
+  display: flex;
+  gap: var(--gap-inline);
+  align-items: flex-start;
+  margin: 0 0 var(--gap-controls);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+/* Centres the 18px icon on the first line of the 16px caption. */
+.captionIcon {
+  flex: none;
+  margin-top: 3px;
+}
+
+.honesty {
+  margin: 0 0 var(--gap-controls);
+  padding: var(--inset-card);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  background: var(--color-accent-soft);
+}
+
+.layout {
+  display: grid;
+  gap: var(--gap-block) var(--space-6);
+  align-items: start;
+}
+
+@media (min-width: 64rem) {
+  .layout {
+    grid-template-columns: minmax(0, 1.6fr) minmax(16rem, 1fr);
+  }
+}
+
+.saveArea {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-block);
+  min-width: 0;
+}
+
+/* The save column is narrow, so its buttons stack at full width rather than wrapping raggedly. */
+.nameRow > button,
+.saveActions > * {
+  flex: 1 1 100%;
+  justify-content: center;
+}
+
+/* Tabs (ARIA tabs pattern) */
+.tabs {
+  min-width: 0;
+}
+
+.tabList {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap-inline);
+  margin-bottom: var(--gap-controls);
+}
+
+@media (min-width: 40rem) {
+  .tabList {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+/* A tab: its icon over its name, a rounded tile (not a pill, as it holds two lines). */
+button.tab {
+  flex-direction: column;
+  gap: var(--gap-pair);
+  min-height: 4.5rem;
+  padding: var(--space-2);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  line-height: 1.3;
+  box-shadow: none;
+}
+
+button.tab:hover {
+  background: var(--color-surface-alt);
+}
+
+button.tab[aria-selected='true'] {
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
+  box-shadow: inset 0 -4px 0 var(--color-primary);
+  font-weight: var(--font-weight-heavy);
+}
+
+.tabIcon {
+  color: var(--color-primary);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-block);
+  padding: var(--inset-panel);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.panel[hidden] {
+  display: none;
+}
+
+.panel:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-focus);
+  outline-offset: 4px;
+}
+
+button.card {
+  min-height: 7rem;
+}
+
+/* A tile's picture: a Volcano drawing or a setting's emoji, centred at picture size. */
+.cardArt {
+  display: grid;
+  place-items: center;
+  min-height: 4.5rem;
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.card :global(.volcano-art),
+.factCard :global(.volcano-art) {
+  display: block;
+  width: 100%;
+  max-width: 8rem;
+  height: auto;
+}
+
+button.number {
+  min-width: 3.5rem;
+  font-size: var(--font-size-lg);
+}
+
+.funTag {
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--color-accent-soft);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+}
+
+.hint {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+}
+
+/* Chunky sliders: a thick track and a big thumb, at least 48 px to grab. */
+.slider label {
+  display: block;
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-heavy);
+}
+
+.sliderValue {
+  color: var(--color-primary);
+}
+
+.slider input[type='range'] {
+  display: block;
+  width: 100%;
+  height: var(--tap-target);
+  margin: var(--space-1) 0 0;
+  background: transparent;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+  appearance: none;
+}
+
+.slider input[type='range']::-webkit-slider-runnable-track {
+  height: 14px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-sunken);
+  border: 2px solid var(--color-border);
+}
+
+.slider input[type='range']::-moz-range-track {
+  height: 14px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-sunken);
+  border: 2px solid var(--color-border);
+}
+
+.slider input[type='range']::-webkit-slider-thumb {
+  width: 40px;
+  height: 40px;
+  margin-top: -15px;
+  border: 4px solid var(--color-surface);
+  border-radius: 50%;
+  background: var(--color-primary);
+  box-shadow: 0 0 0 2px var(--color-primary);
+  appearance: none;
+}
+
+.slider input[type='range']::-moz-range-thumb {
+  width: 34px;
+  height: 34px;
+  border: 4px solid var(--color-surface);
+  border-radius: 50%;
+  background: var(--color-primary);
+  box-shadow: 0 0 0 2px var(--color-primary);
+}
+
+.slider input[type='range']:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-focus);
+  outline-offset: 4px;
+}
+
+.switchRow {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-inline);
+}
+
+.switch {
+  width: 2rem;
+  height: 2rem;
+  min-height: 2rem;
+  margin: var(--space-2);
+  accent-color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.switchLabel {
+  display: flex;
+  flex-direction: column;
+  min-height: var(--tap-target);
+  justify-content: center;
+  gap: var(--gap-pair);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.3;
+}
+
+.fact {
+  padding: var(--inset-card);
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.fact h3 {
+  margin-top: 0;
+}
+
+.fact p {
+  margin: 0 0 var(--gap-controls);
+}
+
+.example {
+  color: var(--color-text-muted);
+}
+
+.rewards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-controls);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* A reward: the Badge's emoji in an art panel, then the news. */
+.toast {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--inset-tile);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.35;
+}
+
+.toastArt {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  /* Concentric with the card: its radius minus the 12px inset (and its 2px border). */
+  border-radius: calc(var(--radius-md) - var(--inset-tile) + 2px);
+  background: var(--color-accent-soft);
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.didYouKnow {
+  margin-top: var(--gap-section);
+  padding: var(--inset-panel);
+  border-radius: var(--radius-lg);
+  background: var(--color-primary-soft);
+}
+
+.didYouKnow h2 {
+  display: flex;
+  gap: var(--gap-inline);
+  align-items: center;
+  margin-top: 0;
+}
+
+.didYouKnow p {
+  max-width: var(--measure);
+}
+
+.headingIcon {
+  flex: none;
+  color: var(--color-primary);
+}
+
+/* No WebGL2 (V-M8) */
+.fallback {
+  margin-bottom: var(--gap-block);
+  padding: var(--inset-card);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-alt);
+}
+
+.factCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: var(--gap-grid);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.factCard {
+  padding: var(--inset-card);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.factCard h2 {
+  margin: var(--gap-controls) 0 var(--gap-pair);
+  font-size: var(--font-size-lg);
+}
+
+/* A hint under a row of tiles keeps a clear gap from them. */
+.panel fieldset > .hint {
+  margin-top: var(--gap-controls);
+}

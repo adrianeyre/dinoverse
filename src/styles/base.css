@@ -1,0 +1,258 @@
+@import '@fontsource/nunito/latin-400.css';
+@import '@fontsource/nunito/latin-700.css';
+@import '@fontsource/nunito/latin-800.css';
+@import '@fontsource/baloo-2/latin-700.css';
+@import '@fontsource/baloo-2/latin-800.css';
+@import './tokens.css';
+@import './print.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  /* Nothing scrolled into view hides behind the pinned footer (WCAG 2.4.11 Focus Not Obscured). */
+  scroll-padding-bottom: calc(var(--site-footer-height) + var(--space-4));
+  scroll-padding-top: var(--space-4);
+}
+
+:root[data-contrast='high'] {
+  color-scheme: dark;
+}
+
+/* The page behind an open modal dialog stays still. */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  line-height: var(--line-height-heading);
+  font-weight: var(--font-weight-heavy);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  margin: 0 0 var(--space-3);
+}
+
+p,
+li,
+dd {
+  text-wrap: pretty;
+}
+
+::selection {
+  background: var(--color-accent-soft);
+  color: var(--color-text);
+}
+
+h1 {
+  font-size: var(--font-size-xxl);
+}
+
+/* A page's opening line sits close under its title, then the page gets a full block of air. */
+h1 + p {
+  max-width: var(--measure);
+  margin-bottom: var(--gap-block);
+}
+
+h2 {
+  font-size: var(--font-size-xl);
+}
+
+h3 {
+  font-size: var(--font-size-lg);
+}
+
+p {
+  margin: 0 0 var(--space-4);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Links and buttons: 48×48px minimum tap target and a clear focus ring (PRD §11.2). */
+a {
+  color: var(--color-link);
+  font-weight: var(--font-weight-bold);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 0.14em;
+}
+
+a,
+button,
+[role='button'],
+input,
+select {
+  min-height: var(--tap-target);
+}
+
+a:not(.inline),
+button,
+[role='button'] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--tap-target);
+}
+
+button,
+.button {
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-5);
+  border: 2px solid transparent;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font: inherit;
+  font-weight: var(--font-weight-bold);
+  line-height: 1.25;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: var(--shadow-button);
+  touch-action: manipulation;
+  transition:
+    background-color var(--motion-fast) var(--motion-ease),
+    box-shadow var(--motion-fast) var(--motion-ease),
+    transform var(--motion-fast) var(--motion-ease);
+}
+
+button:hover,
+.button:hover {
+  background: var(--color-primary-hover);
+}
+
+/* A soft press: the button sinks onto its lip. */
+button:active,
+.button:active {
+  transform: translateY(2px);
+  box-shadow: var(--shadow-button-pressed);
+}
+
+/* Icons in controls keep their size; the label shrinks or wraps, never the glyph. */
+button > svg,
+.button > svg,
+a > svg {
+  flex: none;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+button.secondary,
+.button.secondary {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+button.secondary:hover,
+.button.secondary:hover {
+  background: var(--color-surface-alt);
+}
+
+:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+/* Windows Contrast Themes: system colours, and borders where shadows carried the shape. */
+@media (forced-colors: active) {
+  button,
+  .button {
+    border-color: ButtonText;
+  }
+
+  :focus-visible {
+    outline-color: Highlight;
+  }
+}
+
+/*
+ * Shared layout primitives (DESIGN.md, Components). Use these before writing a new class for
+ * the same job, so a row of buttons or a panel looks and spaces the same on every page.
+ */
+
+/* A row of buttons or chips: wraps, never squeezes, one gap. */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-controls);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* A raised surface for a group of content or controls. */
+.panel {
+  padding: var(--inset-panel);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.panel > :last-child {
+  margin-bottom: 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-reduced-motion='false']) *,
+  :root:not([data-reduced-motion='false']) *::before,
+  :root:not([data-reduced-motion='false']) *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:root[data-reduced-motion='true'] *,
+:root[data-reduced-motion='true'] *::before,
+:root[data-reduced-motion='true'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}

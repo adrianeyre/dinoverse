@@ -1,0 +1,66 @@
+{
+  "id": "scelidosaurus",
+  "name": "Scelidosaurus",
+  "length": 4.0,
+  "plan": "quad",
+  "foot": "quad",
+  "call": "grunt",
+  "body": {
+    "hip": 2.0,
+    "shoulder": 1.5,
+    "torso": 3.2,
+    "bulk": 0.95,
+    "depth": 0.85,
+    "back_arch": 0.3,
+    "neck": 0.8,
+    "neck_angle": 5,
+    "neck_r": 0.42,
+    "head": 0.8,
+    "head_h": 0.33,
+    "head_w": 0.3,
+    "snout": 0.5,
+    "head_tilt": -15,
+    "tail": 4.6,
+    "tail_r": 0.45,
+    "tail_droop": 0.35,
+    "leg_r": 0.33,
+    "arm_r": 0.29,
+    "feet": "column",
+    "toes": 3,
+    "front_toes": 3,
+    "splay": 0.1
+  },
+  "extras": [
+    {
+      "kind": "osteoderms",
+      "z0": 2.6,
+      "z1": -3.6,
+      "rows": [0, 35, 70],
+      "n": 14,
+      "h": 0.14,
+      "r": 0.08,
+      "spiky": true,
+      "grow": 0
+    },
+    {
+      "kind": "horn",
+      "a": 0.05,
+      "len": 0.12,
+      "r": 0.05,
+      "up": 0.9,
+      "pair": true,
+      "x": 0.6,
+      "dir": [0.4, 0.6, -0.6],
+      "name": "horn"
+    }
+  ],
+  "colours": {
+    "back": "#615a4d",
+    "side": "#908774",
+    "belly": "#ddd5c1",
+    "mottle": 0.28,
+    "armour": "#3d382f",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84
+  }
+}

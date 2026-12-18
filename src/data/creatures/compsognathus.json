@@ -1,0 +1,129 @@
+{
+  "id": "compsognathus",
+  "name": "Compsognathus",
+  "pronunciation": {
+    "text": "komp-sog-NATH-us",
+    "audio": "audio/names/compsognathus.mp3"
+  },
+  "meaning": "Pretty jaw",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 151,
+    "to": 148
+  },
+  "regions": ["Europe"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 1.25,
+    "heightM": 0.6,
+    "weightKg": 3
+  },
+  "stats": {
+    "speedKph": 40,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Compsognathus was a small, quick meat-eater that ran on two long legs.",
+      "The first skeleton was only about the size of a chicken, but it was a youngster.",
+      "One skeleton still has its last meal inside it: a small lizard!",
+      "It lived on warm islands in Europe, near the same lagoon as Archaeopteryx."
+    ],
+    "expert": [
+      "Two good skeletons are known: a young one from Germany found in the 1850s, and a bigger one from France, about 1.25–1.4 m long.",
+      "It is one of the few dinosaurs whose diet is known for certain, because both skeletons have lizard remains in their bellies.",
+      "No feathers have been found with it, though some relatives, such as Sinosauropteryx, had simple fuzzy feathers.",
+      "It was the first theropod (meat-eating dinosaur) known from a fairly complete skeleton."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/compsognathus.svg",
+    "alt": "A drawing of Compsognathus standing side-on, a small, slim two-legged meat-eater with a long narrow head, big eyes, short arms, long thin legs and a very long tail.",
+    "credit": "dinoverse-compsognathus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/compsognathus.svg",
+    "alt": "A tiny, slender footprint with three thin, pointed toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/compsognathus-life.glb",
+      "lod": "models/compsognathus-life-lod.glb",
+      "print": "models/print/compsognathus-life.stl",
+      "credit": "dinoverse-compsognathus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.03, 0.54, 0.51],
+      "fact": "Its eyes were big for its head, good for spotting quick lizards."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.02, 0.49, 0.58],
+      "fact": "Its small, pointed teeth were just right for snapping up little animals."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.05, 0.23, 0.37],
+      "fact": "It had two big clawed fingers and a tiny third finger that may not have worked."
+    },
+    {
+      "id": "belly",
+      "label": "Last meal",
+      "view": "life",
+      "position": [-0.05, 0.31, 0.2],
+      "fact": "A whole little lizard was found inside one skeleton. It swallowed it in pieces, like a bird of prey."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.06, 0.27, 0.14],
+      "fact": "Its long, thin legs made it a fast runner."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.03, 0.34, -0.23],
+      "fact": "Its tail was even longer than its legs and helped it balance."
+    }
+  ],
+  "quiz": ["q-compsognathus-001", "q-compsognathus-002", "q-compsognathus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/compsognathus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/compsognathus.json), a simplified reconstruction. 1.25 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/compsognathus-call.mp3",
+      "description": "High, sharp squeaks and chitters.",
+      "credit": "dinoverse-compsognathus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/compsognathus-footsteps.mp3",
+      "description": "Tiny, very fast tip-tapping steps.",
+      "credit": "dinoverse-compsognathus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/compsognathus.webp"
+}

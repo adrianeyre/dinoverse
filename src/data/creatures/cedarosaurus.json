@@ -1,0 +1,122 @@
+{
+  "id": "cedarosaurus",
+  "name": "Cedarosaurus",
+  "pronunciation": {
+    "text": "SEE-dar-oh-SORE-us",
+    "audio": "audio/names/cedarosaurus.mp3"
+  },
+  "meaning": "Cedar lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 139,
+    "to": 135
+  },
+  "regions": ["North America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 15,
+    "heightM": 9,
+    "weightKg": 10000
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Cedarosaurus was a long-necked plant-eater from Utah, USA, about 15 m long.",
+      "Its name means \"cedar lizard\", after the Cedar Mountain rocks where it was found.",
+      "It was a relative of Brachiosaurus.",
+      "Over a hundred small stones were found with its skeleton!"
+    ],
+    "expert": [
+      "Its 115 gastroliths (stomach stones) weighed about 7 kg in total. The biggest weighed 715 g.",
+      "Most of the stones were chert, and a few even had older fossils inside them.",
+      "The stones were mostly dull colours, so it probably did not choose them for their colour.",
+      "It was found in 1996 and named in 1999 by Tidwell, Carpenter and Brooks. Its slim forearm bones set it apart from its relative Venenosaurus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/cedarosaurus.svg",
+    "alt": "A drawing of Cedarosaurus standing side-on on four legs, a long-necked plant-eater with a small head, a long neck, a deep body and a long tail.",
+    "credit": "dinoverse-cedarosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/cedarosaurus.svg",
+    "alt": "A large, rounded footprint with short, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/cedarosaurus-life.glb",
+      "lod": "models/cedarosaurus-life-lod.glb",
+      "print": "models/print/cedarosaurus-life.stl",
+      "credit": "dinoverse-cedarosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.69, 6.35, 4.12],
+      "fact": "Like its relative Brachiosaurus, it had a long neck for reaching plants."
+    },
+    {
+      "id": "belly",
+      "label": "Belly",
+      "view": "life",
+      "position": [-0.99, 2.98, 0.12],
+      "fact": "Stones in its belly may have helped grind up the plants it swallowed."
+    },
+    {
+      "id": "arms",
+      "label": "Front legs",
+      "view": "life",
+      "position": [-1.17, 3, 1.81],
+      "fact": "Its forearm bones were slimmer than those of its relative Venenosaurus."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.47, 2.94, -4.14],
+      "fact": "The spines on its middle tail bones leaned forwards."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-1.21, 2.26, -1.37],
+      "fact": "Like other sauropods, it walked on four pillar-like legs."
+    }
+  ],
+  "quiz": ["q-cedarosaurus-001", "q-cedarosaurus-002", "q-cedarosaurus-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/cedarosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/cedarosaurus.json), a simplified reconstruction. 15 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/cedarosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/cedarosaurus-call.mp3",
+      "description": "Deep, booming rumbles.",
+      "credit": "dinoverse-cedarosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/cedarosaurus-footsteps.mp3",
+      "description": "Slow, heavy thuds on four feet.",
+      "credit": "dinoverse-cedarosaurus-sounds"
+    }
+  }
+}

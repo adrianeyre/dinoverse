@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" role="img" aria-label="Big, sharp, curved teeth with jagged edges like a saw">
+  <rect width="200" height="120" fill="#f6ecd6" rx="12"/>
+  <path fill="#d98c7c" stroke="#6b4f2e" stroke-width="2" d="M8 8 H192 V30 Q100 40 8 30 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M14 32 Q17.6 78.2 41 98 L45.3 90.6 L42.3 88.6 L46.6 81.1 L43.6 79.1 L47.9 71.7 L44.9 69.7 L49.1 62.3 L46.1 60.3 L50.4 52.9 L47.4 50.9 L51.7 43.4 L48.7 41.4 L53 34 L50 32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M60 32 Q63.6 85.2 87 108 L91.3 99.1 L88.3 97.1 L92.6 88.3 L89.6 86.3 L93.9 77.4 L90.9 75.4 L95.1 66.6 L92.1 64.6 L96.4 55.7 L93.4 53.7 L97.7 44.9 L94.7 42.9 L99 34 L96 32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M106 32 Q109.6 81 133 102 L137.3 94 L134.3 92 L138.6 84 L135.6 82 L139.9 74 L136.9 72 L141.1 64 L138.1 62 L142.4 54 L139.4 52 L143.7 44 L140.7 42 L145 34 L142 32 Z"/>
+  <path fill="#fffaf0" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M150 32 Q153.6 72.6 177 90 L181.3 83.7 L178.3 81.7 L182.6 75.4 L179.6 73.4 L183.9 67.1 L180.9 65.1 L185.1 58.9 L182.1 56.9 L186.4 50.6 L183.4 48.6 L187.7 42.3 L184.7 40.3 L189 34 L186 32 Z"/>
+</svg>

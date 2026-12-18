@@ -1,0 +1,122 @@
+{
+  "id": "patagosaurus",
+  "name": "Patagosaurus",
+  "pronunciation": {
+    "text": "PAT-a-go-SOR-us",
+    "audio": "audio/names/patagosaurus.mp3"
+  },
+  "meaning": "Patagonian lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 180,
+    "to": 176
+  },
+  "regions": ["South America"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 16.5,
+    "heightM": 6.6,
+    "weightKg": 7900
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Patagosaurus was a giant long-necked plant-eater from Argentina.",
+      "It was about 16 m long, longer than a bus.",
+      "It had a small head, a long neck and a very long tail.",
+      "Many Patagosaurus skeletons have been found, including a young one."
+    ],
+    "expert": [
+      "Over twelve specimens have been referred to it, including a juvenile with a nearly complete skeleton and skull, so we know how it changed as it grew.",
+      "Its teeth were replaced about every 58 days, faster than Camarasaurus (62 days) but slower than Diplodocus (34 days).",
+      "Its teeth were very different from those of other sauropods living with it, so they probably ate different plants. This is called niche partitioning (sharing out food).",
+      "Zircon dating (measuring tiny crystals in volcanic ash) shows it lived about 179–178 million years ago, older than first thought, near a salty lake in a volcanic valley."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/patagosaurus.svg",
+    "alt": "A drawing of Patagosaurus standing side-on on four pillar-like legs, a long-necked plant-eater with a small head, a deep body and a very long tail.",
+    "credit": "dinoverse-patagosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/patagosaurus.svg",
+    "alt": "A large, round footprint with short, stubby toe marks.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/patagosaurus-life.glb",
+      "lod": "models/patagosaurus-life-lod.glb",
+      "print": "models/print/patagosaurus-life.stl",
+      "credit": "dinoverse-patagosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.66, 4.6, 4.8],
+      "fact": "Its long neck let it reach plants without walking far."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0.02, 6.47, 7.39],
+      "fact": "Its lower jaw was short, tall and broad, so its snout was probably short and wide too."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.31, 5.58, 7.73],
+      "fact": "It grew a new tooth in each spot about every two months."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-1.15, 2.18, -0.61],
+      "fact": "It stood on four strong legs, like pillars."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.47, 2.79, -4.07],
+      "fact": "Its tail was very long and helped balance its long neck."
+    }
+  ],
+  "quiz": ["q-patagosaurus-001", "q-patagosaurus-002", "q-patagosaurus-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/patagosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/patagosaurus.json), a simplified reconstruction. 16.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/patagosaurus-call.mp3",
+      "description": "Low, hollow hoots that echo, like blowing across a giant bottle.",
+      "credit": "dinoverse-patagosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/patagosaurus-footsteps.mp3",
+      "description": "Slow, heavy thuds on four big feet.",
+      "credit": "dinoverse-patagosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/patagosaurus.webp"
+}

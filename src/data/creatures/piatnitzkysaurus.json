@@ -1,0 +1,129 @@
+{
+  "id": "piatnitzkysaurus",
+  "name": "Piatnitzkysaurus",
+  "pronunciation": {
+    "text": "pee-at-NITS-kee-SORE-us",
+    "audio": "audio/names/piatnitzkysaurus.mp3"
+  },
+  "meaning": "Piatnitzky's lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 179,
+    "to": 178
+  },
+  "regions": ["South America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 4.5,
+    "heightM": 1.9,
+    "weightKg": 450
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Piatnitzkysaurus was a meat-eating dinosaur about 4.5 m long, from Argentina.",
+      "It walked on two strong legs and had sturdy arms.",
+      "It is named after Alejandro Piatnitzky, a geologist.",
+      "Its bones were dug up in Patagonia, on trips in 1977, 1982 and 1983."
+    ],
+    "expert": [
+      "It is one of the best-known meat-eating dinosaurs of its age from the southern half of the world.",
+      "The first skeleton was not fully grown, because the joins between its skull bones had not fully closed.",
+      "It looked a bit like a small Allosaurus, but its arms were longer for its size.",
+      "It shared its home with the long-necked plant-eaters Patagosaurus and Volkheimeria."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/piatnitzkysaurus.svg",
+    "alt": "A drawing of Piatnitzkysaurus standing side-on on two strong legs, a meat-eater with a long, low head, sturdy arms and a long tail.",
+    "credit": "dinoverse-piatnitzkysaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/piatnitzkysaurus.svg",
+    "alt": "A footprint with three long toes ending in sharp claws.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/piatnitzkysaurus-life.glb",
+      "lod": "models/piatnitzkysaurus-life-lod.glb",
+      "print": "models/print/piatnitzkysaurus-life.stl",
+      "credit": "dinoverse-piatnitzkysaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.83, 1.84],
+      "fact": "Parts of its skull, including its braincase, have been found."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.09, 1.5, 2.03],
+      "fact": "It had sharp teeth for eating meat."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.21, 0.82, 0.94],
+      "fact": "Its arms were sturdy and longer for its size than an Allosaurus's."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.28, 0.93, 0.42],
+      "fact": "It had strong back legs for walking on two feet."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.25, 0.07, 0.47],
+      "fact": "Each foot had four toes."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.12, 1.17, -0.88],
+      "fact": "Its long tail helped it balance."
+    }
+  ],
+  "quiz": ["q-piatnitzkysaurus-001", "q-piatnitzkysaurus-002", "q-piatnitzkysaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/piatnitzkysaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/piatnitzkysaurus.json), a simplified reconstruction. 4.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/piatnitzkysaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/piatnitzkysaurus-call.mp3",
+      "description": "Rough, rasping growls.",
+      "credit": "dinoverse-piatnitzkysaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/piatnitzkysaurus-footsteps.mp3",
+      "description": "Firm, steady steps on two feet.",
+      "credit": "dinoverse-piatnitzkysaurus-sounds"
+    }
+  }
+}

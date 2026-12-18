@@ -1,0 +1,129 @@
+{
+  "id": "atlasaurus",
+  "name": "Atlasaurus",
+  "pronunciation": {
+    "text": "AT-lah-SORE-us",
+    "audio": "audio/names/atlasaurus.mp3"
+  },
+  "meaning": "Atlas lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 168,
+    "to": 165
+  },
+  "regions": ["Africa"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 15,
+    "heightM": 8.2,
+    "weightKg": 22500
+  },
+  "stats": {
+    "speedKph": 8,
+    "biteForce": 1,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Atlasaurus was a huge long-necked plant-eater about 15 m long, from Morocco.",
+      "It is named after the Atlas Mountains, and after Atlas, the giant in Greek myths who held up the sky.",
+      "Its species name, imelakei, comes from an Arabic word meaning \"giant\".",
+      "A nearly complete skeleton, with its skull, was found in 1981. You can see it mounted in Rabat, Morocco."
+    ],
+    "expert": [
+      "Compared with Brachiosaurus, it had a bigger skull for its size, a shorter neck and a longer tail.",
+      "Its front and back legs were almost the same length: about 1.95 m for the upper arm and 2 m for the thigh.",
+      "It weighed about 22.5 tonnes. Scientists still debate whether it was a close relative of Brachiosaurus.",
+      "In 2018 a second Atlasaurus tail was sold at auction, and the money helped rebuild schools after an earthquake in Mexico."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/atlasaurus.svg",
+    "alt": "A drawing of Atlasaurus standing side-on on four long, pillar-like legs, a huge sauropod with a large head, a fairly short neck and a long tail.",
+    "credit": "dinoverse-atlasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/atlasaurus.svg",
+    "alt": "A huge, rounded footprint with short, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/atlasaurus-life.glb",
+      "lod": "models/atlasaurus-life-lod.glb",
+      "print": "models/print/atlasaurus-life.stl",
+      "credit": "dinoverse-atlasaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0.01, 8.05, 6.64],
+      "fact": "Its skull was big for its body, bigger than Brachiosaurus's for its size."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.3, 7.14, 6.95],
+      "fact": "Its teeth were spoon-shaped, with tiny bumps on the edges."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.66, 6.04, 4.15],
+      "fact": "Its neck was about 3.9 m long, shorter than in Brachiosaurus."
+    },
+    {
+      "id": "arm",
+      "label": "Front legs",
+      "view": "life",
+      "position": [-1.14, 3.14, 1.83],
+      "fact": "Its front legs were almost as long as its back legs."
+    },
+    {
+      "id": "leg",
+      "label": "Back legs",
+      "view": "life",
+      "position": [-1.18, 2.86, -1.22],
+      "fact": "Its thigh bone was about 2 m long, as tall as a tall adult."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.46, 3.78, -4.08],
+      "fact": "Its tail was longer than Brachiosaurus's."
+    }
+  ],
+  "quiz": ["q-atlasaurus-001", "q-atlasaurus-002", "q-atlasaurus-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/atlasaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/atlasaurus.json), a simplified reconstruction. 15 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/atlasaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/atlasaurus-call.mp3",
+      "description": "Deep, booming bellows.",
+      "credit": "dinoverse-atlasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/atlasaurus-footsteps.mp3",
+      "description": "Slow, earth-shaking thuds on four feet.",
+      "credit": "dinoverse-atlasaurus-sounds"
+    }
+  }
+}

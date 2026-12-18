@@ -1,0 +1,122 @@
+{
+  "id": "eolambia",
+  "name": "Eolambia",
+  "pronunciation": {
+    "text": "EE-oh-LAM-bee-ah",
+    "audio": "audio/names/eolambia.mp3"
+  },
+  "meaning": "Dawn lambeosaurine",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 97,
+    "to": 96
+  },
+  "regions": ["North America"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 6,
+    "heightM": 2,
+    "weightKg": 1000
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Eolambia was a plant-eater from Utah, USA, related to the duck-billed dinosaurs.",
+      "It was about 6 m long, longer than a car.",
+      "Unlike many of its later relatives, it had no crest on its head.",
+      "Its first bones were found by Carole and Ramal Jones in 1993."
+    ],
+    "expert": [
+      "Its name means \"dawn lambeosaurine\", because it was first thought to be an early crested duck-bill. Later studies found it was a more primitive relative.",
+      "Its jaws held rows of teeth with spare teeth stacked underneath, ready to replace worn ones.",
+      "Many young Eolambia have been found. Growth rings in one rib show it was about 8 or 9 years old and still growing.",
+      "It lived on a wet floodplain beside big lakes, in forests of tree ferns and conifers."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/eolambia.svg",
+    "alt": "A drawing of Eolambia standing side-on on four legs, a plant-eater with a long, low head and a wide beak, a thick neck, a deep body, strong back legs and a long tail.",
+    "credit": "dinoverse-eolambia-image"
+  },
+  "footprint": {
+    "file": "images/footprints/eolambia.svg",
+    "alt": "A wide footprint with three short, rounded toes, and a small hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/eolambia-life.glb",
+      "lod": "models/eolambia-life-lod.glb",
+      "print": "models/print/eolambia-life.stl",
+      "credit": "dinoverse-eolambia-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [-0.02, 1.75, 2.53],
+      "fact": "Its long head had no crest, unlike its later duck-billed relatives."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.15, 1.23, 2.71],
+      "fact": "Its jaws had about 30 tooth positions on each side, with spare teeth stacked below."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.22, 1.35, 1.92],
+      "fact": "Its neck bones fitted together with ball-and-socket joints."
+    },
+    {
+      "id": "hands",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.33, 0.08, 1.61],
+      "fact": "Its thumb had a cone-shaped claw, and its other fingers had hoof-like claws."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.39, 0.13, -0.17],
+      "fact": "Each foot had four toes, and each hand had five fingers."
+    }
+  ],
+  "quiz": ["q-eolambia-001", "q-eolambia-002", "q-eolambia-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/eolambia-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/eolambia.json), a simplified reconstruction. 6 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/eolambia.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/eolambia-call.mp3",
+      "description": "Low honks and hoots.",
+      "credit": "dinoverse-eolambia-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/eolambia-footsteps.mp3",
+      "description": "Heavy, steady steps, sometimes on all fours.",
+      "credit": "dinoverse-eolambia-sounds"
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "altirhinus",
+  "name": "Altirhinus",
+  "pronunciation": {
+    "text": "AL-tih-RYE-nus",
+    "audio": "audio/names/altirhinus.mp3"
+  },
+  "meaning": "High nose",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 120,
+    "to": 105
+  },
+  "regions": ["Asia"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 8,
+    "heightM": 2.5,
+    "weightKg": 1500
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Altirhinus was a big plant-eater from Mongolia, about 8 m long.",
+      "Its name means \"high nose\", because it had a tall, arched bump on its snout.",
+      "It had a sharp thumb spike, like Iguanodon.",
+      "It mostly walked on two legs, but probably went on all fours to feed near the ground."
+    ],
+    "expert": [
+      "Nobody knows for sure what its arched nose was for. Ideas include cooling its blood, a better sense of smell, making sounds and showing off.",
+      "A gap between its beak and its cheek teeth let it snip plants and chew at the same time, as cows and horses do.",
+      "Its little finger could partly bend across its hand, which may have helped it grab food.",
+      "Its bones were found in 1981 and were first thought to be a kind of Iguanodon. David Norman named it in 1998."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/altirhinus.svg",
+    "alt": "A drawing of Altirhinus standing side-on on four legs, a large plant-eater with a long head and a tall, arched nose, a bulky body, sturdy legs and a long tail.",
+    "credit": "dinoverse-altirhinus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/altirhinus.svg",
+    "alt": "A large footprint with three broad, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/altirhinus-life.glb",
+      "lod": "models/altirhinus-life-lod.glb",
+      "print": "models/print/altirhinus-life.stl",
+      "credit": "dinoverse-altirhinus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "nose",
+      "label": "Nose",
+      "view": "life",
+      "position": [0, 1.35, 3.98],
+      "fact": "Its tall, arched nose may have been for display or for making sounds."
+    },
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.16, 1.42, 3.62],
+      "fact": "A beak at the front snipped plants; teeth further back chewed them."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [-0.04, 2.19, 3.39],
+      "fact": "Its skull was about 76 cm long."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.51, 0.91, 1.96],
+      "fact": "Its arms were about half as long as its legs."
+    },
+    {
+      "id": "hands",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.45, 0.11, 2.1],
+      "fact": "It had a sharp thumb spike and hoof-tipped middle fingers."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.62, 1.43, -0.1],
+      "fact": "It mostly walked on its two strong back legs."
+    }
+  ],
+  "quiz": ["q-altirhinus-001", "q-altirhinus-002", "q-altirhinus-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/altirhinus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/altirhinus.json), a simplified reconstruction. 8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/altirhinus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/altirhinus-call.mp3",
+      "description": "Loud, nasal honks.",
+      "credit": "dinoverse-altirhinus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/altirhinus-footsteps.mp3",
+      "description": "Heavy, steady steps, sometimes on four feet.",
+      "credit": "dinoverse-altirhinus-sounds"
+    }
+  }
+}

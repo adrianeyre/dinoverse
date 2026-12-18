@@ -1,0 +1,122 @@
+{
+  "id": "dryosaurus",
+  "name": "Dryosaurus",
+  "pronunciation": {
+    "text": "DRY-oh-SOR-us",
+    "audio": "audio/names/dryosaurus.mp3"
+  },
+  "meaning": "Tree lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 155,
+    "to": 148
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 3,
+    "heightM": 1.2,
+    "weightKg": 90
+  },
+  "stats": {
+    "speedKph": 40,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Dryosaurus was a speedy plant-eater that ran on two long legs.",
+      "It was about 3 m long, with a long, stiff tail for balance.",
+      "Its name means \"tree lizard\", because it was thought to live in forests.",
+      "Its babies had big eyes and short snouts, like many baby animals today."
+    ],
+    "expert": [
+      "It had a horny beak and cheek teeth (back teeth) with a strong ridge down the middle, and short arms with five fingers.",
+      "At one site in Colorado, fossils of at least eight young animals, from juveniles to embryos (unhatched babies), were found with eggshell.",
+      "No fully adult skeleton is known, so its grown-up size is still uncertain.",
+      "Fossils from Tanzania once called Dryosaurus are now put in a separate genus, Dysalotosaurus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/dryosaurus.svg",
+    "alt": "A drawing of Dryosaurus standing side-on, a slim two-legged plant-eater with a small head and big eyes, a beak, a long neck, short arms, long strong legs and a long stiff tail.",
+    "credit": "dinoverse-dryosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/dryosaurus.svg",
+    "alt": "A neat, narrow footprint with three slim, pointed toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/dryosaurus-life.glb",
+      "lod": "models/dryosaurus-life-lod.glb",
+      "print": "models/print/dryosaurus-life.stl",
+      "credit": "dinoverse-dryosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.1, 1.12, 1.23],
+      "fact": "Babies had big eyes. As they grew, their eyes got smaller compared with their heads."
+    },
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.06, 0.99, 1.39],
+      "fact": "A horny beak snipped plants, and ridged cheek teeth chewed them."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.13, 0.58, 0.95],
+      "fact": "Its arms were short, with five fingers on each hand."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.19, 0.65, 0.43],
+      "fact": "Long, strong legs made it a quick runner. Speed was probably its best defence."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.07, 0.81, -0.51],
+      "fact": "Its long, stiff tail balanced its body as it ran."
+    }
+  ],
+  "quiz": ["q-dryosaurus-001", "q-dryosaurus-002", "q-dryosaurus-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/dryosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/dryosaurus.json), a simplified reconstruction. 3 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/dryosaurus-call.mp3",
+      "description": "Quick, sharp chirps and bleats, like a startled goat.",
+      "credit": "dinoverse-dryosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/dryosaurus-footsteps.mp3",
+      "description": "Fast, light, drumming steps on two feet.",
+      "credit": "dinoverse-dryosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/dryosaurus.webp"
+}

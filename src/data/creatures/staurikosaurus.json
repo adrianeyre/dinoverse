@@ -1,0 +1,122 @@
+{
+  "id": "staurikosaurus",
+  "name": "Staurikosaurus",
+  "pronunciation": {
+    "text": "STOR-ik-oh-SOR-us",
+    "audio": "audio/names/staurikosaurus.mp3"
+  },
+  "meaning": "Southern Cross lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 233,
+    "to": 228
+  },
+  "regions": ["South America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 2.1,
+    "heightM": 0.9,
+    "weightKg": 12
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Staurikosaurus was one of the earliest dinosaurs.",
+      "It is named after the Southern Cross, a group of stars seen from Brazil.",
+      "It was a meat-eater about 2 m long, as long as a bed.",
+      "It ran on long, slim legs."
+    ],
+    "expert": [
+      "It had only two sacral vertebrae (backbones joined to the hips), a very primitive feature; later dinosaurs usually had more.",
+      "It was the first dinosaur described from Brazil's Santa Maria Formation. Llewellyn Price found it in 1936 and Edwin Colbert named it in 1970.",
+      "Its lower jaw was almost as long as its femur (thigh bone), so its head was probably large for its body.",
+      "It is a herrerasaurid, a close relative of Herrerasaurus, and its teeth were serrated (saw-edged) and curved."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/staurikosaurus.svg",
+    "alt": "A drawing of Staurikosaurus standing side-on on two long, slim legs, with a fairly big head, short arms and a long tail.",
+    "credit": "dinoverse-staurikosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/staurikosaurus.svg",
+    "alt": "A small, narrow footprint with three slim, pointed toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/staurikosaurus-life.glb",
+      "lod": "models/staurikosaurus-life-lod.glb",
+      "print": "models/print/staurikosaurus-life.stl",
+      "credit": "dinoverse-staurikosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Big head",
+      "view": "life",
+      "position": [0, 0.85, 0.88],
+      "fact": "Its lower jaw was nearly as long as its thigh bone, so it probably had a big head."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.03, 0.72, 0.96],
+      "fact": "Its teeth were curved, flat and saw-edged, good for slicing meat."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.08, 0.63, 0.13],
+      "fact": "Only two backbones were joined to its hips. Most later dinosaurs had more."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.11, 0.43, 0.22],
+      "fact": "Its legs were long and slim, and its shins were longer than its thighs."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.05, 0.54, -0.4],
+      "fact": "Its tail had more than 40 bones, and the end part was stiff."
+    }
+  ],
+  "quiz": ["q-staurikosaurus-001", "q-staurikosaurus-002", "q-staurikosaurus-003"],
+  "tags": ["theropod", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/staurikosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/staurikosaurus.json), a simplified reconstruction. 2.1 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/staurikosaurus-call.mp3",
+      "description": "Sharp, yapping barks.",
+      "credit": "dinoverse-staurikosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/staurikosaurus-footsteps.mp3",
+      "description": "Light, quick, springy steps on two feet.",
+      "credit": "dinoverse-staurikosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/staurikosaurus.webp"
+}

@@ -1,0 +1,136 @@
+{
+  "id": "kunbarrasaurus",
+  "name": "Kunbarrasaurus",
+  "pronunciation": {
+    "text": "kun-BAH-rah-SORE-us",
+    "audio": "audio/names/kunbarrasaurus.mp3"
+  },
+  "meaning": "Shield lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 105,
+    "to": 100
+  },
+  "regions": ["Australia"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 2.5,
+    "heightM": 0.8,
+    "weightKg": 100
+  },
+  "stats": {
+    "speedKph": 8,
+    "biteForce": 1,
+    "armour": 3
+  },
+  "facts": {
+    "easy": [
+      "Kunbarrasaurus was a small armoured dinosaur from Queensland, Australia, about the size of a sheep.",
+      "Its name means \"shield lizard\", from the Mayi language of the Wunumara people.",
+      "Bony plates covered its head, back, belly, legs and tail.",
+      "Scientists found its last meal still inside its belly!"
+    ],
+    "expert": [
+      "Its gut held chopped plant bits, seeds and small fruits. There were no stomach stones, so it probably snipped its food up in its mouth.",
+      "CT scans showed a very large inner ear, unlike any other known dinosaur's and more like a turtle's or a tuatara's.",
+      "It was first thought to be a kind of Minmi. In 2015 it was named as a new dinosaur.",
+      "It is Australia's most complete dinosaur skeleton so far, and one of the best-preserved ankylosaurs in the world."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/kunbarrasaurus.svg",
+    "alt": "A drawing of Kunbarrasaurus standing side-on on four short legs, a low, sheep-sized plant-eater with a small beaked head and rows of small bony plates along its back and tail.",
+    "credit": "dinoverse-kunbarrasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/kunbarrasaurus.svg",
+    "alt": "A small, rounded footprint with short, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/kunbarrasaurus-life.glb",
+      "lod": "models/kunbarrasaurus-life-lod.glb",
+      "print": "models/print/kunbarrasaurus-life.stl",
+      "credit": "dinoverse-kunbarrasaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.58, 1.05],
+      "fact": "It had a very large inner ear, unlike any other dinosaur's."
+    },
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.09, 0.39, 1.13],
+      "fact": "It had a beak like a parrot's."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.13, 0.44, 0.89],
+      "fact": "A ring of armour went around its neck."
+    },
+    {
+      "id": "armour",
+      "label": "Armour",
+      "view": "life",
+      "position": [-0.09, 0.5, -0.82],
+      "fact": "Small bony plates grew in its skin, like a crocodile's."
+    },
+    {
+      "id": "belly",
+      "label": "Belly",
+      "view": "life",
+      "position": [-0.26, 0.37, 0.26],
+      "fact": "Its fossil belly still held its last meal of plants and seeds."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.25, 0.65, -0.18],
+      "fact": "Spiky scutes grew on its hips."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.07, 0.44, -0.65],
+      "fact": "Triangular plates lined its tail."
+    }
+  ],
+  "quiz": ["q-kunbarrasaurus-001", "q-kunbarrasaurus-002", "q-kunbarrasaurus-003"],
+  "tags": ["armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/kunbarrasaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/kunbarrasaurus.json), a simplified reconstruction. 2.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/kunbarrasaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/kunbarrasaurus-call.mp3",
+      "description": "Low grunts and snuffles.",
+      "credit": "dinoverse-kunbarrasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/kunbarrasaurus-footsteps.mp3",
+      "description": "Short, plodding steps on four feet.",
+      "credit": "dinoverse-kunbarrasaurus-sounds"
+    }
+  }
+}

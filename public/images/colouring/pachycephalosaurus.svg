@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 664 384" role="img" aria-label="Pachycephalosaurus colouring page"><title>Pachycephalosaurus colouring page</title>
+  <g fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M250 170 C200 175 130 190 60 215 C130 220 200 220 255 215 Z"/>
+  <path d="M300 200 C312 240 300 280 300 322 L330 322 C330 285 340 245 330 210 Z" fill="#ffffff"/>
+  <path d="M240 175 C265 140 350 128 410 145 C440 155 450 190 430 215 C395 238 315 238 275 225 C248 212 232 195 240 175 Z"/>
+  <path d="M330 190 C355 230 330 275 342 322 L378 322 C368 285 378 245 365 200 Z"/>
+  <path d="M420 200 C430 215 434 232 428 248 L440 250 C446 232 442 212 432 196 Z"/>
+  <path d="M405 160 C425 140 445 125 465 118 C490 110 520 116 535 130 C545 142 540 158 525 162 C505 168 480 168 460 175 C445 185 435 195 428 205 Z"/>
+  <path d="M462 122 C462 88 488 72 510 76 C532 80 545 100 538 128 C518 120 488 118 462 122 Z" fill="#ffffff"/>
+  </g>
+  <g fill="#ffffff">
+  <circle cx="462" cy="118" r="5" fill="#000000"/>
+  <circle cx="468" cy="105" r="4.5" fill="#000000"/>
+  <circle cx="456" cy="128" r="4" fill="#000000"/>
+  <circle cx="540" cy="132" r="4" fill="#000000"/>
+  <circle cx="534" cy="122" r="3.5" fill="#000000"/>
+  </g>
+  <circle cx="512" cy="132" r="5" fill="#000000"/>
+  <circle cx="513" cy="130" r="1.6" fill="#ffffff"/>
+</svg>

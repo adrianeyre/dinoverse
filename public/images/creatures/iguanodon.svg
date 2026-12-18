@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Iguanodon, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="260" ry="14" fill="#d9c9a3"/>
+  <g fill="#5d5a3c" stroke="#33311f" stroke-width="3" stroke-linejoin="round">
+    <!-- long straight tail -->
+    <path d="M235 160 C180 165 110 180 35 200 C105 205 175 210 240 212 Z"/>
+    <!-- far back leg -->
+    <path d="M262 200 C272 240 268 285 276 322 L304 322 C300 290 302 250 296 214 Z" fill="#4c4a31"/>
+    <!-- far front leg -->
+    <path d="M410 205 C414 245 410 290 414 322 L436 322 C434 290 438 250 432 210 Z" fill="#4c4a31"/>
+    <!-- body -->
+    <path d="M215 170 C245 128 350 118 425 140 C460 152 468 195 445 220 C405 245 305 245 255 228 C225 215 205 195 215 170 Z"/>
+    <!-- near back leg -->
+    <path d="M290 190 C312 235 296 278 308 322 L344 322 C338 292 342 252 330 205 Z"/>
+    <!-- near front leg with hoof-like hand -->
+    <path d="M430 200 C438 245 428 290 436 322 L462 322 C458 292 462 252 455 208 Z"/>
+    <!-- neck and long horse-like head with beak -->
+    <path d="M420 150 C440 125 460 105 490 95 C520 86 555 92 578 104 C590 111 590 126 578 132 C558 138 532 136 512 142 C488 155 468 178 450 198 Z"/>
+  </g>
+  <!-- thumb spike -->
+  <path d="M462 300 L486 288 L464 312 Z" fill="#e8dcc0" stroke="#33311f" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- orange back patches -->
+  <path d="M270 140 C300 128 340 124 370 128 C350 136 320 140 290 150 Z" fill="#a8642c"/>
+  <path d="M385 132 C405 134 422 140 432 150 C415 148 400 145 385 140 Z" fill="#a8642c"/>
+  <circle cx="530" cy="106" r="5" fill="#1b1b1b"/>
+  <circle cx="531" cy="104" r="1.6" fill="#ffffff"/>
+  <path d="M560 126 C568 128 576 128 582 124" fill="none" stroke="#33311f" stroke-width="2"/>
+</svg>

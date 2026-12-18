@@ -1,0 +1,122 @@
+{
+  "id": "spinophorosaurus",
+  "name": "Spinophorosaurus",
+  "pronunciation": {
+    "text": "SPY-noh-FOR-oh-SOR-us",
+    "audio": "audio/names/spinophorosaurus.mp3"
+  },
+  "meaning": "Spine-bearing lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 170,
+    "to": 166
+  },
+  "regions": ["Africa"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 13,
+    "heightM": 5.4,
+    "weightKg": 7000
+  },
+  "stats": {
+    "speedKph": 12,
+    "biteForce": 1,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Spinophorosaurus was a long-necked plant-eater from Niger, in Africa.",
+      "It was about 13 m long, about as long as a bus.",
+      "Its name means \"spine-bearing lizard\", after two spiky bones found with it.",
+      "Scientists now argue about those spikes: they may be collarbones, not tail spikes."
+    ],
+    "expert": [
+      "It is one of the most complete early sauropods (long-necked plant-eaters) known, from two skeletons found about 15 m apart.",
+      "Its neck had 13 cervical vertebrae (neck bones), and is one of the most completely known sauropod necks.",
+      "Long, overlapping chevrons (bones under the tail) made the end of its tail quite stiff.",
+      "Its rocks cannot be dated directly, so its age, probably Middle Jurassic, is worked out by comparing it with other sauropods and rock layers."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/spinophorosaurus.svg",
+    "alt": "A drawing of Spinophorosaurus standing side-on, a long-necked, four-legged plant-eater with a small head, a deep body, pillar-like legs and a long tail with two short spikes near the tip.",
+    "credit": "dinoverse-spinophorosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/spinophorosaurus.svg",
+    "alt": "A big, round footprint with short blunt toes, and a smaller horseshoe-shaped hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/spinophorosaurus-life.glb",
+      "lod": "models/spinophorosaurus-life-lod.glb",
+      "print": "models/print/spinophorosaurus-life.stl",
+      "credit": "dinoverse-spinophorosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [-0.01, 5.32, 5.82],
+      "fact": "Its small head had spoon-shaped teeth for stripping leaves."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.53, 3.76, 3.83],
+      "fact": "Its neck had 13 bones. One study suggests it could reach high up into trees."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [0, 3.72, 0.55],
+      "fact": "Its backbones had lots of small air pockets inside, which made them lighter."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.37, 2.22, -3.18],
+      "fact": "Strong muscles powered its tail, and long bones underneath made the tip stiff."
+    },
+    {
+      "id": "tail-spikes",
+      "label": "Tail spikes",
+      "view": "life",
+      "position": [-0.09, 2.25, -5.17],
+      "fact": "Two spiky bones were first placed on its tail tip. Many scientists now think they were collarbones, so these spikes are debated."
+    }
+  ],
+  "quiz": ["q-spinophorosaurus-001", "q-spinophorosaurus-002", "q-spinophorosaurus-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/spinophorosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/spinophorosaurus.json), a simplified reconstruction. 13 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/spinophorosaurus-call.mp3",
+      "description": "Deep, rumbling hoots that you could feel as much as hear.",
+      "credit": "dinoverse-spinophorosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/spinophorosaurus-footsteps.mp3",
+      "description": "Slow, heavy thuds on four pillar-like legs.",
+      "credit": "dinoverse-spinophorosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/spinophorosaurus.webp"
+}

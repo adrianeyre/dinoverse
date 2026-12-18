@@ -1,0 +1,277 @@
+/*
+ * My Dino Park. The scenery is plain CSS (no image files). Zone edges match park.ts:
+ * meadow 0–56%, fence 56–64%, enclosure 64–100%, sky down to 30%.
+ */
+.lead {
+  max-width: var(--measure);
+}
+
+.count {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-regular);
+}
+
+.tray {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+  margin: 0 0 var(--gap-block);
+  padding: 0;
+  list-style: none;
+}
+
+/* A Creature in the tray: picture over name, 8px from every edge. */
+.trayItem {
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-2);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-border);
+  line-height: var(--line-height-heading);
+}
+
+.trayItem:hover {
+  background: var(--color-surface-alt);
+}
+
+.trayItem[aria-disabled='true'] {
+  opacity: 0.6;
+}
+
+.trayPicture {
+  width: 6rem;
+  height: auto;
+  /* Concentric with the tray button: its radius minus the 8px inset. */
+  border-radius: calc(var(--radius-md) - var(--space-2));
+}
+
+/* The chosen Creature: a solid ring (the focus ring stays free for the keyboard). */
+.selected,
+.selected:hover {
+  box-shadow: var(--ring-selected);
+}
+
+.stage {
+  position: relative;
+}
+
+.scene {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+  border: 3px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: #9fd17a;
+  /* Each Creature is its own layer only while it moves, and nothing outside the scene repaints. */
+  contain: layout paint;
+  user-select: none;
+}
+
+@media (width < 600px) {
+  .scene {
+    aspect-ratio: 1 / 1;
+  }
+
+  /* Zone names wrap to two lines on a phone, so the label is a rounded box, not a pill. */
+  .zoneLabel {
+    border-radius: var(--radius-md);
+  }
+}
+
+.dropReady {
+  border-color: var(--color-primary);
+}
+
+.sky {
+  position: absolute;
+  inset: 0 0 70%;
+  background: linear-gradient(#bfe6ff, #e4f5ff);
+  pointer-events: none;
+}
+
+.zone {
+  position: absolute;
+  top: 30%;
+  bottom: 0;
+  align-items: flex-start;
+  justify-content: flex-start;
+  min-width: 0;
+  padding: var(--space-3);
+  border: 0;
+  border-radius: 0;
+  color: var(--color-text);
+  transition: none;
+}
+
+.zone:active {
+  transform: none;
+}
+
+.zone:focus-visible {
+  outline-offset: -6px;
+}
+
+.meadow {
+  left: 0;
+  width: 56%;
+  background: linear-gradient(#9fd17a, #7fbf5a);
+}
+
+.meadow:hover {
+  background: linear-gradient(#a9d886, #88c664);
+}
+
+.enclosure {
+  left: 64%;
+  right: 0;
+  background: linear-gradient(#d8c38e, #c4a96b);
+}
+
+.enclosure:hover {
+  background: linear-gradient(#dfcb99, #cbb176);
+}
+
+.zoneLabel {
+  display: inline-flex;
+  gap: var(--gap-pair);
+  align-items: center;
+  padding: var(--space-1) var(--space-3) var(--space-1) var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  font-size: var(--font-size-sm);
+  line-height: 1.3;
+  text-align: left;
+}
+
+.zoneLabel svg {
+  flex: none;
+  color: var(--color-primary);
+}
+
+.lake {
+  position: absolute;
+  right: 4%;
+  bottom: 5%;
+  width: 18%;
+  height: 12%;
+  border-radius: 50%;
+  background: #6fb7e3;
+  pointer-events: none;
+}
+
+.fence {
+  position: absolute;
+  top: 26%;
+  bottom: 0;
+  left: 56%;
+  width: 8%;
+  background:
+    repeating-linear-gradient(transparent 0 14px, #8a5a2b 14px 20px),
+    linear-gradient(90deg, transparent 0 38%, #6b4421 38% 62%, transparent 62%);
+  background-color: #b3dd96;
+  pointer-events: none;
+}
+
+/* A placed Creature: its feet sit on the point, and Creatures further back are smaller. */
+.spot {
+  position: absolute;
+  z-index: 1;
+  width: max(14%, 3.5rem);
+  transform: translate(-50%, -100%) scale(calc(0.75 + var(--depth, 0.5) * 0.4));
+  transform-origin: 50% 100%;
+}
+
+.placed {
+  width: 100%;
+  min-width: var(--tap-target);
+  padding: 2px;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: inherit;
+}
+
+.placed:hover {
+  background: rgb(255 255 255 / 25%);
+}
+
+.picture {
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+
+/* A gentle idle sway, done by the compositor: no per-frame JavaScript. Off for reduced motion. */
+.sway .picture {
+  animation: sway 3.2s ease-in-out infinite alternate;
+  animation-delay: var(--sway-delay, 0s);
+  transform-origin: 50% 100%;
+}
+
+@keyframes sway {
+  from {
+    transform: translateY(0) rotate(-1.5deg);
+  }
+
+  to {
+    transform: translateY(-3%) rotate(1.5deg);
+  }
+}
+
+.feedback {
+  min-height: 3em;
+  margin: var(--gap-controls) 0 0;
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+  margin-bottom: var(--gap-block);
+}
+
+.more {
+  color: var(--color-text-muted);
+}
+
+/* No Creatures yet: a picture card with the park in its art panel, the words, then the action. */
+.empty {
+  display: grid;
+  justify-items: start;
+  gap: var(--gap-block);
+  max-width: 40rem;
+  padding: var(--inset-card);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  border: 2px solid var(--color-border-subtle);
+  box-shadow: var(--shadow-card);
+  font-size: var(--font-size-lg);
+}
+
+.emptyPicture {
+  display: grid;
+  place-items: center;
+  justify-self: stretch;
+  height: 9rem;
+  margin: 0;
+  /* Concentric with the card: its radius minus the 16px inset. */
+  border-radius: calc(var(--radius-lg) - var(--inset-card));
+  background: linear-gradient(160deg, var(--color-viewer-top), var(--color-viewer-bottom));
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.emptyText {
+  margin: 0;
+  padding: 0 var(--space-2);
+  line-height: 1.5;
+}
+
+.empty > :global(.button) {
+  margin: 0 var(--space-2) var(--space-2);
+}

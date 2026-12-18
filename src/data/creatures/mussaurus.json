@@ -1,0 +1,122 @@
+{
+  "id": "mussaurus",
+  "name": "Mussaurus",
+  "pronunciation": {
+    "text": "moo-SOR-us",
+    "audio": "audio/names/mussaurus.mp3"
+  },
+  "meaning": "Mouse lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 194,
+    "to": 192
+  },
+  "regions": ["South America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 8,
+    "heightM": 3.7,
+    "weightKg": 1400
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Mussaurus means \"mouse lizard\", because the first fossils found were tiny babies.",
+      "A baby Mussaurus was only about 20 cm long, small enough to hold in your hands.",
+      "Grown-ups were huge plant-eaters, up to about 8 m long.",
+      "Mussaurus lived in herds, with nests full of eggs."
+    ],
+    "expert": [
+      "Babies probably walked on all fours, but as they grew, their centre of mass (balance point) moved back and adults walked on two legs.",
+      "One site in Patagonia held over 100 eggs and the skeletons of 80 animals, from embryos to adults: the earliest clear evidence of dinosaurs living in herds.",
+      "The herd showed age segregation (different ages kept apart): babies together, youngsters in groups, and adults alone or in pairs.",
+      "It was a sauropodomorph (early relative of the giant long-necks), close to the first true sauropods. Its rocks are about 193 million years old, from the Early Jurassic."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/mussaurus.svg",
+    "alt": "A drawing of Mussaurus standing side-on on two big back legs, a large plant-eater with a long neck, a small head, short arms and a long tail.",
+    "credit": "dinoverse-mussaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/mussaurus.svg",
+    "alt": "A broad footprint with four clawed toes, the inner ones shorter.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/mussaurus-life.glb",
+      "lod": "models/mussaurus-life-lod.glb",
+      "print": "models/print/mussaurus-life.stl",
+      "credit": "dinoverse-mussaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 3.67, 3.54],
+      "fact": "Babies had short snouts and big eyes. Adults had longer heads."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.21, 2.92, 2.54],
+      "fact": "Its long neck let it reach leaves high up."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.47, 1.64, 1.37],
+      "fact": "Babies walked on all four legs, but adults walked on two and kept their arms off the ground."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.59, 1.73, 0.24],
+      "fact": "Adults walked on their strong back legs."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.23, 2.19, -1.86],
+      "fact": "Its long tail was about 3 m long, balancing its long neck."
+    }
+  ],
+  "quiz": ["q-mussaurus-001", "q-mussaurus-002", "q-mussaurus-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/mussaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/mussaurus.json), a simplified reconstruction. 8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/mussaurus-call.mp3",
+      "description": "Soft, deep hoots, with high squeaks from the babies.",
+      "credit": "dinoverse-mussaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/mussaurus-footsteps.mp3",
+      "description": "Heavy, steady steps on two big feet.",
+      "credit": "dinoverse-mussaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/mussaurus.webp"
+}

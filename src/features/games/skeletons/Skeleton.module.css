@@ -1,0 +1,179 @@
+/* The skeleton board, the bone tray and gentle feedback, shared by Fossil Dig and Build a Dinosaur. */
+
+.board {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 640 / 360;
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+}
+
+.art {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ground {
+  stroke: var(--color-border);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.slotEdge {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+  stroke-dasharray: 7 5;
+  stroke-linecap: round;
+}
+
+.slotInside {
+  fill: var(--color-surface);
+  stroke: var(--color-surface);
+  stroke-linecap: round;
+}
+
+.active {
+  color: var(--color-primary);
+}
+
+/* Each empty space is a real button laid over its dashed outline, at least 48px square. */
+.slot {
+  position: absolute;
+  width: max(var(--tap-target), var(--slot-width));
+  height: max(var(--tap-target), var(--slot-height));
+  min-width: 0;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  background: transparent;
+  transform: translate(-50%, -50%);
+}
+
+.slot:hover,
+.active .slot {
+  border-color: currentColor;
+  background: transparent;
+}
+
+.slot:active {
+  transform: translate(-50%, -50%);
+}
+
+.pop {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pop var(--motion-slow) var(--motion-ease);
+}
+
+@keyframes pop {
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+.tray {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gap-controls);
+  margin: var(--gap-controls) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.trayBone {
+  flex-direction: column;
+  gap: var(--gap-pair);
+  min-width: 7.5rem;
+  padding: var(--inset-tile);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-heading);
+  transition:
+    transform var(--motion-normal) var(--motion-ease),
+    background-color var(--motion-fast) var(--motion-ease);
+}
+
+.trayPicture {
+  width: 5.5rem;
+  height: 3.5rem;
+}
+
+.selected,
+.selected:hover {
+  border-color: var(--color-primary);
+  background: var(--color-surface-alt);
+  box-shadow: var(--ring-selected);
+}
+
+/* Two copies of the same wiggle, so a second wrong try plays it again. */
+.wiggleA {
+  animation: wiggleA var(--motion-slow) var(--motion-ease);
+}
+
+.wiggleB {
+  animation: wiggleB var(--motion-slow) var(--motion-ease);
+}
+
+@keyframes wiggleA {
+  25% {
+    transform: translateX(-8px);
+  }
+  75% {
+    transform: translateX(8px);
+  }
+}
+
+@keyframes wiggleB {
+  25% {
+    transform: translateX(-8px);
+  }
+  75% {
+    transform: translateX(8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :global(:root:not([data-reduced-motion='false'])) .pop,
+  :global(:root:not([data-reduced-motion='false'])) .wiggleA,
+  :global(:root:not([data-reduced-motion='false'])) .wiggleB {
+    animation: none;
+  }
+}
+
+:global(:root[data-reduced-motion='true']) .pop,
+:global(:root[data-reduced-motion='true']) .wiggleA,
+:global(:root[data-reduced-motion='true']) .wiggleB {
+  animation: none;
+}
+
+.feedback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap-controls);
+  min-height: var(--tap-target);
+  margin: var(--gap-controls) 0;
+}
+
+.message {
+  margin: 0;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  text-align: center;
+}
+
+.assemble {
+  max-width: 56rem;
+  margin: 0 auto;
+}
+
+.count {
+  margin: 0;
+  color: var(--color-text-muted);
+  text-align: center;
+}

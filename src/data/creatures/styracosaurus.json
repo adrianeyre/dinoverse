@@ -1,0 +1,143 @@
+{
+  "id": "styracosaurus",
+  "name": "Styracosaurus",
+  "pronunciation": {
+    "text": "sty-RAK-oh-SORE-us",
+    "audio": "audio/names/styracosaurus.mp3"
+  },
+  "meaning": "Spiked lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 76,
+    "to": 75
+  },
+  "regions": ["North America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 5.5,
+    "heightM": 1.8,
+    "weightKg": 2700
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 2,
+    "armour": 2
+  },
+  "facts": {
+    "easy": [
+      "Styracosaurus had one big horn on its nose.",
+      "Long spikes stuck out from the back of its neck frill.",
+      "It ate plants, snipping them with a beak like a parrot's.",
+      "Its name means \"spiked lizard\"."
+    ],
+    "expert": [
+      "Styracosaurus was a centrosaurine ceratopsid: a horned dinosaur with a big nose horn and short or no brow horns.",
+      "Its cheek teeth formed dental batteries (stacks of replacement teeth) that sliced tough plants rather than grinding them.",
+      "Its frill had fenestrae (big holes), which made it much lighter than it looks.",
+      "Several Styracosaurus were found together in one bonebed in Alberta, so it may have lived in herds."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/styracosaurus.svg",
+    "alt": "A drawing of Styracosaurus side-on, with a bulky four-legged body, a beak, one long nose horn and long spikes fanning out from the back of its neck frill.",
+    "credit": "dinoverse-styracosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/styracosaurus.svg",
+    "alt": "A wide footprint with four short, rounded, hoof-tipped toes, and a smaller hand print with five stubby fingers in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/styracosaurus-life.glb",
+      "lod": "models/styracosaurus-life-lod.glb",
+      "print": "models/print/styracosaurus-life.stl",
+      "credit": "dinoreplicas-styracosaurus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "nose-horn",
+      "label": "Nose horn",
+      "view": "life",
+      "position": [0.15, 1.53, 2.81],
+      "fact": "Its single tall nose horn may have been up to about 60 cm long, as long as a child's arm."
+    },
+    {
+      "id": "frill-spikes",
+      "label": "Frill spikes",
+      "view": "life",
+      "position": [0.47, 2.66, 1.19],
+      "fact": "Four to six long spikes stuck out from its frill. The number was different from one animal to the next."
+    },
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [0.12, 0.78, 2.29],
+      "fact": "Its toothless beak, like a parrot's, grabbed and snipped low-growing plants."
+    },
+    {
+      "id": "brow",
+      "label": "Brow",
+      "view": "life",
+      "position": [0.3, 1.42, 1.73],
+      "fact": "Unlike Triceratops, a grown-up Styracosaurus had no long horns over its eyes."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [0.29, 1.06, 1.67],
+      "fact": "Rows of shearing cheek teeth sliced tough plants, and worn teeth were always being replaced."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.48, 0.88, 0.62],
+      "fact": "It walked on four short, strong legs, with a bulky body like a rhino's."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [0.57, 0.05, -0.29],
+      "fact": "Each toe ended in a blunt, hoof-like tip, not a sharp claw."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.07, 1.42, -1.74],
+      "fact": "Its tail was quite short for a dinosaur of its size."
+    }
+  ],
+  "quiz": ["q-styraco-001", "q-styraco-002", "q-styraco-003"],
+  "tags": ["ceratopsian"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/styracosaurus-life-ar.glb"
+    },
+    "notes": "Life: DinoReplicas' Styracosaurus basemesh (CC BY 4.0), logo card removed, painted with a self-made colour scheme (the sculpt has no colours). 5.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/styracosaurus-call.mp3",
+      "description": "Two deep, snorting huffs through its big nose, like an annoyed rhino.",
+      "credit": "dinoverse-styracosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/styracosaurus-footsteps.mp3",
+      "description": "Steady, heavy steps on four hoofed feet.",
+      "credit": "dinoverse-styracosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/styracosaurus.webp"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "eoraptor",
+  "name": "Eoraptor",
+  "length": 1.0,
+  "plan": "biped",
+  "foot": "theropod",
+  "call": "chirp",
+  "body": {
+    "bulk": 0.78,
+    "hip": 2.6,
+    "head": 1.1,
+    "head_h": 0.42,
+    "head_w": 0.3,
+    "snout": 0.36,
+    "arm": 1.0,
+    "neck": 1.35,
+    "neck_angle": 40,
+    "neck_r": 0.26,
+    "tail": 5.4,
+    "tail_r": 0.4,
+    "thigh_r": 0.38,
+    "fingers": 3
+  },
+  "extras": [],
+  "colours": {
+    "back": "#7a6240",
+    "side": "#a88c5c",
+    "belly": "#e6d9b4",
+    "mottle": 0.28,
+    "bands": {
+      "colour": "#5d4a2e",
+      "period": 0.5,
+      "width": 0.25,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

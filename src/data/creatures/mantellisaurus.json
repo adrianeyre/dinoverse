@@ -1,0 +1,123 @@
+{
+  "id": "mantellisaurus",
+  "name": "Mantellisaurus",
+  "pronunciation": {
+    "text": "man-TEL-ee-SOR-us",
+    "audio": "audio/names/mantellisaurus.mp3"
+  },
+  "meaning": "Named after Gideon Mantell",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 130,
+    "to": 120
+  },
+  "regions": ["Europe"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 7,
+    "heightM": 2.2,
+    "weightKg": 750
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Mantellisaurus is named after Gideon Mantell, who discovered Iguanodon.",
+      "It was a lighter, slimmer cousin of Iguanodon.",
+      "It had a spiky thumb on each hand.",
+      "It was about 7 m long, almost twice as long as a car."
+    ],
+    "expert": [
+      "Its arms were only about half as long as its legs, so it may have walked mostly on two legs and dropped onto all fours to rest or walk slowly.",
+      "Its thumb was a cone-shaped spike. Mantell first thought this spike was a horn on Iguanodon's nose!",
+      "The holotype (the fossil the name is based on) was found by Reginald Hooley on the Isle of Wight in 1914 and is on show at the Natural History Museum in London.",
+      "It is an iguanodontian (part of the Iguanodon family tree) with three-toed feet. Fossils are known from England, Belgium, Spain and Germany."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative",
+    "posture": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/mantellisaurus.svg",
+    "alt": "A drawing of Mantellisaurus standing side-on on all fours, with a long, low head and beak, short arms with spiky thumbs, long back legs and a long tail.",
+    "credit": "dinoverse-mantellisaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/mantellisaurus.svg",
+    "alt": "A footprint with three thick, blunt toes spread wide, like a big bird's foot with rounded tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/mantellisaurus-life.glb",
+      "lod": "models/mantellisaurus-life-lod.glb",
+      "print": "models/print/mantellisaurus-life.stl",
+      "credit": "dinoverse-mantellisaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "hand",
+      "label": "Thumb spike",
+      "view": "life",
+      "position": [-0.4, 0.09, 1.88],
+      "fact": "Each thumb was a sharp, cone-shaped spike. Scientists once thought it was a horn on the nose!"
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.45, 0.76, 1.77],
+      "fact": "Its arms were only half as long as its legs."
+    },
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.14, 1.2, 3.19],
+      "fact": "It snipped plants with a toothless beak and ground them up with rows of cheek teeth."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.46, 0.15, -0.18],
+      "fact": "Each foot had three toes. Its footprints have been found on the Isle of Wight."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.2, 1.66, -1.65],
+      "fact": "Its long tail balanced its body when it walked on two legs."
+    }
+  ],
+  "quiz": ["q-mantellisaurus-001", "q-mantellisaurus-002", "q-mantellisaurus-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/mantellisaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/mantellisaurus.json), a simplified reconstruction. 7 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/mantellisaurus-call.mp3",
+      "description": "Deep, honking hoots, like a big goose with a low voice.",
+      "credit": "dinoverse-mantellisaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/mantellisaurus-footsteps.mp3",
+      "description": "Steady, medium-heavy steps, sometimes on two legs and sometimes on four.",
+      "credit": "dinoverse-mantellisaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/mantellisaurus.webp"
+}

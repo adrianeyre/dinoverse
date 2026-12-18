@@ -1,0 +1,10 @@
+.range {
+  flex: 1 1 12rem;
+  max-width: 20rem;
+  accent-color: var(--color-primary);
+}
+
+.value {
+  min-width: 3.5rem;
+  font-weight: var(--font-weight-bold);
+}

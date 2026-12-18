@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Triceratops, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="250" ry="14" fill="#d9c9a3"/>
+  <g fill="#6b6a4a" stroke="#3d3c28" stroke-width="3" stroke-linejoin="round">
+    <!-- tail -->
+    <path d="M190 170 C140 175 90 190 50 215 C100 215 150 210 200 205 Z"/>
+    <!-- back legs -->
+    <path d="M215 200 C210 240 215 280 210 322 L250 322 C250 285 255 250 255 215 Z"/>
+    <!-- body -->
+    <path d="M180 185 C190 130 260 105 340 110 C400 115 440 140 445 185 C445 225 400 245 320 245 C250 245 185 230 180 185 Z"/>
+    <!-- front legs -->
+    <path d="M370 225 C375 255 370 290 372 322 L408 322 C406 290 410 255 405 225 Z"/>
+    <!-- frill -->
+    <path d="M430 175 C425 120 450 80 485 70 C505 100 510 150 495 195 Z"/>
+    <!-- head -->
+    <path d="M450 160 C480 140 530 145 560 170 C580 185 590 205 585 222 C565 230 540 228 520 222 C490 215 455 200 450 160 Z"/>
+    <!-- beak -->
+    <path d="M565 195 C585 198 600 210 598 228 C588 230 580 226 574 220 Z"/>
+  </g>
+  <!-- frill knobs -->
+  <g fill="#e8dcc0"><circle cx="452" cy="95" r="5"/><circle cx="470" cy="76" r="5"/><circle cx="490" cy="72" r="5"/><circle cx="502" cy="95" r="5"/><circle cx="506" cy="125" r="5"/><circle cx="503" cy="158" r="5"/></g>
+  <!-- horns -->
+  <g fill="#efe3c4" stroke="#8a7b58" stroke-width="2" stroke-linejoin="round">
+    <path d="M505 155 C540 130 580 115 615 108 C585 125 555 145 520 165 Z"/>
+    <path d="M565 182 C575 168 585 158 598 152 C594 165 588 178 580 190 Z"/>
+  </g>
+  <circle cx="510" cy="172" r="6" fill="#1b1b1b"/>
+  <circle cx="512" cy="170" r="2" fill="#ffffff"/>
+</svg>

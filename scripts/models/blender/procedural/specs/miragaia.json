@@ -1,0 +1,67 @@
+{
+  "id": "miragaia",
+  "name": "Miragaia",
+  "length": 6.0,
+  "plan": "quad",
+  "foot": "quad",
+  "call": "grunt",
+  "body": {
+    "hip": 2.4,
+    "shoulder": 1.5,
+    "torso": 2.6,
+    "neck": 2.2,
+    "neck_angle": 12,
+    "neck_r": 0.35,
+    "head": 0.85,
+    "head_h": 0.35,
+    "head_w": 0.3,
+    "snout": 0.5,
+    "head_tilt": -25,
+    "tail": 4.6,
+    "tail_droop": 0.5,
+    "leg_r": 0.34,
+    "arm_r": 0.27,
+    "feet": "column",
+    "toes": 3,
+    "front_toes": 3
+  },
+  "extras": [
+    {
+      "kind": "plates",
+      "z0": 4.2,
+      "z1": 0.3,
+      "n": 8,
+      "h": 0.55,
+      "w": 0.75,
+      "profile": "up"
+    },
+    {
+      "kind": "plates",
+      "z0": 0.0,
+      "z1": -3.2,
+      "n": 4,
+      "h": 0.7,
+      "w": 0.75,
+      "profile": "down"
+    },
+    {
+      "kind": "tail_spikes",
+      "pairs": 2,
+      "t0": 0.8,
+      "dt": 0.09,
+      "len": 0.8,
+      "r": 0.07
+    }
+  ],
+  "colours": {
+    "back": "#4d5631",
+    "side": "#7d8550",
+    "belly": "#d8d2a6",
+    "mottle": 0.28,
+    "accent": "#b8682c",
+    "accent2": "#ecc070",
+    "horn": "#e8dcc0",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84
+  }
+}

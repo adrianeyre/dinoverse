@@ -1,0 +1,137 @@
+{
+  "id": "spinosaurus",
+  "name": "Spinosaurus",
+  "pronunciation": {
+    "text": "SPINE-oh-SORE-us",
+    "audio": "audio/names/spinosaurus.mp3"
+  },
+  "meaning": "Spine lizard",
+  "group": "dinosaur",
+  "diet": "piscivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 99,
+    "to": 94
+  },
+  "regions": ["Africa"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 14,
+    "heightM": 4,
+    "weightKg": 7400
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 2,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Spinosaurus had a tall sail on its back.",
+      "It was even longer than T. rex.",
+      "It had a long, narrow snout like a crocodile, and it caught fish.",
+      "Its tail was tall and flat, like a paddle."
+    ],
+    "expert": [
+      "Ideas about Spinosaurus have changed a lot. Old pictures show it with long legs like T. rex, but newer fossils show short back legs and a paddle-like tail.",
+      "How Spinosaurus stood and moved is still debated. Some scientists think it swam well. Others think it waded in shallow water, like a giant heron. Our model shows one current idea.",
+      "The first Spinosaurus fossils were found in Egypt in 1912. They were destroyed by bombing during the Second World War, in 1944.",
+      "Its sail was held up by very long spines growing from its backbone. The tallest were more than 1.5 metres high."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative",
+    "posture": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/spinosaurus.svg",
+    "alt": "A drawing of Spinosaurus side-on, with a tall sail on its back, a long narrow snout, short legs and a paddle-shaped tail.",
+    "credit": "dinoverse-spinosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/spinosaurus.svg",
+    "alt": "A long footprint with three long, thin, widely spread toes ending in claws, with a thin web of skin between the toes, a bit like a duck’s foot.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/spinosaurus-life.glb",
+      "lod": "models/spinosaurus-life-lod.glb",
+      "print": "models/print/spinosaurus-life.stl",
+      "credit": "freddyfoxfreddy-spinosaurus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [-0.15, 3.03, 7.06],
+      "fact": "Its long, narrow snout and cone-shaped teeth were good for gripping slippery fish."
+    },
+    {
+      "id": "sail",
+      "label": "Sail",
+      "view": "life",
+      "position": [-0.68, 6.65, -0.35],
+      "fact": "Nobody knows for sure what the sail was for. It may have been for showing off, like a peacock's tail."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.14, 2.38, -4.52],
+      "fact": "Its tall, flat tail was shaped like a paddle. It may have helped to push it through water."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.81, 1.59, -0.58],
+      "fact": "Its back legs were short for such a big dinosaur. Scientists still debate how it walked on land."
+    },
+    {
+      "id": "eyes",
+      "label": "Eyes",
+      "view": "life",
+      "position": [0.35, 3.46, 5.68],
+      "fact": "Its eyes sat high on its head, so it could see while its snout was in the water, like a crocodile."
+    },
+    {
+      "id": "thumb-claws",
+      "label": "Thumb claws",
+      "view": "life",
+      "position": [-0.28, 1.09, 3.76],
+      "fact": "Its strong arms had a big, curved thumb claw, perhaps for hooking fish."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [1.71, 0.52, -2.53],
+      "fact": "Its broad, flat feet may have been webbed, helping it paddle and walk on soft mud."
+    }
+  ],
+  "quiz": ["q-spino-001", "q-spino-002", "q-spino-003"],
+  "tags": ["popular", "theropod", "hero"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/spinosaurus-life-ar.glb"
+    },
+    "notes": "Life: FreddyFoxFreddy's Spinosaurus (CC BY 4.0), a current reconstruction with short legs and a paddle-like tail, in a swimming pose with its feet hanging down. Honesty: how Spinosaurus stood, walked and swam is still debated, so this posture is one current idea, not a known fact. No Fossil model: no openly licensed Spinosaurus skeleton was found. 14 m long along +Z, lowest claw on y=0, origin at ground centre. AR files use no glTF extensions. Not yet tested on a real iPhone or Android device (blocked by #22/#37)."
+  },
+  "thumbnail": "images/thumbnails/spinosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/spinosaurus-call.mp3",
+      "description": "A gurgling rumble with a watery hiss, a bit like a crocodile growling.",
+      "credit": "dinoverse-spinosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/spinosaurus-footsteps.mp3",
+      "description": "Heavy steps splashing through shallow water.",
+      "credit": "dinoverse-spinosaurus-sounds"
+    }
+  }
+}

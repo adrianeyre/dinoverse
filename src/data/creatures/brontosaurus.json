@@ -1,0 +1,136 @@
+{
+  "id": "brontosaurus",
+  "name": "Brontosaurus",
+  "pronunciation": {
+    "text": "BRON-toh-SORE-us",
+    "audio": "audio/names/brontosaurus.mp3"
+  },
+  "meaning": "Thunder lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 156,
+    "to": 146
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 22,
+    "heightM": 6,
+    "weightKg": 15000
+  },
+  "stats": {
+    "speedKph": 12,
+    "biteForce": 1,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Brontosaurus means \"thunder lizard\".",
+      "It was longer than two buses.",
+      "It ate plants.",
+      "Nobody has ever found a Brontosaurus head!"
+    ],
+    "expert": [
+      "Brontosaurus was a diplodocid sauropod: a long-necked, long-tailed plant-eater.",
+      "For about 100 years scientists counted it as Apatosaurus, until a 2015 phylogenetic study (a family tree built from body features) found enough differences to bring the name back.",
+      "Its original fossil, the holotype (the name-bearing specimen), is kept at Yale's Peabody Museum.",
+      "Only the thumb of each hand had a claw: its other fingers ended in blunt pads."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/brontosaurus.svg",
+    "alt": "A drawing of Brontosaurus side-on, with a bulky body on four thick legs, a very long thick neck rising to a small head and a long, thin whip-like tail.",
+    "credit": "dinoverse-brontosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/brontosaurus.svg",
+    "alt": "An enormous round footprint with three claw marks along one side, and a crescent-shaped hand print with one thumb claw in front of it. It was made by a giant that walked on four legs.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/brontosaurus-life.glb",
+      "lod": "models/brontosaurus-life-lod.glb",
+      "print": "models/print/brontosaurus-life.stl",
+      "credit": "pusztaiandras-brontosaurus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0.9, 9.66, 11.06],
+      "fact": "No Brontosaurus skull has ever been found, so its head is drawn from close relatives."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [0.74, 8.61, 7.57],
+      "fact": "Its neck was unusually wide, deep and heavy, even for a long-necked dinosaur."
+    },
+    {
+      "id": "back",
+      "label": "Size",
+      "view": "life",
+      "position": [-0.02, 6.15, 2.18],
+      "fact": "It was one of the biggest land animals ever: about 22 m long and as heavy as three elephants or more."
+    },
+    {
+      "id": "thumb-claw",
+      "label": "Thumb claw",
+      "view": "life",
+      "position": [1.52, 0.13, 2.23],
+      "fact": "Each front foot had one big, inward-pointing thumb claw. Its other fingers had none."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.46, 2.95, 0.55],
+      "fact": "Thick, pillar-like legs held up its huge weight, like an elephant's."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.27, 1.98, -5.35],
+      "fact": "Its tail was more than half of its whole length."
+    },
+    {
+      "id": "tail-whip",
+      "label": "Tail whip",
+      "view": "life",
+      "position": [-0.54, 0.86, -10.12],
+      "fact": "The tail ended in a long, thin whip. Some scientists think it could crack it, but others are not so sure."
+    }
+  ],
+  "quiz": ["q-bronto-001", "q-bronto-002", "q-bronto-003"],
+  "tags": ["popular", "sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/brontosaurus-life-ar.glb"
+    },
+    "notes": "Life: PAndras' Brontosaurus (CC BY 4.0), the animal only (background, grass and trees removed). 22 m long along +Z, feet on y=0, origin at ground centre. It stands with one front foot raised and its neck held up. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/brontosaurus-call.mp3",
+      "description": "A huge, low rumble that rolls on and on, like distant thunder.",
+      "credit": "dinoverse-brontosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/brontosaurus-footsteps.mp3",
+      "description": "Enormous, slow booms on four giant feet: BOOM-boom, BOOM-boom.",
+      "credit": "dinoverse-brontosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/brontosaurus.webp"
+}

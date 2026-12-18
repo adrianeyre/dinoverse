@@ -1,0 +1,205 @@
+/*
+ * The map spans the page, so its edges line up with the text above and the panel below. With a
+ * legend, the list of continents sits on its left (below it on narrow screens), never over it.
+ */
+.layout {
+  display: grid;
+  gap: var(--gap-grid);
+}
+
+/* Wide screens: the list on the left, exactly as tall as the map (RegionList shares the height). */
+@media (min-width: 52rem) {
+  .withLegend {
+    grid-template-columns: minmax(15rem, 17rem) minmax(0, 1fr);
+    align-items: stretch;
+  }
+
+  .legend {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .legend > * {
+    flex: 1;
+  }
+}
+
+/* Narrow screens: the map first, then the list under it. */
+@media (max-width: 51.99rem) {
+  .legend {
+    order: 1;
+  }
+}
+
+.map {
+  position: relative;
+  width: 100%;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--color-border);
+}
+
+/* Decorative map art. No text ever sits on the map: the continents are listed beside it. */
+.sea {
+  fill: #bfe3ef;
+}
+
+/* A country: filled with its continent's colour, with a thin border to its neighbours. */
+.country {
+  stroke: rgb(107 90 63 / 45%);
+  stroke-width: 0.6;
+  stroke-linejoin: round;
+  transition: filter var(--motion-fast) var(--motion-ease);
+}
+
+/* The country under a mouse or pen pointer, named in the tooltip. */
+.hovered {
+  filter: brightness(1.08);
+  stroke: #6b5a3f;
+  stroke-width: 1.2;
+}
+
+/* The continent's coastline, drawn over its countries. Pointers pass through to the country. */
+.land {
+  fill: none;
+  stroke: #6b5a3f;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+/* A continent: its countries and coastline. */
+.region {
+  transition: opacity var(--motion-normal) var(--motion-ease);
+}
+
+.faded {
+  opacity: 0.5;
+}
+
+/*
+ * The continent being pointed at, on the map or in the list: the others step back, and its own
+ * coastline darkens, so it is easy to find whichever way you came to it.
+ */
+.dimmed {
+  opacity: 0.4;
+}
+
+.highlighted .land {
+  stroke: #3d3323;
+  stroke-width: 2.5;
+}
+
+/* The chosen continent: a thick fern outline, the map's version of --ring-selected. */
+.selected {
+  stroke: var(--color-primary-strong);
+  stroke-width: 5;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+/*
+ * The country tooltip: a small popover beside the pointer. Decorative (aria-hidden), never
+ * catches the pointer, and fades with the motion tokens (0ms with reduced motion).
+ */
+.tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-pair);
+  width: max-content;
+  max-width: min(16rem, 100%);
+  padding: var(--inset-tile);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-float);
+  font-size: var(--font-size-sm);
+  line-height: 1.3;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--motion-fast) var(--motion-ease),
+    visibility 0s linear var(--motion-fast);
+}
+
+.tip[data-open='true'] {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity var(--motion-fast) var(--motion-ease);
+}
+
+.tipTitle {
+  font-weight: var(--font-weight-bold);
+}
+
+.tipMeta {
+  color: var(--color-text-muted);
+}
+
+/* High contrast: plain dark land with bright outlines on a black sea. */
+:global(:root[data-contrast='high']) .sea {
+  fill: #000000;
+}
+
+:global(:root[data-contrast='high']) .country {
+  fill: #333333;
+  stroke: #ffffff;
+  stroke-width: 0.6;
+}
+
+:global(:root[data-contrast='high']) .land {
+  stroke: #ffffff;
+}
+
+:global(:root[data-contrast='high']) .faded {
+  opacity: 1;
+}
+
+:global(:root[data-contrast='high']) .faded .country {
+  fill: #1a1a1a;
+}
+
+:global(:root[data-contrast='high']) .hovered {
+  filter: none;
+  fill: #000000;
+  stroke: var(--color-focus);
+  stroke-width: 2;
+}
+
+:global(:root[data-contrast='high']) .selected {
+  stroke: var(--color-focus);
+}
+
+:global(:root[data-contrast='high']) .dimmed {
+  opacity: 0.45;
+}
+
+:global(:root[data-contrast='high']) .highlighted .land {
+  stroke: var(--color-focus);
+}
+
+/* Windows Contrast Themes: system colours, with the border carrying the tooltip's shape. */
+@media (forced-colors: active) {
+  .tip {
+    background: Canvas;
+    color: CanvasText;
+    border-color: CanvasText;
+  }
+
+  .tipMeta {
+    color: CanvasText;
+  }
+}

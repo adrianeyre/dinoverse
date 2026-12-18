@@ -1,0 +1,129 @@
+{
+  "id": "ledumahadi",
+  "name": "Ledumahadi",
+  "pronunciation": {
+    "text": "leh-DOO-mah-HAH-dee",
+    "audio": "audio/names/ledumahadi.mp3"
+  },
+  "meaning": "Giant thunderclap",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 200,
+    "to": 195
+  },
+  "regions": ["Africa"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 9,
+    "heightM": 3.1,
+    "weightKg": 12000
+  },
+  "stats": {
+    "speedKph": 8,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Ledumahadi was a giant plant-eater from South Africa.",
+      "It weighed about 12 tonnes, about twice as much as a big African elephant.",
+      "It was the biggest land animal alive in its time.",
+      "Its name means 'giant thunderclap' in Sesotho, a language of southern Africa."
+    ],
+    "expert": [
+      "Its full name, Ledumahadi mafube, means 'giant thunderclap at dawn', because it was huge and lived near the dawn of the sauropods. It was named by McPhee and colleagues in 2018.",
+      "It was not a true sauropod but a close relative, a lessemsaurid. It grew giant on its own, an example of convergent evolution (different animals evolving the same feature separately).",
+      "It walked on four legs, but its very thick limbs were held bent, in a crouch, instead of straight like the pillars of later sauropods.",
+      "Growth rings in its bones show it grew quickly, then slowed down; it was a fully grown adult when it died."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/ledumahadi.svg",
+    "alt": "A drawing of Ledumahadi standing side-on on four thick legs, with its front legs slightly bent, a huge heavy body, a fairly long neck, a small head and a long tail.",
+    "credit": "dinoverse-ledumahadi-image"
+  },
+  "footprint": {
+    "file": "images/footprints/ledumahadi.svg",
+    "alt": "A huge, wide footprint with four thick, clawed toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/ledumahadi-life.glb",
+      "lod": "models/ledumahadi-life-lod.glb",
+      "print": "models/print/ledumahadi-life.stl",
+      "credit": "dinoverse-ledumahadi-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "arm",
+      "label": "Front legs",
+      "view": "life",
+      "position": [-0.94, 1.28, 1.74],
+      "fact": "Its front legs were bent at the elbow, not straight like later sauropods'."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.99, 1.42, -0.05],
+      "fact": "Its leg bones were incredibly thick, to hold up 12 tonnes."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.29, 2.21, 2.86],
+      "fact": "Its neck has not been found, but its relatives had fairly long necks."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 2.87, 4.02],
+      "fact": "No skull has been found, so its head is modelled on relatives."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [0.04, 3.09, 0.65],
+      "fact": "Its huge body was about twice as heavy as a big African elephant."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.25, 1.84, -2.13],
+      "fact": "Its long tail helped balance its big body."
+    }
+  ],
+  "quiz": ["q-ledumahadi-001", "q-ledumahadi-002", "q-ledumahadi-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/ledumahadi-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/ledumahadi.json), a simplified reconstruction. 9 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/ledumahadi-call.mp3",
+      "description": "A deep, rolling rumble, like distant thunder.",
+      "credit": "dinoverse-ledumahadi-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/ledumahadi-footsteps.mp3",
+      "description": "Slow, earth-shaking thuds on four heavy feet.",
+      "credit": "dinoverse-ledumahadi-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/ledumahadi.webp"
+}

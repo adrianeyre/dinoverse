@@ -1,0 +1,122 @@
+{
+  "id": "oviraptor",
+  "name": "Oviraptor",
+  "pronunciation": {
+    "text": "OH-vee-RAP-tor",
+    "audio": "audio/names/oviraptor.mp3"
+  },
+  "meaning": "Egg thief",
+  "group": "dinosaur",
+  "diet": "omnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 75,
+    "to": 71
+  },
+  "regions": ["Asia"],
+  "habitat": "desert",
+  "size": {
+    "lengthM": 2,
+    "heightM": 1.2,
+    "weightKg": 35
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Oviraptor means 'egg thief', but it was really looking after its own eggs.",
+      "It had a toothless beak, like a parrot's.",
+      "It was about 2 m long and very bird-like, probably with feathered arms.",
+      "It lived in the Gobi Desert in Mongolia."
+    ],
+    "expert": [
+      "Henry Fairfield Osborn named it in 1924. The skeleton lay on a nest of eggs that he thought belonged to Protoceratops, so he guessed it was stealing them.",
+      "In 1993–94, an embryo inside the same kind of egg, and a relative found sitting on its nest, showed these eggs were oviraptorids' own.",
+      "Its powerful beak could crush hard foods. Scientists have suggested eggs, shellfish, nuts, seeds, plants and small animals.",
+      "Its only skull is crushed, so its crest is not well known. The famous tall-crested skull long shown as Oviraptor actually belongs to a relative, closer to Citipati."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/oviraptor.svg",
+    "alt": "A drawing of Oviraptor standing side-on, a small, bird-like dinosaur with a short head, a toothless beak, a small crest on top of its head, feathered arms like small wings, long legs and a tail ending in a fan of feathers.",
+    "credit": "dinoverse-oviraptor-image"
+  },
+  "footprint": {
+    "file": "images/footprints/oviraptor.svg",
+    "alt": "A small, bird-like footprint with three thin toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/oviraptor-life.glb",
+      "lod": "models/oviraptor-life-lod.glb",
+      "print": "models/print/oviraptor-life.stl",
+      "credit": "dinoverse-oviraptor-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Crest",
+      "view": "life",
+      "position": [0, 1.2, 0.83],
+      "fact": "It probably had a crest on its head, but its only skull is squashed, so nobody knows its exact shape."
+    },
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.04, 0.95, 0.92],
+      "fact": "Its strong, toothless beak could crack hard food."
+    },
+    {
+      "id": "wings",
+      "label": "Feathered arms",
+      "view": "life",
+      "position": [-0.13, 0.37, 0.34],
+      "fact": "Its relatives spread their feathered arms over their nests to keep the eggs safe."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.11, 0.31, 0.66],
+      "fact": "Each long arm ended in three fingers with curved claws."
+    },
+    {
+      "id": "tail-tip",
+      "label": "Tail fan",
+      "view": "life",
+      "position": [0, 0.61, -0.85],
+      "fact": "It may have had a fan of feathers at the end of its tail, for showing off."
+    }
+  ],
+  "quiz": ["q-oviraptor-001", "q-oviraptor-002", "q-oviraptor-003"],
+  "tags": ["theropod", "feathered", "crested"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/oviraptor-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/oviraptor.json), a simplified reconstruction. 2 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/oviraptor-call.mp3",
+      "description": "Soft cooing and clucking, like a big pigeon.",
+      "credit": "dinoverse-oviraptor-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/oviraptor-footsteps.mp3",
+      "description": "Light, quick, pattering steps on two feet.",
+      "credit": "dinoverse-oviraptor-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/oviraptor.webp"
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Diplodocus, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="280" ry="12" fill="#d9c9a3"/>
+  <g fill="#6b6a3a" stroke="#3d3c1e" stroke-width="3" stroke-linejoin="round">
+    <!-- whip tail -->
+    <path d="M215 198 C150 206 70 228 2 268 C80 240 160 228 222 230 Z"/>
+    <!-- far legs -->
+    <path d="M240 230 L238 322 L262 322 L264 236 Z" fill="#57562f"/>
+    <path d="M360 232 L362 322 L386 322 L382 234 Z" fill="#57562f"/>
+    <!-- body -->
+    <path d="M200 205 C215 160 300 145 370 160 C405 168 420 195 410 222 C395 250 300 258 240 245 C210 238 195 225 200 205 Z"/>
+    <!-- near legs -->
+    <path d="M255 225 C262 260 256 290 260 322 L290 322 C288 292 292 262 285 232 Z"/>
+    <path d="M370 225 C378 262 374 292 378 322 L406 322 C402 292 404 258 396 228 Z"/>
+    <!-- long neck and small head -->
+    <path d="M385 170 C425 152 465 132 515 122 C540 117 570 115 590 123 C598 129 596 139 586 142 C565 145 540 143 522 148 C475 162 440 188 405 210 Z"/>
+  </g>
+  <circle cx="576" cy="126" r="4" fill="#1b1b1b"/>
+  <circle cx="577" cy="125" r="1.4" fill="#ffffff"/>
+</svg>

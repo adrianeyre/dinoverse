@@ -1,0 +1,45 @@
+{
+  "id": "glacialisaurus",
+  "name": "Glacialisaurus",
+  "length": 6.5,
+  "plan": "quad",
+  "foot": "prosauropod",
+  "call": "bellow",
+  "body": {
+    "hip": 2.1,
+    "shoulder": 1.8,
+    "torso": 2.4,
+    "bulk": 1.05,
+    "neck": 2.4,
+    "neck_angle": 22,
+    "neck_r": 0.3,
+    "head": 0.85,
+    "head_h": 0.36,
+    "head_w": 0.29,
+    "snout": 0.6,
+    "head_tilt": -15,
+    "tail": 4.8,
+    "tail_r": 0.5,
+    "feet": "toes",
+    "toes": 4,
+    "front_toes": 4,
+    "leg_r": 0.3,
+    "arm_r": 0.24,
+    "thumb_spike": 0.4
+  },
+  "extras": [],
+  "colours": {
+    "back": "#4a5058",
+    "side": "#7b818a",
+    "belly": "#d5d4cc",
+    "mottle": 0.28,
+    "bands": {
+      "colour": "#2f343b",
+      "period": 0.8,
+      "width": 0.2,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

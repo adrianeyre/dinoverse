@@ -1,0 +1,122 @@
+{
+  "id": "camarasaurus",
+  "name": "Camarasaurus",
+  "pronunciation": {
+    "text": "KAM-uh-ruh-SOR-us",
+    "audio": "audio/names/camarasaurus.mp3"
+  },
+  "meaning": "Chambered lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 155,
+    "to": 145
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 15,
+    "heightM": 7.6,
+    "weightKg": 13000
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 2,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Camarasaurus is the most common dinosaur found in the Jurassic Morrison rocks of North America.",
+      "It had a short, boxy head and spoon-shaped teeth for stripping leaves.",
+      "It was about 15 m long, longer than a bus.",
+      "Its name means \"chambered lizard\", after the air spaces in its backbone."
+    ],
+    "expert": [
+      "It replaced each tooth about every 62 days, and up to three replacement teeth waited under each tooth.",
+      "Its bite was almost four times stronger than Diplodocus's, so it could eat tougher plants.",
+      "It had a hook-shaped claw on each thumb, and recurved claws on its first three toes.",
+      "Edward Drinker Cope named it in 1877, during the Bone Wars (a fierce fossil-hunting rivalry with Othniel Marsh)."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/camarasaurus.svg",
+    "alt": "A drawing of Camarasaurus standing side-on, a big four-legged plant-eater with a short, boxy head, a fairly long neck held up, a deep body, pillar-like legs and a medium-length tail.",
+    "credit": "dinoverse-camarasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/camarasaurus.svg",
+    "alt": "A huge, rounded footprint with short claw marks, and a horseshoe-shaped hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/camarasaurus-life.glb",
+      "lod": "models/camarasaurus-life-lod.glb",
+      "print": "models/print/camarasaurus-life.stl",
+      "credit": "dinoverse-camarasaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 7.45, 6.53],
+      "fact": "Its tall, short head had big nose openings, which gave it an arched forehead."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.35, 6.31, 6.87],
+      "fact": "Its spoon-shaped teeth wore out fast. Each one was replaced about every two months."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.7, 5.31, 4.23],
+      "fact": "Scientists still argue about how high it held its neck, from almost level to curving upwards."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [-0.03, 5.23, 0.15],
+      "fact": "Air chambers inside its backbones made them lighter, and gave it its name."
+    },
+    {
+      "id": "hand",
+      "label": "Thumb claw",
+      "view": "life",
+      "position": [-1.12, 0.39, 2.44],
+      "fact": "Each front foot had one big, hook-shaped thumb claw."
+    }
+  ],
+  "quiz": ["q-camarasaurus-001", "q-camarasaurus-002", "q-camarasaurus-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/camarasaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/camarasaurus.json), a simplified reconstruction. 15 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/camarasaurus-call.mp3",
+      "description": "Deep, booming honks, like a giant foghorn.",
+      "credit": "dinoverse-camarasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/camarasaurus-footsteps.mp3",
+      "description": "Slow, heavy, thumping steps on four huge legs.",
+      "credit": "dinoverse-camarasaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/camarasaurus.webp"
+}

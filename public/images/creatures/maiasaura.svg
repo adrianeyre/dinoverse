@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Maiasaura, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="260" ry="14" fill="#d9c9a3"/>
+  <g fill="#4f8a8b" stroke="#24403f" stroke-width="3" stroke-linejoin="round">
+    <!-- long tail -->
+    <path d="M235 150 C180 150 105 155 30 160 C100 185 175 205 240 210 Z"/>
+    <!-- far back leg -->
+    <path d="M280 205 C290 245 284 285 292 322 L320 322 C316 290 318 252 312 218 Z" fill="#417475"/>
+    <!-- body -->
+    <path d="M220 165 C250 125 350 118 420 140 C452 152 460 195 438 220 C398 245 300 245 255 228 C228 214 210 192 220 165 Z"/>
+    <!-- pale belly -->
+    <path d="M262 222 C300 236 380 238 420 224 C400 232 320 236 262 222 Z" fill="#d8c8a8"/>
+    <!-- near back leg -->
+    <path d="M305 195 C325 238 310 278 322 322 L356 322 C350 292 352 252 340 208 Z"/>
+    <!-- front leg -->
+    <path d="M412 205 C418 248 410 290 416 322 L438 322 C434 292 438 252 432 210 Z"/>
+    <!-- neck and head with broad duck bill -->
+    <path d="M410 150 C432 128 452 112 480 104 C505 98 528 104 548 116 C565 124 572 136 562 144 C545 150 520 148 504 152 C484 162 462 182 444 202 Z"/>
+  </g>
+  <!-- small solid crest above the eye -->
+  <path d="M500 104 C506 92 518 90 526 98 C520 104 510 106 500 104 Z" fill="#417475" stroke="#24403f" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- orange stripe along the side -->
+  <path d="M240 175 C300 160 380 158 440 170" fill="none" stroke="#b5622c" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="518" cy="114" r="5" fill="#1b1b1b"/>
+  <circle cx="519" cy="112" r="1.6" fill="#ffffff"/>
+</svg>

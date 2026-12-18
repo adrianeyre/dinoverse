@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="A short, chunky arm with just two clawed fingers">
+  <rect width="240" height="200" fill="#e7f1e4" rx="16"/>
+  <g fill="#557a3a" stroke="#2f4a1f" stroke-width="4" stroke-linejoin="round">
+    <path d="M20 40 C70 30 110 50 130 80 L150 110 C140 125 120 125 110 112 L92 88 C70 80 40 78 20 80 Z"/>
+    <path d="M146 104 C170 110 188 120 196 136 L184 140 C176 128 162 122 146 122 Z"/>
+    <path d="M140 116 C156 134 162 150 160 168 L148 166 C148 152 142 140 128 126 Z"/>
+  </g>
+  <g fill="#f4ecd8" stroke="#2f4a1f" stroke-width="3">
+    <path d="M194 134 L214 150 L192 144 Z"/>
+    <path d="M158 166 L162 190 L148 170 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" role="img" aria-label="A long, pointed beak with no teeth at all, and a small fish">
+  <rect width="200" height="120" fill="#f6ecd6" rx="12"/>
+  <path fill="#e7bf6a" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M14 30 Q60 30 188 54 Q60 50 14 52 Z"/>
+  <path fill="#d9a94e" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M14 60 Q60 60 176 66 Q60 80 14 82 Z"/>
+  <circle cx="30" cy="40" r="4" fill="#6b4f2e"/>
+  <path fill="#5f9cc4" stroke="#6b4f2e" stroke-width="2" stroke-linejoin="round" d="M120 98 Q138 84 156 98 Q138 112 120 98 Z M156 98 L168 90 L168 106 Z"/>
+  <circle cx="128" cy="96" r="2" fill="#6b4f2e"/>
+</svg>

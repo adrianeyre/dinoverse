@@ -1,0 +1,122 @@
+{
+  "id": "borealopelta",
+  "name": "Borealopelta",
+  "pronunciation": {
+    "text": "bor-ee-AL-oh-PEL-ta",
+    "audio": "audio/names/borealopelta.mp3"
+  },
+  "meaning": "Northern shield",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 112,
+    "to": 110
+  },
+  "regions": ["North America"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 5.5,
+    "heightM": 1.8,
+    "weightKg": 1300
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 4
+  },
+  "facts": {
+    "easy": [
+      "Borealopelta is the best-preserved armoured dinosaur ever found. It looks almost like it is asleep!",
+      "A miner found it by accident in 2011, in a mine in Canada.",
+      "It was reddish-brown, darker on top and paler underneath.",
+      "Its last meal was mostly ferns."
+    ],
+    "expert": [
+      "Chemicals from pigment in its skin suggest countershading (a dark back and pale belly), a kind of camouflage. This means even this big armoured animal needed to hide from predators.",
+      "Its osteoderms (bony armour plates) still have their keratin (the material of fingernails) coverings, which made its spikes even longer.",
+      "Its stomach held burnt plant bits (charcoal), so it may have been feeding where a wildfire had recently burned.",
+      "It is a nodosaurid (an armoured dinosaur without a tail club). Its body washed out to sea and sank on its back, which helped it stay whole."
+    ]
+  },
+  "confidence": {
+    "colour": "likely",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/borealopelta.svg",
+    "alt": "A drawing of Borealopelta standing side-on on four short legs, a wide, low armoured dinosaur covered in rows of bony plates, with two long spikes sticking out from its shoulders and a straight tail with no club.",
+    "credit": "dinoverse-borealopelta-image"
+  },
+  "footprint": {
+    "file": "images/footprints/borealopelta.svg",
+    "alt": "A broad, rounded footprint with four short, blunt toes, and a wide hand print in front.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/borealopelta-life.glb",
+      "lod": "models/borealopelta-life-lod.glb",
+      "print": "models/print/borealopelta-life.stl",
+      "credit": "dinoverse-borealopelta-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "spikes",
+      "label": "Shoulder spikes",
+      "view": "life",
+      "position": [-0.7, 1.09, 1.72],
+      "fact": "Two long spikes stuck out from its shoulders, shaped like a bull's horns."
+    },
+    {
+      "id": "armour",
+      "label": "Armour",
+      "view": "life",
+      "position": [-0.2, 1.49, -0.53],
+      "fact": "Rows of bony plates covered its back. Their horny coverings were preserved too."
+    },
+    {
+      "id": "back",
+      "label": "Colour",
+      "view": "life",
+      "position": [-0.08, 1.67, 0.33],
+      "fact": "Its back was reddish-brown. Being darker on top helped it hide."
+    },
+    {
+      "id": "belly",
+      "label": "Last meal",
+      "view": "life",
+      "position": [-0.59, 0.84, 0.46],
+      "fact": "Its stomach, as big as a football, was full of chewed-up ferns."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.17, 1.02, -1.52],
+      "fact": "Its tail was straight and had no club."
+    }
+  ],
+  "quiz": ["q-borealopelta-001", "q-borealopelta-002", "q-borealopelta-003"],
+  "tags": ["armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/borealopelta-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/borealopelta.json), a simplified reconstruction. 5.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/borealopelta-call.mp3",
+      "description": "Low, nasal grunts and soft snuffles.",
+      "credit": "dinoverse-borealopelta-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/borealopelta-footsteps.mp3",
+      "description": "Slow, heavy, shuffling steps on four short legs.",
+      "credit": "dinoverse-borealopelta-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/borealopelta.webp"
+}

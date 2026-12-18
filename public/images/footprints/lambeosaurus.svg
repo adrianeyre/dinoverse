@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A broad footprint with three short, blunt, hoof-like toes.">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="176" rx="36" ry="26"/>
+    <path d="M113.7 162.1 L90.1 121.2 A15.8 15.8 0 0 0 62.7 137.0 L86.3 177.9 Z"/>
+    <path d="M118.2 170.0 L118.2 114.0 A18.2 18.2 0 0 0 81.8 114.0 L81.8 170.0 Z"/>
+    <path d="M114.2 178.2 L139.8 134.0 A16.4 16.4 0 0 0 111.3 117.6 L85.8 161.8 Z"/>
+    <path d="M74 64 C78 46 122 46 126 64 C118 74 82 74 74 64 Z"/>
+  </g>
+</svg>

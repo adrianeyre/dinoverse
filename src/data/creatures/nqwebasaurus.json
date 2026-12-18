@@ -1,0 +1,129 @@
+{
+  "id": "nqwebasaurus",
+  "name": "Nqwebasaurus",
+  "pronunciation": {
+    "text": "n-KWEB-ah-SORE-us",
+    "audio": "audio/names/nqwebasaurus.mp3"
+  },
+  "meaning": "Nqweba lizard (Nqweba is the Xhosa name for Kirkwood)",
+  "group": "dinosaur",
+  "diet": "omnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 140,
+    "to": 136
+  },
+  "regions": ["Africa"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 1,
+    "heightM": 0.5,
+    "weightKg": 1
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Nqwebasaurus was a small, two-legged dinosaur from South Africa, about 1 m long.",
+      "Its full name comes from the Xhosa language: Nqweba is the name for the Kirkwood area, and thwazi means \"fast runner\".",
+      "Its nickname is \"Kirky\", after the Kirkwood rocks where it was found.",
+      "Small stones were found in its belly. They may have helped it grind up food."
+    ],
+    "expert": [
+      "It is the oldest known coelurosaur (the group that includes T. rex and birds) from Africa.",
+      "Gastroliths (stomach stones) and small teeth without saw edges hint that it may have eaten plants as well as small animals.",
+      "Many scientists think it was an early ornithomimosaur, a relative of the ostrich-like dinosaurs, but its place on the family tree is still debated.",
+      "Its third hand claw was straight, not curved. This is rare in theropods, but Struthiomimus had it too."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/nqwebasaurus.svg",
+    "alt": "A drawing of Nqwebasaurus standing side-on on two legs, a small, slim dinosaur with a small head, long arms with grasping hands and a long tail.",
+    "credit": "dinoverse-nqwebasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/nqwebasaurus.svg",
+    "alt": "A small, slender footprint with three thin toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/nqwebasaurus-life.glb",
+      "lod": "models/nqwebasaurus-life-lod.glb",
+      "print": "models/print/nqwebasaurus-life.stl",
+      "credit": "dinoverse-nqwebasaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.46, 0.44],
+      "fact": "No skull has been found, so the shape of its head is a guess based on relatives."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.01, 0.41, 0.47],
+      "fact": "Its teeth had no saw edges, unlike the teeth of many meat-eaters."
+    },
+    {
+      "id": "hands",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.04, 0.15, 0.32],
+      "fact": "Its long hands had three fingers, and the thumb could partly bend towards the others."
+    },
+    {
+      "id": "belly",
+      "label": "Belly",
+      "view": "life",
+      "position": [-0.04, 0.25, 0.16],
+      "fact": "Stomach stones were found in its belly, like the stones ostriches swallow."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.05, 0.22, 0.12],
+      "fact": "It ran on two legs. Part of its name means \"fast runner\"."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.02, 0.28, -0.18],
+      "fact": "Its tail bones are incomplete, so nobody knows exactly how long it was."
+    }
+  ],
+  "quiz": ["q-nqwebasaurus-001", "q-nqwebasaurus-002", "q-nqwebasaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/nqwebasaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/nqwebasaurus.json), a simplified reconstruction. 1 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/nqwebasaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/nqwebasaurus-call.mp3",
+      "description": "Soft chirps and quick peeps.",
+      "credit": "dinoverse-nqwebasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/nqwebasaurus-footsteps.mp3",
+      "description": "Light, quick pattering steps on two feet.",
+      "credit": "dinoverse-nqwebasaurus-sounds"
+    }
+  }
+}

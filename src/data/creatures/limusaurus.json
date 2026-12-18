@@ -1,0 +1,129 @@
+{
+  "id": "limusaurus",
+  "name": "Limusaurus",
+  "pronunciation": {
+    "text": "LEE-moo-SOR-us",
+    "audio": "audio/names/limusaurus.mp3"
+  },
+  "meaning": "Mud lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 161,
+    "to": 157
+  },
+  "regions": ["Asia"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 1.7,
+    "heightM": 0.8,
+    "weightKg": 15
+  },
+  "stats": {
+    "speedKph": 40,
+    "biteForce": 0,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Limusaurus had teeth as a baby, but lost them all and had a beak as a grown-up!",
+      "It was about 1.7 m long, with a long neck, long legs and tiny arms.",
+      "Grown-ups probably ate plants, while youngsters ate a mix of foods.",
+      "Its name means \"mud lizard\", because its fossils were found in ancient mud pits."
+    ],
+    "expert": [
+      "It is the first fossil example of ontogenetic edentulism (losing all the teeth while growing up) in a jawed vertebrate (animal with a backbone and jaws).",
+      "Adults had gastroliths (swallowed stones that help grind plants), and isotope (chemical) signals in their bones match those of plant-eaters.",
+      "It was a noasaurid ceratosaur (one of a group of small, lightly built relatives of Ceratosaurus), the first ceratosaur found in Asia.",
+      "Its hand had lost the first finger completely, which scientists use in debates about how bird hands evolved."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/limusaurus.svg",
+    "alt": "A drawing of Limusaurus standing side-on, a slim two-legged dinosaur with a small beaked head, big eyes, a long neck, tiny arms, long running legs and a long tail.",
+    "credit": "dinoverse-limusaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/limusaurus.svg",
+    "alt": "A slender footprint with three long, narrow toes spread like a bird's.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/limusaurus-life.glb",
+      "lod": "models/limusaurus-life-lod.glb",
+      "print": "models/print/limusaurus-life.stl",
+      "credit": "dinoverse-limusaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.02, 0.68, 0.79],
+      "fact": "Grown-ups had a toothless beak. Babies started with about 40 teeth, which fell out as they grew."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.04, 0.59, 0.56],
+      "fact": "Its long, slim neck held up a small head with big eyes."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.06, 0.39, 0.4],
+      "fact": "Its arms were tiny, even smaller for its size than those of Ceratosaurus."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.06, 0.36, 0.48],
+      "fact": "It had only three fingers. Its first finger had disappeared completely."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.08, 0.37, 0.2],
+      "fact": "Its long lower legs and feet were built for running fast."
+    },
+    {
+      "id": "belly",
+      "label": "Tummy stones",
+      "view": "life",
+      "position": [-0.06, 0.42, 0.27],
+      "fact": "Grown-ups swallowed stones to help mash up plants in their stomachs."
+    }
+  ],
+  "quiz": ["q-limusaurus-001", "q-limusaurus-002", "q-limusaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/limusaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/limusaurus.json), a simplified reconstruction. 1.7 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/limusaurus-call.mp3",
+      "description": "Soft, high honks and peeps, like a goose.",
+      "credit": "dinoverse-limusaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/limusaurus-footsteps.mp3",
+      "description": "Fast, light, springy steps on two feet.",
+      "credit": "dinoverse-limusaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/limusaurus.webp"
+}

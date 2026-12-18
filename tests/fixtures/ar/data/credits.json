@@ -1,0 +1,21 @@
+[
+  {
+    "id": "fixture-credit",
+    "title": "Test fixtures",
+    "author": "Dinoverse project",
+    "licence": "CC0 1.0",
+    "modifications": "None.",
+    "selfMade": true,
+    "files": [
+      "images/ar-pass.svg",
+      "models/ar-pass.glb",
+      "models/ar/ar-pass-ar.glb",
+      "images/ar-too-long.svg",
+      "models/ar-too-long.glb",
+      "models/ar/ar-too-long-ar.glb",
+      "images/ar-floating.svg",
+      "models/ar-floating.glb",
+      "models/ar/ar-floating-ar.glb"
+    ]
+  }
+]

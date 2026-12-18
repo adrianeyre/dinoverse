@@ -1,0 +1,136 @@
+{
+  "id": "minmi",
+  "name": "Minmi",
+  "pronunciation": {
+    "text": "MIN-mee",
+    "audio": "audio/names/minmi.mp3"
+  },
+  "meaning": "Named after Minmi Crossing in Australia",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 120,
+    "to": 112
+  },
+  "regions": ["Australia"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 3,
+    "heightM": 1.2,
+    "weightKg": 300
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 3
+  },
+  "facts": {
+    "easy": [
+      "Minmi is named after a place in Australia.",
+      "It was about 3 m long, the size of a small car.",
+      "It had bony armour, even on its belly.",
+      "It ate plants."
+    ],
+    "expert": [
+      "Minmi was the first thyreophoran (a member of the armoured-dinosaur group) found in the Southern Hemisphere.",
+      "Bony rods called paravertebrae ran along the sides of its backbone. They may be ossified tendons (tendons turned to bone).",
+      "Unusually, it had ventral armour: small bony plates on its belly.",
+      "Some scientists call it a nomen dubium (a doubtful name), because its fossil has few features no other dinosaur has."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/minmi.svg",
+    "alt": "A drawing of Minmi side-on, a small armoured dinosaur with an arched back covered in bony plates, a small low head, fairly long legs and a tapering tail.",
+    "credit": "dinoverse-minmi-image"
+  },
+  "footprint": {
+    "file": "images/footprints/minmi.svg",
+    "alt": "A small, neat footprint with three blunt, spread toes, and a little rounded hand print with stubby fingers in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/minmi-life.glb",
+      "lod": "models/minmi-life-lod.glb",
+      "print": "models/print/minmi-life.stl",
+      "credit": "budiastuti1271-minmi"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [-0.07, 0.63, 1.26],
+      "fact": "No Minmi skull has ever been found, so its head is drawn from close relatives."
+    },
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.08, 0.29, 1.56],
+      "fact": "It was a plant-eater that probably browsed low to the ground."
+    },
+    {
+      "id": "back-armour",
+      "label": "Back armour",
+      "view": "life",
+      "position": [0, 1.28, 0.18],
+      "fact": "Bony plates called osteoderms covered its back."
+    },
+    {
+      "id": "paravertebrae",
+      "label": "Back rods",
+      "view": "life",
+      "position": [0.42, 0.8, -0.22],
+      "fact": "Flat bony rods ran along the sides of its backbone. They gave it its species name, paravertebra."
+    },
+    {
+      "id": "belly-armour",
+      "label": "Belly armour",
+      "view": "life",
+      "position": [0.45, 0.6, -0.02],
+      "fact": "Small bony plates even protected its belly, which most armoured dinosaurs did not have."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.51, 0.46, -0.23],
+      "fact": "Its legs were long for an armoured dinosaur. It may have dashed under bushes to hide."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [0.05, 0.67, -0.92],
+      "fact": "No tail club is known. Its tail was probably just armoured with small plates."
+    }
+  ],
+  "quiz": ["q-minmi-001", "q-minmi-002", "q-minmi-003"],
+  "tags": ["armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/minmi-life-ar.glb"
+    },
+    "notes": "Life: budiastuti1271's Minmi (CC BY 4.0), painted with a self-made colour scheme (the sculpt has no colours). Minmi is known from a partial skeleton without a skull, so the model's head and tail are a reconstruction. 3 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/minmi-call.mp3",
+      "description": "Quick little snuffly grunts, like a busy pig looking for food.",
+      "credit": "dinoverse-minmi-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/minmi-footsteps.mp3",
+      "description": "Light, quick, pattering steps on four short legs.",
+      "credit": "dinoverse-minmi-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/minmi.webp"
+}

@@ -1,0 +1,129 @@
+{
+  "id": "barapasaurus",
+  "name": "Barapasaurus",
+  "pronunciation": {
+    "text": "ba-RAH-pa-SOR-us",
+    "audio": "audio/names/barapasaurus.mp3"
+  },
+  "meaning": "Big-legged lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 196,
+    "to": 184
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 14,
+    "heightM": 5.7,
+    "weightKg": 7000
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Barapasaurus was a giant long-necked plant-eater from India.",
+      "Its name means 'big-legged lizard'. One of its thigh bones is taller than a grown-up!",
+      "It was about 14 m long, longer than a bus.",
+      "It is one of the oldest sauropods ever found."
+    ],
+    "expert": [
+      "About 300 bones from at least six animals were found at one site in central India, making it one of the most completely known Early Jurassic sauropods.",
+      "Its spoon-shaped teeth had wrinkled enamel like later sauropods, but coarse serrations (saw-like edges), an older feature.",
+      "Its backbones already show early pneumatic hollows (air spaces that made bones lighter), a feature later sauropods took much further.",
+      "The bones lay among big fossil tree trunks. Scientists think a flood may have carried the animals and trees together and washed the light skull bones away."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/barapasaurus.svg",
+    "alt": "A drawing of Barapasaurus standing side-on on four long pillar-like legs, a big long-necked plant-eater with a small head, a short deep body and a long tapering tail.",
+    "credit": "dinoverse-barapasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/barapasaurus.svg",
+    "alt": "A large, round footprint with short, blunt toe marks.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/barapasaurus-life.glb",
+      "lod": "models/barapasaurus-life-lod.glb",
+      "print": "models/print/barapasaurus-life.stl",
+      "credit": "dinoverse-barapasaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.96, 1.82, -0.63],
+      "fact": "Its legs were straight like pillars. One thigh bone is more than 1.7 m long."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.26, 4.8, 6.55],
+      "fact": "Its teeth were shaped like spoons, with wrinkly enamel and little bumps along the edges."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.55, 3.91, 4.03],
+      "fact": "Its neck was long, made of stretched-out neck bones."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 5.53, 6.27],
+      "fact": "No skull has been found. Only its teeth tell us about its head."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [0, 3.91, 0.38],
+      "fact": "Its backbones had hollows that made them lighter without making them weaker."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.39, 2.34, -3.52],
+      "fact": "Its long tail balanced its long neck."
+    }
+  ],
+  "quiz": ["q-barapasaurus-001", "q-barapasaurus-002", "q-barapasaurus-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/barapasaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/barapasaurus.json), a simplified reconstruction. 14 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/barapasaurus-call.mp3",
+      "description": "A long, low, rolling moan.",
+      "credit": "dinoverse-barapasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/barapasaurus-footsteps.mp3",
+      "description": "Slow, very heavy thuds on four huge feet.",
+      "credit": "dinoverse-barapasaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/barapasaurus.webp"
+}

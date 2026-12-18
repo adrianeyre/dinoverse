@@ -1,0 +1,129 @@
+{
+  "id": "megapnosaurus",
+  "name": "Megapnosaurus",
+  "pronunciation": {
+    "text": "meg-AP-noh-SOR-us",
+    "audio": "audio/names/megapnosaurus.mp3"
+  },
+  "meaning": "Big dead lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 200,
+    "to": 188
+  },
+  "regions": ["Africa"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 2.2,
+    "heightM": 1,
+    "weightKg": 13
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Megapnosaurus was a slim, speedy meat-eater about 2 m long.",
+      "It had long back legs, like a secretary bird.",
+      "Lots of them were found together in Zimbabwe, in Africa.",
+      "It used to be called Syntarsus, but a beetle already had that name."
+    ],
+    "expert": [
+      "Its first name, Syntarsus ('fused ankle'), was already used for a beetle, so in 2001 three beetle experts gave it the new name Megapnosaurus ('big dead lizard').",
+      "It was a coelophysid (a family of slender early meat-eaters) and a close cousin of Coelophysis. Some scientists still class it as a species of Coelophysis.",
+      "Unlike most later theropods (meat-eating dinosaurs), it had four fingers on each hand, though the fourth was tiny.",
+      "Growth rings in its bones show it lived about seven years, and that some young animals grew bigger than smaller adults."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/megapnosaurus.svg",
+    "alt": "A drawing of Megapnosaurus running side-on on two long thin legs, a slender meat-eater with a narrow pointed head, a long S-shaped neck, small four-fingered hands and a long thin tail.",
+    "credit": "dinoverse-megapnosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/megapnosaurus.svg",
+    "alt": "A slim footprint with three long, thin toes, like a big bird's.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/megapnosaurus-life.glb",
+      "lod": "models/megapnosaurus-life-lod.glb",
+      "print": "models/print/megapnosaurus-life.stl",
+      "credit": "dinoverse-megapnosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.06, 0.94, 0.89],
+      "fact": "The bony rings in its eyes suggest it may have hunted at night."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.05, 0.75, 0.72],
+      "fact": "Its long, S-shaped neck could dart forward quickly to snap up small animals."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.08, 0.34, 0.68],
+      "fact": "It had four fingers on each hand. Most later meat-eating dinosaurs had three or fewer."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.11, 0.48, 0.25],
+      "fact": "Its long, slim back legs made it a fast runner."
+    },
+    {
+      "id": "foot",
+      "label": "Ankles",
+      "view": "life",
+      "position": [-0.11, 0.04, 0.28],
+      "fact": "Some of its ankle bones were joined together. Its old name, Syntarsus, means 'fused ankle'."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.05, 0.6, -0.41],
+      "fact": "Its long, thin tail helped it balance as it ran."
+    }
+  ],
+  "quiz": ["q-megapnosaurus-001", "q-megapnosaurus-002", "q-megapnosaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/megapnosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/megapnosaurus.json), a simplified reconstruction. 2.2 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/megapnosaurus-call.mp3",
+      "description": "Sharp, high yips and chattering squawks.",
+      "credit": "dinoverse-megapnosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/megapnosaurus-footsteps.mp3",
+      "description": "Quick, light, springy steps on two feet.",
+      "credit": "dinoverse-megapnosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/megapnosaurus.webp"
+}

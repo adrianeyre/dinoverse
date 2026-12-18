@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="Two small prints side by side: a long, narrow foot print with four thin toes, and a little hand print with three fingers pointing outwards. It was made by an animal that walked on its hands and feet">
+  <g fill="#6b4f2e">
+    <path d="M130 208 C118 208 114 198 116 186 L104 112 C104 100 160 100 160 112 L146 186 C148 198 142 208 130 208 Z"/>
+    <ellipse cx="108" cy="92" rx="6" ry="16"/>
+    <ellipse cx="124" cy="86" rx="6" ry="18"/>
+    <ellipse cx="140" cy="86" rx="6" ry="18"/>
+    <ellipse cx="156" cy="92" rx="6" ry="16"/>
+    <ellipse cx="52" cy="112" rx="14" ry="11"/>
+    <ellipse cx="34" cy="84" rx="6" ry="22" transform="rotate(-30 34 84)"/>
+    <ellipse cx="56" cy="78" rx="6" ry="24" transform="rotate(4 56 78)"/>
+    <ellipse cx="44" cy="146" rx="6" ry="28" transform="rotate(20 44 146)"/>
+  </g>
+</svg>

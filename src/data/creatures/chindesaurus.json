@@ -1,0 +1,129 @@
+{
+  "id": "chindesaurus",
+  "name": "Chindesaurus",
+  "pronunciation": {
+    "text": "CHIN-dee-SORE-us",
+    "audio": "audio/names/chindesaurus.mp3"
+  },
+  "meaning": "Chinde lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 213,
+    "to": 210
+  },
+  "regions": ["North America"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 2.4,
+    "heightM": 1.1,
+    "weightKg": 30
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Chindesaurus was a meat-eater about the size of a wolf, from Arizona, USA.",
+      "Its skeleton was nicknamed \"Gertie\", after a famous cartoon dinosaur.",
+      "In 1985, Gertie's bones were lifted out of Petrified Forest National Park by helicopter.",
+      "The park still celebrates the helicopter lift every year, on 6 June."
+    ],
+    "expert": [
+      "No skull has been found, so pictures of its head are based on similar dinosaurs.",
+      "Scientists disagree about its family. It has been called a herrerasaurid, an early theropod and a close relative of Tawa.",
+      "A 2026 study placed it in a new group called Morphoraptora, with Tawa and Daemonosaurus.",
+      "Size guesses range from about 2 m to 4 m long, because so few bones are known."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/chindesaurus.svg",
+    "alt": "A drawing of Chindesaurus standing side-on on two long legs, a slim meat-eater with a narrow head, a fairly long neck, short arms and a long, whip-like tail.",
+    "credit": "dinoverse-chindesaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/chindesaurus.svg",
+    "alt": "A slender footprint with three long, clawed toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/chindesaurus-life.glb",
+      "lod": "models/chindesaurus-life-lod.glb",
+      "print": "models/print/chindesaurus-life.stl",
+      "credit": "dinoverse-chindesaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.07, 1.02],
+      "fact": "No skull has been found, so its head shape is a guess."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.06, 0.83, 0.77],
+      "fact": "Its neck bones had shallow dips on the sides, like Tawa's."
+    },
+    {
+      "id": "back",
+      "label": "Back",
+      "view": "life",
+      "position": [0, 0.85, 0.28],
+      "fact": "Its back bones were deep and wide, more like Herrerasaurus's than Tawa's."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.09, 0.79, 0.14],
+      "fact": "Only two backbones joined its hips, a clue scientists used to call it a herrerasaurid."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.13, 0.55, 0.26],
+      "fact": "It had long legs. A complete thigh bone was found."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.06, 0.7, -0.46],
+      "fact": "It had a long, whip-like tail."
+    }
+  ],
+  "quiz": ["q-chindesaurus-001", "q-chindesaurus-002", "q-chindesaurus-003"],
+  "tags": ["theropod", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/chindesaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/chindesaurus.json), a simplified reconstruction. 2.4 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/chindesaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/chindesaurus-call.mp3",
+      "description": "Sharp barks and raspy hisses.",
+      "credit": "dinoverse-chindesaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/chindesaurus-footsteps.mp3",
+      "description": "Quick, light steps on two feet.",
+      "credit": "dinoverse-chindesaurus-sounds"
+    }
+  }
+}

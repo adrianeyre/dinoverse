@@ -1,0 +1,129 @@
+{
+  "id": "jobaria",
+  "name": "Jobaria",
+  "pronunciation": {
+    "text": "joh-BAR-ee-ah",
+    "audio": "audio/names/jobaria.mp3"
+  },
+  "meaning": "Named after Jobar, a giant creature in Tuareg legends",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 167,
+    "to": 161
+  },
+  "regions": ["Africa"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 18,
+    "heightM": 7.4,
+    "weightKg": 20000
+  },
+  "stats": {
+    "speedKph": 8,
+    "biteForce": 1,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Jobaria was a huge long-necked plant-eater about 18 m long, from Niger in Africa.",
+      "It is named after Jobar, a giant creature in Tuareg legends. Some people thought its bones were Jobar's.",
+      "More than 95 percent of its skeleton was found, so it is one of the most complete sauropods ever.",
+      "Young and grown-up Jobaria were found together, so they may have lived in herds of all ages."
+    ],
+    "expert": [
+      "Its neck was short for a sauropod, with only 12 neck bones.",
+      "Its spoon-shaped teeth were good for nipping off small branches.",
+      "Paul Sereno compared its leg bones with an elephant's and thought it could rear up on its back legs.",
+      "Its rocks were first thought to be about 135 million years old, but newer work puts them in the Middle Jurassic."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/jobaria.svg",
+    "alt": "A drawing of Jobaria standing side-on on four pillar-like legs, a huge sauropod with a fairly short, thick neck, a small head and a long tail.",
+    "credit": "dinoverse-jobaria-image"
+  },
+  "footprint": {
+    "file": "images/footprints/jobaria.svg",
+    "alt": "A huge, rounded footprint with short, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/jobaria-life.glb",
+      "lod": "models/jobaria-life-lod.glb",
+      "print": "models/print/jobaria-life.stl",
+      "credit": "dinoverse-jobaria-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0.04, 7.25, 7.87],
+      "fact": "Its skull has been found, which is rare for a sauropod."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.38, 6.01, 8.3],
+      "fact": "Its spoon-shaped teeth nipped off small branches."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.78, 5.19, 5],
+      "fact": "Its neck was fairly short and flexible, with only 12 neck bones."
+    },
+    {
+      "id": "back",
+      "label": "Backbone",
+      "view": "life",
+      "position": [0.05, 5.54, 0.26],
+      "fact": "Its backbone was simpler than in later sauropods such as Diplodocus."
+    },
+    {
+      "id": "leg",
+      "label": "Back legs",
+      "view": "life",
+      "position": [-1.36, 2.6, -1.2],
+      "fact": "Most of its weight rested on its back legs, so it may have reared up."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.55, 3.31, -4.72],
+      "fact": "Its tail was simpler than Diplodocus's and had no thin whip at the end."
+    }
+  ],
+  "quiz": ["q-jobaria-001", "q-jobaria-002", "q-jobaria-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/jobaria-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/jobaria.json), a simplified reconstruction. 18 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/jobaria.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/jobaria-call.mp3",
+      "description": "Deep, rolling rumbles and low honks.",
+      "credit": "dinoverse-jobaria-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/jobaria-footsteps.mp3",
+      "description": "Slow, earth-shaking thuds on four feet.",
+      "credit": "dinoverse-jobaria-sounds"
+    }
+  }
+}

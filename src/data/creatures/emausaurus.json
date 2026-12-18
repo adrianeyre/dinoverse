@@ -1,0 +1,129 @@
+{
+  "id": "emausaurus",
+  "name": "Emausaurus",
+  "pronunciation": {
+    "text": "EM-ow-SORE-us",
+    "audio": "audio/names/emausaurus.mp3"
+  },
+  "meaning": "EMAU lizard (after the University of Greifswald)",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 183,
+    "to": 182
+  },
+  "regions": ["Europe"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 2.5,
+    "heightM": 0.8,
+    "weightKg": 70
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 2
+  },
+  "facts": {
+    "easy": [
+      "Emausaurus was a small, armoured plant-eater about 2.5 m long.",
+      "It had bony studs and spikes in its skin to help protect it.",
+      "Its name comes from the initials of a German university, in Greifswald.",
+      "Its bones were found in a clay pit in northern Germany in 1963."
+    ],
+    "expert": [
+      "It was an early thyreophoran, part of the group that later led to Stegosaurus and Ankylosaurus.",
+      "Its armour included cone-shaped scutes and at least one tall, spiky plate.",
+      "It probably ate tough, low-growing plants such as cycads.",
+      "The only skeleton may be from a young animal, so adults could have been bigger, perhaps 3 to 4 m long."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/emausaurus.svg",
+    "alt": "A drawing of Emausaurus standing side-on on four legs, a small, low plant-eater with a small head, rows of bony studs along its back and a long tail.",
+    "credit": "dinoverse-emausaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/emausaurus.svg",
+    "alt": "A short, broad footprint with four blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/emausaurus-life.glb",
+      "lod": "models/emausaurus-life-lod.glb",
+      "print": "models/print/emausaurus-life.stl",
+      "credit": "dinoverse-emausaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.53, 1.11],
+      "fact": "Its skull was quite like that of its relative Scelidosaurus."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.04, 0.4, 1.17],
+      "fact": "Its small teeth were good for chopping tough, low plants."
+    },
+    {
+      "id": "armour",
+      "label": "Armour",
+      "view": "life",
+      "position": [-0.06, 0.68, -0.18],
+      "fact": "Bony studs and cone-shaped scutes covered its back and tail."
+    },
+    {
+      "id": "arm",
+      "label": "Front legs",
+      "view": "life",
+      "position": [-0.22, 0.3, 0.76],
+      "fact": "Its front legs were strong enough to carry its weight."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.21, 0.07, -0.06],
+      "fact": "Its toe bones were short and block-like."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.06, 0.5, -0.59],
+      "fact": "Most of its armour pieces seem to come from its tail and back."
+    }
+  ],
+  "quiz": ["q-emausaurus-001", "q-emausaurus-002", "q-emausaurus-003"],
+  "tags": ["armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/emausaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/emausaurus.json), a simplified reconstruction. 2.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/emausaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/emausaurus-call.mp3",
+      "description": "Low grunts and soft snorts.",
+      "credit": "dinoverse-emausaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/emausaurus-footsteps.mp3",
+      "description": "Short, heavy, shuffling steps on four feet.",
+      "credit": "dinoverse-emausaurus-sounds"
+    }
+  }
+}

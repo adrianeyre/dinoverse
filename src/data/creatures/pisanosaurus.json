@@ -1,0 +1,122 @@
+{
+  "id": "pisanosaurus",
+  "name": "Pisanosaurus",
+  "pronunciation": {
+    "text": "pih-SAN-oh-SORE-us",
+    "audio": "audio/names/pisanosaurus.mp3"
+  },
+  "meaning": "Pisano's lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 229,
+    "to": 225
+  },
+  "regions": ["South America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 1,
+    "heightM": 0.4,
+    "weightKg": 2
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Pisanosaurus was a small plant-eater about 1 m long, from Argentina.",
+      "It weighed about 2 kg, about as much as a big chicken.",
+      "Only one skeleton has ever been found, and it is in pieces.",
+      "It lived in warm forests by rivers, with ferns, horsetails and giant conifer trees."
+    ],
+    "expert": [
+      "Scientists have argued for over 40 years about what it was. It may be the oldest known ornithischian (bird-hipped dinosaur).",
+      "Some scientists think it was not a true dinosaur but a silesaurid, a close cousin of the dinosaurs.",
+      "It was named in 1967 after Juan Arnaldo Pisano, a palaeontologist from La Plata Museum in Argentina.",
+      "It shared its home with the big hunter Herrerasaurus, which may have eaten it."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/pisanosaurus.svg",
+    "alt": "A drawing of Pisanosaurus standing side-on on two slim legs, a small, lightly built animal with a small head, short arms and a long tail.",
+    "credit": "dinoverse-pisanosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/pisanosaurus.svg",
+    "alt": "A tiny footprint with three slim toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/pisanosaurus-life.glb",
+      "lod": "models/pisanosaurus-life-lod.glb",
+      "print": "models/print/pisanosaurus-life.stl",
+      "credit": "dinoverse-pisanosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.02, 0.33, 0.46],
+      "fact": "Part of its upper jaw was found with its teeth still in place."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.05, 0.32, 0.1],
+      "fact": "Its hip bones are only known from moulds, so their exact shape is uncertain."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.04, 0.2, 0.33],
+      "fact": "Only an imprint of three hand bones has been found."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.07, 0.22, 0.14],
+      "fact": "Both of its thigh bones were found complete."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.06, 0.02, 0.16],
+      "fact": "Some of its toe bones were found, including a claw."
+    }
+  ],
+  "quiz": ["q-pisanosaurus-001", "q-pisanosaurus-002", "q-pisanosaurus-003"],
+  "tags": ["early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/pisanosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/pisanosaurus.json), a simplified reconstruction. 1 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/pisanosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/pisanosaurus-call.mp3",
+      "description": "Quiet clicks and chirps.",
+      "credit": "dinoverse-pisanosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/pisanosaurus-footsteps.mp3",
+      "description": "Very light, pattering steps on two feet.",
+      "credit": "dinoverse-pisanosaurus-sounds"
+    }
+  }
+}

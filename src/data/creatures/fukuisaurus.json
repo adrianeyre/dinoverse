@@ -1,0 +1,122 @@
+{
+  "id": "fukuisaurus",
+  "name": "Fukuisaurus",
+  "pronunciation": {
+    "text": "foo-KOO-ee-SORE-us",
+    "audio": "audio/names/fukuisaurus.mp3"
+  },
+  "meaning": "Fukui lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 121,
+    "to": 115
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 4.7,
+    "heightM": 1.5,
+    "weightKg": 400
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Fukuisaurus was a plant-eater from Japan, about 4.7 m long.",
+      "Its name means \"Fukui lizard\", after the part of Japan where it was found.",
+      "It usually walked on two legs, but it could also walk on four.",
+      "It was a relative of Iguanodon."
+    ],
+    "expert": [
+      "Unlike its relatives, its skull could not flex: its upper jaw bone was locked firmly in place.",
+      "It was first named from just two bones, an upper jaw bone and a cheekbone. Much more of the skeleton has been found since.",
+      "It lived alongside the meat-eater Fukuiraptor and the giant sauropod Fukuititan.",
+      "Scientists disagree about its family tree. Some place it among the early relatives of duck-billed dinosaurs, others just outside that group."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/fukuisaurus.svg",
+    "alt": "A drawing of Fukuisaurus standing side-on on four legs, a bulky plant-eater with a long head, a heavy body, sturdy legs and a long tail.",
+    "credit": "dinoverse-fukuisaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/fukuisaurus.svg",
+    "alt": "A footprint with three broad, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/fukuisaurus-life.glb",
+      "lod": "models/fukuisaurus-life-lod.glb",
+      "print": "models/print/fukuisaurus-life.stl",
+      "credit": "dinoverse-fukuisaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.2, 2],
+      "fact": "Its skull was stiff: its upper jaw could not flex like its relatives' jaws."
+    },
+    {
+      "id": "snout",
+      "label": "Upper jaw",
+      "view": "life",
+      "position": [0, 0.78, 2.34],
+      "fact": "Its upper jaw bone was one of the first two bones found."
+    },
+    {
+      "id": "body",
+      "label": "Body",
+      "view": "life",
+      "position": [0.01, 1.43, 0.45],
+      "fact": "Its body shape was like that of Iguanodon and Ouranosaurus."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.3, 0.51, 1.19],
+      "fact": "It could put its arms down and walk on all fours."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.37, 0.82, -0.04],
+      "fact": "It usually walked on its two strong back legs."
+    }
+  ],
+  "quiz": ["q-fukuisaurus-001", "q-fukuisaurus-002", "q-fukuisaurus-003"],
+  "tags": ["ornithopod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/fukuisaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/fukuisaurus.json), a simplified reconstruction. 4.7 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/fukuisaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/fukuisaurus-call.mp3",
+      "description": "Low honks and grunts.",
+      "credit": "dinoverse-fukuisaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/fukuisaurus-footsteps.mp3",
+      "description": "Steady, heavy steps, sometimes on four feet.",
+      "credit": "dinoverse-fukuisaurus-sounds"
+    }
+  }
+}

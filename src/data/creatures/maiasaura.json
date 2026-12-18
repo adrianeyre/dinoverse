@@ -1,0 +1,136 @@
+{
+  "id": "maiasaura",
+  "name": "Maiasaura",
+  "pronunciation": {
+    "text": "MY-a-SAW-ra",
+    "audio": "audio/names/maiasaura.mp3"
+  },
+  "meaning": "Good mother lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 80,
+    "to": 75
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 9,
+    "heightM": 3,
+    "weightKg": 3000
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 2,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Maiasaura's name means 'good mother lizard'.",
+      "Mothers laid their eggs in nests on the ground, close together in big groups.",
+      "Grown-ups probably looked after their babies and brought them food.",
+      "It was a duck-billed dinosaur that ate plants."
+    ],
+    "expert": [
+      "It was found in 1978 in Montana, USA, at a nesting site later called Egg Mountain, with nests, eggs and babies. It was named in 1979.",
+      "Nests were about 7 metres apart, less than one adult's length. Each held 30 to 40 eggs, kept warm by rotting plants rather than by a parent sitting on them.",
+      "Hatchlings had weak legs and partly worn teeth, which suggests parents brought food to the nest.",
+      "Young Maiasaura walked mostly on two legs and grown-ups mostly on four. Bonebeds (layers full of bones) suggest herds of up to 10,000 animals."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/maiasaura.svg",
+    "alt": "A drawing of Maiasaura standing side-on, with a broad, duck-like beak, a small crest above its eyes, and a long tail held out straight.",
+    "credit": "dinoverse-maiasaura-image"
+  },
+  "footprint": {
+    "file": "images/footprints/maiasaura.svg",
+    "alt": "A wide footprint with three short, blunt toes and a big, rounded heel pad.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/maiasaura-life.glb",
+      "lod": "models/maiasaura-life-lod.glb",
+      "print": "models/print/maiasaura-life.stl",
+      "credit": "dinodandragonman-maiasaura"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [0.01, 2.16, 4.56],
+      "fact": "Its wide, duck-like beak cropped plants. Behind it were rows of hundreds of teeth for grinding."
+    },
+    {
+      "id": "crest",
+      "label": "Crest",
+      "view": "life",
+      "position": [0, 2.81, 3.62],
+      "fact": "A short, solid crest sat between and just above its eyes."
+    },
+    {
+      "id": "eyes",
+      "label": "Eyes",
+      "view": "life",
+      "position": [0.26, 2.3, 3.83],
+      "fact": "Babies had big eyes and short snouts. This may have made grown-ups want to look after them, as baby animals do today."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [0.21, 2.29, 4.05],
+      "fact": "Babies' teeth were already a bit worn while they were still in the nest, so scientists think grown-ups brought them food."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [0.52, 0.85, 2.3],
+      "fact": "Young Maiasaura walked mostly on two legs. As they grew bigger, they walked mostly on all four."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.71, 1.53, 1.07],
+      "fact": "Babies grew fast: from about 41 centimetres to as much as 147 centimetres long in their first year."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.01, 3.08, -1.98],
+      "fact": "Its long, deep tail balanced the front of its body when it stood on its back legs."
+    }
+  ],
+  "quiz": ["q-maia-001", "q-maia-002", "q-maia-003"],
+  "tags": ["hadrosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/maiasaura-life-ar.glb"
+    },
+    "notes": "Life: Dino Dan's (DinoDanDragonMan) rigged Maiasaura (CC BY 4.0), rest pose, smoothed once. 9 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/maiasaura-call.mp3",
+      "description": "A soft, low, rising bellow, like a cow calling to its calf.",
+      "credit": "dinoverse-maiasaura-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/maiasaura-footsteps.mp3",
+      "description": "Slow, heavy steps on four legs.",
+      "credit": "dinoverse-maiasaura-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/maiasaura.webp"
+}

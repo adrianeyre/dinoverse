@@ -1,0 +1,122 @@
+{
+  "id": "bajadasaurus",
+  "name": "Bajadasaurus",
+  "pronunciation": {
+    "text": "bah-HAH-dah-SOR-us",
+    "audio": "audio/names/bajadasaurus.mp3"
+  },
+  "meaning": "Named after Bajada Colorada in Argentina",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 145,
+    "to": 133
+  },
+  "regions": ["South America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 9,
+    "heightM": 3,
+    "weightKg": 4000
+  },
+  "stats": {
+    "speedKph": 12,
+    "biteForce": 1,
+    "armour": 2
+  },
+  "facts": {
+    "easy": [
+      "Bajadasaurus was a long-necked plant-eater with two rows of very long spines on its neck.",
+      "Its neck spines curved forwards, towards its head.",
+      "It lived in Patagonia, in Argentina, South America.",
+      "Its skull and part of its neck were found in 2010, and it was named in 2019."
+    ],
+    "expert": [
+      "Its neural spines (bony spikes on top of the vertebrae) were bifurcated (split in two), up to 58 cm long, and pointed forward whatever position the neck was in.",
+      "Gallina and colleagues suggested the spines were a passive defence (a barrier that works without moving), perhaps with a horny sheath; a 2022 study of its relative Amargasaurus suggests a skin sail instead.",
+      "Its orbits (eye sockets) can be seen from above, so it may have been able to look forward while feeding with its head down.",
+      "It is a dicraeosaurid (a family of smaller, shorter-necked sauropods), and it has the most complete skull known for the group."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/bajadasaurus.svg",
+    "alt": "A drawing of Bajadasaurus standing side-on, a four-legged plant-eater with a fairly short neck carrying two rows of tall, forward-curving spines, a long slim head, a bulky body, pillar-like legs and a long tail.",
+    "credit": "dinoverse-bajadasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/bajadasaurus.svg",
+    "alt": "A large, rounded footprint with short blunt toes, and a horseshoe-shaped hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/bajadasaurus-life.glb",
+      "lod": "models/bajadasaurus-life-lod.glb",
+      "print": "models/print/bajadasaurus-life.stl",
+      "credit": "dinoverse-bajadasaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "spikes",
+      "label": "Neck spines",
+      "view": "life",
+      "position": [-0.2, 2.11, 3.73],
+      "fact": "Two rows of long, bony spines curved forward from its neck. They may have helped keep hunters away."
+    },
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.26, 2.47, 3.91],
+      "fact": "Its eyes were placed so it may have seen straight ahead while it ate."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.17, 2.04, 4.21],
+      "fact": "Its thin, pencil-shaped teeth were only at the front of its jaws."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.38, 2.12, 2.75],
+      "fact": "For a sauropod, its neck was quite short, like those of its close relatives."
+    },
+    {
+      "id": "back",
+      "label": "Body",
+      "view": "life",
+      "position": [-0.02, 2.71, 0.47],
+      "fact": "Only its skull and a few neck bones are known, so its body is modelled on close relatives like Amargasaurus."
+    }
+  ],
+  "quiz": ["q-bajadasaurus-001", "q-bajadasaurus-002", "q-bajadasaurus-003"],
+  "tags": ["sauropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/bajadasaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/bajadasaurus.json), a simplified reconstruction. 9 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/bajadasaurus-call.mp3",
+      "description": "Deep, rattling rumbles and hoots.",
+      "credit": "dinoverse-bajadasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/bajadasaurus-footsteps.mp3",
+      "description": "Heavy, steady thuds on four legs.",
+      "credit": "dinoverse-bajadasaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/bajadasaurus.webp"
+}

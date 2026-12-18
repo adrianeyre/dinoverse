@@ -1,0 +1,17 @@
+[
+  {
+    "id": "q-fixture",
+    "creatures": ["ar-pass", "ar-too-long", "ar-floating"],
+    "easy": {
+      "text": "Is this a test?",
+      "options": ["Yes", "No"],
+      "answer": "Yes"
+    },
+    "expert": {
+      "text": "Is this a test?",
+      "options": ["Yes", "No"],
+      "answer": "Yes"
+    },
+    "hint": "It is."
+  }
+]

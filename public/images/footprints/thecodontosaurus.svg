@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A small footprint with four slim toes, the inner one shortest.">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="160" rx="34" ry="30"/>
+    <path d="M108.6 143.3 Q92.4 122.6 77.4 112.2 L61.0 100.0 L68.8 118.9 Q75.2 136.0 91.4 156.7 Z"/>
+    <path d="M109.9 147.7 Q101.2 109.9 90.4 85.9 L81.4 69.2 L80.5 88.2 Q81.4 114.5 90.1 152.3 Z"/>
+    <path d="M110.8 152.3 Q120.0 109.2 120.7 79.3 L119.4 58.6 L109.9 77.0 Q98.3 104.6 89.2 147.7 Z"/>
+    <path d="M109.3 156.8 Q127.7 131.5 135.3 111.3 L142.8 91.1 L126.0 104.5 Q109.1 118.0 90.7 143.2 Z"/>
+  </g>
+</svg>

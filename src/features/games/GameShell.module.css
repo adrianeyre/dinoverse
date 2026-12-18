@@ -1,0 +1,208 @@
+.intro,
+.celebrate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 44rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* The intro and the celebration lead with one picture: an emoji in a tinted art panel. */
+.art {
+  display: grid;
+  place-items: center;
+  width: min(100%, 20rem);
+  aspect-ratio: 2 / 1;
+  margin: 0 0 var(--gap-block);
+  border-radius: var(--radius-lg);
+  background: var(--color-accent-soft);
+  line-height: 1;
+}
+
+:global(:root[data-contrast='high']) .art {
+  border: 2px solid var(--color-border-subtle);
+  background: var(--color-surface-alt);
+}
+
+.intro h1:focus,
+.celebrate h1:focus,
+.title:focus {
+  outline: none;
+}
+
+.bigPicture {
+  font-size: 5rem;
+}
+
+.introText {
+  margin-bottom: var(--gap-block);
+  font-size: var(--font-size-lg);
+  text-wrap: pretty;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap-controls);
+  margin: var(--gap-block) 0 0;
+}
+
+.option input {
+  width: 1.75rem;
+  height: 1.75rem;
+  min-height: 0;
+  accent-color: var(--color-primary);
+}
+
+.hint {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gap-controls);
+  margin-top: var(--gap-block);
+}
+
+.playing {
+  position: relative;
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-controls);
+  margin-bottom: var(--gap-block);
+}
+
+.title {
+  flex: 1;
+  margin: 0;
+  font-size: var(--font-size-xl);
+}
+
+.timer {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--gap-inline);
+  min-height: var(--tap-target);
+  margin: 0;
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-alt);
+  font-weight: var(--font-weight-bold);
+  font-variant-numeric: tabular-nums;
+}
+
+.board {
+  min-height: 12rem;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: var(--gutter);
+  background: var(--color-overlay);
+}
+
+.dialog {
+  width: min(100%, 26rem);
+  padding: var(--inset-panel);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  text-align: center;
+  box-shadow: var(--shadow-float);
+}
+
+.dialogTitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap-inline);
+}
+
+.dialog > p {
+  margin: 0;
+}
+
+/* Three choices in a narrow dialog: a column of full-width buttons, so none is left alone. */
+.dialog .actions {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.confetti {
+  font-size: 3.5rem;
+  animation: bounce var(--motion-slow) var(--motion-ease) 3 alternate;
+}
+
+@keyframes bounce {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-0.5rem);
+  }
+}
+
+.message {
+  margin-bottom: var(--gap-controls);
+  font-size: var(--font-size-lg);
+  text-wrap: pretty;
+}
+
+.rewards {
+  display: grid;
+  gap: var(--gap-controls);
+  width: 100%;
+  margin: var(--gap-block) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* A reward: the Badge's picture in its own chip, then its words, left-aligned. */
+.toast {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-controls);
+  padding: var(--inset-tile);
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.35;
+  text-align: start;
+}
+
+.toastArt {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: calc(var(--radius-md) - var(--space-3));
+  background: var(--color-surface);
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+/* A new Rank (R2): the biggest news on the reward screen. */
+.rankUp {
+  border-color: var(--color-accent);
+  background: var(--color-surface);
+  font-size: var(--font-size-lg);
+}
+
+.extra {
+  margin-top: var(--gap-block);
+}

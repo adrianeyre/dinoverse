@@ -1,0 +1,42 @@
+{
+  "id": "pampadromaeus",
+  "name": "Pampadromaeus",
+  "length": 1.2,
+  "plan": "biped",
+  "foot": "prosauropod",
+  "call": "bellow",
+  "body": {
+    "bulk": 0.72,
+    "hip": 3.0,
+    "torso": 2.3,
+    "torso_tilt": 8,
+    "neck": 1.5,
+    "neck_angle": 28,
+    "neck_r": 0.27,
+    "head": 1.05,
+    "head_h": 0.38,
+    "head_w": 0.28,
+    "snout": 0.38,
+    "tail": 4.8,
+    "tail_r": 0.5,
+    "arm": 1.25,
+    "arm_r": 0.11,
+    "thumb_spike": 0.2,
+    "toes": 4
+  },
+  "extras": [],
+  "colours": {
+    "back": "#7c5a1e",
+    "side": "#b68a3c",
+    "belly": "#ecdcae",
+    "mottle": 0.28,
+    "bands": {
+      "colour": "#5a3f12",
+      "period": 0.5,
+      "width": 0.25,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

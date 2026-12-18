@@ -1,0 +1,200 @@
+/*
+ * Dinoverse design tokens (PRD §11.2, §11.3, §12.1 Styling; ADR 0006).
+ *
+ * The look: "field-guide jungle". Warm parchment pages, a deep fern green for actions, amber for
+ * highlights, chunky rounded shapes with soft, toy-like shadows, and Baloo 2 headings over Nunito
+ * text. It is built to meet WCAG 2.2 AA: every colour is a 6-digit hex so
+ * src/styles/contrast.test.ts can audit each text pair (4.5:1) and each non-text pair (3:1).
+ *
+ * Setting data-contrast="high" on <html> switches on the high-contrast set.
+ */
+:root {
+  /* Colour: surfaces */
+  --color-bg: #fff8ec;
+  --color-surface: #ffffff;
+  --color-surface-alt: #fdeccf;
+  --color-surface-sunken: #f7efe0;
+  --color-primary-soft: #e2f1e8;
+  --color-accent-soft: #fde2b8;
+  --color-sky: #dff1fa;
+  /* Friendly tints for icon chips (decoration beside a label; never status). */
+  --color-sky-soft: #dcecf8;
+  --color-sky-strong: #145c8a;
+  --color-berry-soft: #f6e1ea;
+  --color-berry-strong: #8a2a5b;
+
+  /* Colour: text and actions */
+  --color-text: #2a2118;
+  --color-text-muted: #5c4d3c;
+  --color-primary: #1f6f4a;
+  --color-primary-hover: #185a3c;
+  --color-primary-strong: #164f35;
+  --color-on-primary: #ffffff;
+  --color-accent: #f08a3e;
+  --color-on-accent: #2a2118;
+  --color-accent-strong: #8f3f0a;
+  --color-link: #145c8a;
+  --color-focus: #0b57d0;
+  --color-border: #8a7558;
+  --color-border-subtle: #ead9bb;
+  --color-danger: #b3261e;
+  --color-success: #1f6f4a;
+
+  /* Colour: scenes */
+  --color-viewer-top: #cfe6f2;
+  --color-viewer-bottom: #f6e7c8;
+  --color-ground: #e3cf9f;
+  --color-overlay: rgb(42 33 24 / 55%);
+
+  /* Type: Baloo 2 for headings and the brand, Nunito for reading. Both self-hosted (ADR 0004). */
+  --font-body: 'Nunito', 'Trebuchet MS', system-ui, sans-serif;
+  --font-display: 'Baloo 2', 'Nunito', 'Trebuchet MS', system-ui, sans-serif;
+  --font-size-xs: 0.9375rem;
+  --font-size-sm: 1rem;
+  --font-size-md: 1.25rem;
+  --font-size-lg: 1.5rem;
+  --font-size-xl: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem);
+  --font-size-xxl: clamp(2.25rem, 1.6rem + 2.6vw, 3.5rem);
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+  --font-weight-heavy: 800;
+  --line-height-body: 1.6;
+  --line-height-heading: 1.15;
+  --measure: 68ch;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --gutter: clamp(1rem, 0.6rem + 1.8vw, 2rem);
+
+  /*
+   * Spacing roles (DESIGN.md, Spacing). Components use these names, not the raw steps, so one
+   * kind of gap is the same size everywhere. Smaller things sit closer: a title is closer to its
+   * meta than to the next card, and a card is closer to its neighbour than to the next section.
+   */
+  --gap-pair: var(--space-1); /* a title and its subtitle: one item */
+  --gap-inline: var(--space-2); /* an icon and its label; chips in a row */
+  --gap-controls: var(--space-3); /* buttons in a toolbar or action row */
+  --gap-grid: clamp(var(--space-4), 0.8rem + 0.8vw, var(--space-5)); /* cards in a grid */
+  --gap-block: var(--space-5); /* blocks inside one section; heading to its content */
+  --gap-section: var(--space-7); /* one page section to the next */
+  --inset-tile: var(--space-3); /* small surfaces: tiles, chips with icons, popovers */
+  --inset-card: var(--space-4); /* cards */
+  --inset-panel: clamp(var(--space-4), 0.6rem + 1.6vw, var(--space-5)); /* panels, fieldsets */
+  --inset-hero: clamp(var(--space-5), 0.8rem + 3vw, var(--space-7)); /* the home hero */
+
+  /* Icons: one family (Lucide), one stroke, three sizes. */
+  --icon-sm: 18px;
+  --icon-md: 20px;
+  --icon-lg: 24px;
+  --icon-stroke: 2.25;
+
+  /*
+   * Radius. Nested shapes are concentric: an inner radius is the outer radius minus the padding
+   * between them (a 16px tile with an 8px inset holds an 8px chip).
+   */
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+  --radius-pill: 999px;
+
+  /* Sizing */
+  --tap-target: 48px;
+  --focus-ring-width: 3px;
+  --content-width: 76rem;
+  /* The pinned footer's height, measured by SiteFooter (0 when it is not pinned). */
+  --site-footer-height: 0px;
+
+  /* Motion */
+  --motion-fast: 120ms;
+  --motion-normal: 220ms;
+  --motion-slow: 400ms;
+  --motion-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --motion-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+
+  /* Shadow: soft and toy-like, a crisp "lip" below plus a wide glow */
+  --shadow-card: 0 2px 0 rgb(138 117 88 / 16%), 0 12px 30px -12px rgb(31 60 45 / 22%);
+  /* A card under the pointer: lifted further, with a soft sky-tinted glow beneath. */
+  --shadow-lift: 0 4px 0 rgb(138 117 88 / 14%), 0 22px 40px -16px rgb(20 92 138 / 30%);
+  --shadow-raised: 0 4px 0 rgb(22 79 53 / 28%), 0 16px 32px -12px rgb(42 33 24 / 28%);
+  /* A neutral lip, so it sits under a button of any colour. */
+  --shadow-button: 0 3px 0 rgb(42 33 24 / 22%);
+  --shadow-button-pressed: 0 1px 0 rgb(42 33 24 / 22%);
+  --shadow-bar: 0 -6px 24px -12px rgb(42 33 24 / 25%);
+  /* Popovers and panels floating over a 3D scene or the map. */
+  --shadow-float: 0 4px 16px rgb(42 33 24 / 25%);
+  /* The chosen item in a picker (a part, a colour, a slot): a solid ring, not a glow. */
+  --ring-selected: 0 0 0 3px var(--color-primary);
+}
+
+:root[data-contrast='high'] {
+  --color-bg: #000000;
+  --color-surface: #000000;
+  --color-surface-alt: #1a1a1a;
+  --color-surface-sunken: #000000;
+  --color-primary-soft: #1a1a1a;
+  --color-accent-soft: #1a1a1a;
+  --color-sky: #000000;
+  --color-sky-soft: #1a1a1a;
+  --color-sky-strong: #ffd400;
+  --color-berry-soft: #1a1a1a;
+  --color-berry-strong: #ffd400;
+  --color-accent-strong: #ffd400;
+  --color-text: #ffffff;
+  --color-text-muted: #f2f2f2;
+  --color-primary: #ffd400;
+  --color-primary-hover: #ffe566;
+  --color-primary-strong: #ffd400;
+  --color-on-primary: #000000;
+  --color-accent: #ffd400;
+  --color-on-accent: #000000;
+  --color-link: #8fd3ff;
+  --color-focus: #ffd400;
+  --color-border: #ffffff;
+  --color-border-subtle: #ffffff;
+  --color-danger: #ff8a80;
+  --color-success: #7ee2a8;
+  --color-viewer-top: #1a1a1a;
+  --color-viewer-bottom: #333333;
+  --color-ground: #4d4d4d;
+  --color-overlay: rgb(0 0 0 / 80%);
+  --shadow-card: none;
+  --shadow-lift: none;
+  --shadow-raised: none;
+  --shadow-button: none;
+  --shadow-button-pressed: none;
+  --shadow-bar: none;
+  --shadow-float: none;
+}
+
+/* The optional dyslexia-friendly font (§11.2). Layout loads its files only when it is on. */
+:root[data-font='dyslexic'] {
+  --font-body: 'OpenDyslexic', 'Comic Sans MS', 'Trebuchet MS', system-ui, sans-serif;
+  --font-display: var(--font-body);
+}
+
+/*
+ * Turn animations off when reduced motion is on (P2). The media query covers the moment before
+ * the app starts; once it has, data-reduced-motion holds the effective value, so a grown-up who
+ * switches "Less movement" off on a device that asks for it gets animations back.
+ */
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-reduced-motion='false']) {
+    --motion-fast: 0ms;
+    --motion-normal: 0ms;
+    --motion-slow: 0ms;
+  }
+}
+
+:root[data-reduced-motion='true'] {
+  --motion-fast: 0ms;
+  --motion-normal: 0ms;
+  --motion-slow: 0ms;
+}

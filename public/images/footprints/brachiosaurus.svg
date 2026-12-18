@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A huge round footprint, like an elephant&apos;s, with a big curved, horseshoe-shaped hand print in front of it. It was made by an animal that walked on four big legs">
+  <g fill="#6b4f2e">
+    <path d="M100 18 C142 18 164 34 164 50 C164 64 152 68 140 60 C128 52 114 48 100 48 C86 48 72 52 60 60 C48 68 36 64 36 50 C36 34 58 18 100 18 Z"/>
+    <ellipse cx="100" cy="148" rx="64" ry="64"/>
+    <ellipse cx="56" cy="96" rx="9" ry="13" transform="rotate(-30 56 96)"/>
+    <ellipse cx="78" cy="86" rx="9" ry="13" transform="rotate(-12 78 86)"/>
+    <ellipse cx="102" cy="82" rx="9" ry="13"/>
+  </g>
+</svg>

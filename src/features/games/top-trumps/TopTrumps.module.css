@@ -1,0 +1,275 @@
+.game {
+  display: grid;
+  gap: var(--gap-controls);
+}
+
+.progress {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--gap-inline);
+  margin: 0;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+}
+
+.progress:focus {
+  outline: none;
+}
+
+.instructions {
+  margin: 0;
+  font-size: var(--font-size-md);
+}
+
+.table {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--gap-grid);
+  align-items: start;
+  margin-top: var(--gap-controls);
+}
+
+/* A Top Trumps card: an eyebrow, the picture, the name over its kind, then the stats. */
+.card {
+  display: grid;
+  gap: var(--gap-controls);
+  padding: var(--inset-card);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+/* The hidden card mirrors the real one: eyebrow, then a picture panel the same shape. */
+.hidden {
+  align-content: start;
+  background: var(--color-surface-alt);
+}
+
+.hiddenText {
+  margin: 0;
+  text-align: center;
+}
+
+.owner {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: var(--font-size-sm);
+}
+
+.mystery {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 0;
+  border-radius: calc(var(--radius-lg) - var(--space-4));
+  background: var(--color-surface);
+  font-size: 4rem;
+  line-height: 1;
+}
+
+/* Concentric with the card: its radius minus the 16px inset. */
+.picture {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  border-radius: calc(var(--radius-lg) - var(--space-4));
+  background: var(--color-surface-alt);
+}
+
+.title {
+  display: grid;
+  gap: var(--gap-pair);
+}
+
+.name {
+  margin: 0;
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+}
+
+.kind {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.35;
+}
+
+.stats {
+  display: grid;
+  gap: var(--gap-inline);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.statButton,
+.statRow {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0 var(--space-2);
+  width: 100%;
+  min-height: var(--tap-target);
+  padding: var(--space-2) var(--space-3);
+  border: 2px solid var(--color-border);
+  border-radius: calc(var(--radius-lg) - var(--space-4));
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--font-size-md);
+  text-align: left;
+}
+
+.statButton {
+  justify-content: stretch;
+}
+
+.statButton:hover {
+  background: var(--color-surface-alt);
+}
+
+.chosen {
+  border-color: var(--color-primary);
+  background: var(--color-surface-alt);
+  box-shadow: var(--ring-selected);
+}
+
+.statLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--gap-inline);
+  font-weight: var(--font-weight-bold);
+  white-space: nowrap;
+}
+
+.statLabel svg,
+.why dt svg {
+  flex: none;
+  color: var(--color-primary);
+}
+
+.statValue {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-1) var(--space-2);
+  font-weight: var(--font-weight-heavy);
+  text-align: right;
+}
+
+.number {
+  white-space: nowrap;
+}
+
+/* Phones: the label over its value, so a long weight never breaks inside its number. */
+@media (max-width: 30rem) {
+  .statButton,
+  .statRow {
+    grid-template-columns: 1fr;
+    gap: var(--gap-pair);
+  }
+
+  .statValue {
+    justify-content: flex-start;
+    text-align: left;
+  }
+}
+
+.compare {
+  grid-column: 1 / -1;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+}
+
+.estimate {
+  display: inline-block;
+  padding: 0 var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-alt);
+  color: var(--color-text);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.4;
+}
+
+.result {
+  margin-top: var(--gap-controls);
+  padding: var(--inset-card);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-alt);
+}
+
+.result:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-focus);
+}
+
+.win {
+  border-color: var(--color-primary);
+}
+
+.draw {
+  border-color: var(--color-accent);
+}
+
+.message {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-inline);
+  margin: 0;
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-heavy);
+}
+
+.message svg {
+  flex: none;
+  margin-top: var(--space-1);
+  color: var(--color-primary);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-controls);
+  margin-top: var(--gap-controls);
+}
+
+.note {
+  margin-top: var(--gap-controls);
+  color: var(--color-text-muted);
+}
+
+.note p {
+  margin: 0 0 var(--gap-controls);
+}
+
+.why {
+  display: grid;
+  gap: var(--gap-controls);
+  margin: var(--gap-controls) 0 0;
+  color: var(--color-text);
+}
+
+.why div {
+  display: grid;
+  gap: var(--gap-pair);
+}
+
+.why dt {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-inline);
+  font-weight: var(--font-weight-bold);
+}
+
+.why dd {
+  margin: 0;
+}

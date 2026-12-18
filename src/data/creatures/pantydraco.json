@@ -1,0 +1,129 @@
+{
+  "id": "pantydraco",
+  "name": "Pantydraco",
+  "pronunciation": {
+    "text": "PANT-ee-DRAK-oh",
+    "audio": "audio/names/pantydraco.mp3"
+  },
+  "meaning": "Pant-y-ffynnon dragon",
+  "group": "dinosaur",
+  "diet": "omnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 205,
+    "to": 201
+  },
+  "regions": ["Europe"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 3,
+    "heightM": 1.4,
+    "weightKg": 50
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Pantydraco was a dinosaur from South Wales that ate plants, and probably some meat too.",
+      "Its name means \"Pant-y-ffynnon dragon\", after the quarry where it was found.",
+      "The skeleton found is from a young animal. Adults were probably about 3 m long.",
+      "It walked on its two back legs and used its front legs for grabbing."
+    ],
+    "expert": [
+      "It was found in 1952 and was once thought to be Thecodontosaurus, another early dinosaur.",
+      "Its species name, caducus, means \"fallen\". Scientists think it fell into a crack in the rocks and died there.",
+      "Each hand had three movable fingers with strong claws, and a fourth finger that was tucked away.",
+      "It belonged to the sauropodomorphs at the time their diet was changing from meat to plants."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/pantydraco.svg",
+    "alt": "A drawing of Pantydraco standing side-on on two legs, with a small pointed head, a long neck, shorter grasping arms and a long, tapering tail.",
+    "credit": "dinoverse-pantydraco-image"
+  },
+  "footprint": {
+    "file": "images/footprints/pantydraco.svg",
+    "alt": "A footprint with four toes, three of them long and clawed.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/pantydraco-life.glb",
+      "lod": "models/pantydraco-life-lod.glb",
+      "print": "models/print/pantydraco-life.stl",
+      "credit": "dinoverse-pantydraco-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.37, 1.31],
+      "fact": "It had a pointed head with a strong jaw."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.15, 0.65, 0.57],
+      "fact": "Its front legs were shorter than its back legs and built for grasping."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.14, 0.52, 0.88],
+      "fact": "Each hand had three movable fingers with well-developed claws."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.13, 0.97, 0],
+      "fact": "Its body balanced near its hips, so it probably walked on two legs."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.18, 0.67, 0.14],
+      "fact": "Its strong back legs carried its weight."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.09, 0.84, -0.67],
+      "fact": "Its long tail was broad at the hips and tapered to a point."
+    }
+  ],
+  "quiz": ["q-pantydraco-001", "q-pantydraco-002", "q-pantydraco-003"],
+  "tags": ["sauropodomorph", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/pantydraco-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/pantydraco.json), a simplified reconstruction. 3 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/pantydraco.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/pantydraco-call.mp3",
+      "description": "Soft hoots and chirrups.",
+      "credit": "dinoverse-pantydraco-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/pantydraco-footsteps.mp3",
+      "description": "Light, steady steps on two feet.",
+      "credit": "dinoverse-pantydraco-sounds"
+    }
+  }
+}

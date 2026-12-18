@@ -1,0 +1,114 @@
+.dialog {
+  width: min(46rem, calc(100vw - 2 * var(--space-4)));
+  max-width: none;
+  max-height: min(88dvh, 56rem);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--shadow-raised);
+}
+
+.dialog::backdrop {
+  background: var(--color-overlay);
+  backdrop-filter: blur(2px);
+}
+
+.dialog[open] {
+  display: flex;
+  animation: dialog-in var(--motion-normal) var(--motion-spring);
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+}
+
+.frame {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  max-height: inherit;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-controls);
+  /* The close glyph sits 12px inside its 48px button, so the right padding is the inset less 12px. */
+  padding: var(--space-3) calc(var(--inset-panel) - var(--space-3)) var(--space-3)
+    var(--inset-panel);
+  border-bottom: 2px solid var(--color-border-subtle);
+  background: var(--color-primary-soft);
+}
+
+.title {
+  margin: 0 auto 0 0;
+  font-size: var(--font-size-lg);
+}
+
+/* The close button: a quiet round icon button, still 48 × 48 px. */
+.icon {
+  flex: none;
+  width: var(--tap-target);
+  padding: 0;
+  border: 2px solid transparent;
+  background: transparent;
+  color: var(--color-text);
+  box-shadow: none;
+}
+
+.icon:hover {
+  border-color: var(--color-border);
+  background: var(--color-surface);
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: var(--inset-panel);
+  font-size: var(--font-size-sm);
+  line-height: 1.65;
+}
+
+/* The body takes focus only so the keyboard can scroll it: an inset ring keeps it inside the frame. */
+.body:focus-visible {
+  outline-offset: calc(-1 * var(--focus-ring-width));
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: var(--space-3) var(--inset-panel);
+  border-top: 2px solid var(--color-border-subtle);
+  background: var(--color-surface-sunken);
+}
+
+/* Phones: the dialog fills the screen, so a long policy has all the room there is. */
+@media (max-width: 30rem) {
+  .dialog {
+    width: 100vw;
+    height: 100dvh;
+    max-height: none;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .footer button {
+    width: 100%;
+  }
+}
+
+@media (forced-colors: active) {
+  .dialog {
+    border: 2px solid CanvasText;
+  }
+}

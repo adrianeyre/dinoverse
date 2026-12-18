@@ -1,0 +1,129 @@
+{
+  "id": "suchomimus",
+  "name": "Suchomimus",
+  "pronunciation": {
+    "text": "SOOK-oh-MIME-us",
+    "audio": "audio/names/suchomimus.mp3"
+  },
+  "meaning": "Crocodile mimic",
+  "group": "dinosaur",
+  "diet": "piscivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 121,
+    "to": 112
+  },
+  "regions": ["Africa"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 10,
+    "heightM": 2.9,
+    "weightKg": 3800
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Suchomimus had a long, thin snout like a crocodile's.",
+      "It mostly ate fish, which it caught in shallow water.",
+      "It had a huge, curved claw on each thumb.",
+      "A low ridge ran along its back, highest over its hips."
+    ],
+    "expert": [
+      "Its name means \"crocodile mimic\". Paul Sereno's team found it in the Ténéré Desert of Niger in 1997 and named it in 1998.",
+      "It had about 122 cone-shaped teeth, better for gripping slippery fish than for slicing meat.",
+      "Its thumb claw was about 19 cm long, and its arm bones were very strong.",
+      "It was a spinosaurid (a family of fish-eating dinosaurs) and a close relative of Baryonyx. Some scientists have even put them in the same genus."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/suchomimus.svg",
+    "alt": "A drawing of Suchomimus standing side-on, with a long crocodile-like snout, strong clawed arms, a low ridge along its back and a long tail.",
+    "credit": "dinoverse-suchomimus-image"
+  },
+  "models": {
+    "life": {
+      "file": "models/suchomimus-life.glb",
+      "lod": "models/suchomimus-life-lod.glb",
+      "print": "models/print/suchomimus-life.stl",
+      "credit": "sebas02-suchomimus-sculpt"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [0.16, 2.49, 4.46],
+      "fact": "Its long, narrow snout was like a crocodile's, and its nostrils sat far back from the tip."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [0, 2.38, 5.04],
+      "fact": "The tip of its snout widened into a spoon-shaped rosette of longer teeth, good for snapping up fish."
+    },
+    {
+      "id": "thumb-claw",
+      "label": "Thumb claw",
+      "view": "life",
+      "position": [0.56, 0.94, 2.66],
+      "fact": "Its biggest claw, on the thumb, was about 19 cm long."
+    },
+    {
+      "id": "sail",
+      "label": "Back ridge",
+      "view": "life",
+      "position": [-0.01, 2.87, 0.84],
+      "fact": "Long spines on its backbones held up a low ridge or sail that was highest over its hips."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.8, 1.54, 0.97],
+      "fact": "Its thigh bone was straight and strong, about 107 cm long."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [0.22, 2.02, -2.67],
+      "fact": "The tall spines carried on about halfway along its tail."
+    }
+  ],
+  "quiz": ["q-sucho-001", "q-sucho-002", "q-sucho-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/suchomimus-life-ar.glb"
+    },
+    "notes": "Life: Sebas02's sculpt (CC BY 4.0), painted with self-made colours, 10 m long along +Z, feet on y=0, origin at ground centre. No Fossil model: no CC BY or CC0 Suchomimus skeleton is in Objaverse 1.0. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "footprint": {
+    "file": "images/footprints/suchomimus.svg",
+    "alt": "A big footprint with three long, fairly thin toes and a short claw on each.",
+    "credit": "dinoverse-footprints"
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/suchomimus-call.mp3",
+      "description": "A low, crocodile-like bellow with a gurgle, rumbling over the water.",
+      "credit": "dinoverse-suchomimus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/suchomimus-footsteps.mp3",
+      "description": "Heavy steps splashing through shallow water.",
+      "credit": "dinoverse-suchomimus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/suchomimus.webp"
+}

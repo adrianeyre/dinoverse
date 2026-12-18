@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A footprint with three short, wide toes with rounded ends, like a clover leaf">
+  <rect width="200" height="220" fill="#e9d6ad" rx="16"/>
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="160" rx="46" ry="40"/>
+    <ellipse cx="52" cy="98" rx="24" ry="40" transform="rotate(-28 52 98)"/>
+    <ellipse cx="100" cy="76" rx="26" ry="46"/>
+    <ellipse cx="148" cy="98" rx="24" ry="40" transform="rotate(28 148 98)"/>
+  </g>
+</svg>

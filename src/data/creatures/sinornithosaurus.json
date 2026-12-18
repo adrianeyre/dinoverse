@@ -1,0 +1,122 @@
+{
+  "id": "sinornithosaurus",
+  "name": "Sinornithosaurus",
+  "pronunciation": {
+    "text": "SINE-or-NITH-oh-SORE-us",
+    "audio": "audio/names/sinornithosaurus.mp3"
+  },
+  "meaning": "Chinese bird lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 125,
+    "to": 122
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 1.2,
+    "heightM": 0.5,
+    "weightKg": 4
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Sinornithosaurus was a small feathered dinosaur from China, a little over 1 m long.",
+      "Its name means \"Chinese bird lizard\".",
+      "It was the first raptor (dromaeosaur) ever found with feathers.",
+      "Its feathers may have been black and reddish-brown."
+    ],
+    "expert": [
+      "Its feathers looked like those of birds from the same rocks, but they lacked the tiny hooks that zip a flying bird's feathers together.",
+      "In 2009 some scientists suggested it was venomous, because of long, grooved teeth. Others showed the teeth had slipped out of their sockets, so the idea is doubted.",
+      "The bony rings in its eyes suggest it was active in short bursts by day and by night.",
+      "Some scientists think it could glide short distances from trees, but it was probably too heavy to fly."
+    ]
+  },
+  "confidence": {
+    "colour": "likely",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/sinornithosaurus.svg",
+    "alt": "A drawing of Sinornithosaurus standing side-on on two legs, a small feathered dinosaur with a narrow head, feathered wings on its arms and a long, feathered tail.",
+    "credit": "dinoverse-sinornithosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/sinornithosaurus.svg",
+    "alt": "A small, narrow footprint with just two slim toes pressed into the ground.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/sinornithosaurus-life.glb",
+      "lod": "models/sinornithosaurus-life-lod.glb",
+      "print": "models/print/sinornithosaurus-life.stl",
+      "credit": "dinoverse-sinornithosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.53, 0.52],
+      "fact": "Its skull and shoulders looked a lot like those of Archaeopteryx."
+    },
+    {
+      "id": "eye",
+      "label": "Eye",
+      "view": "life",
+      "position": [-0.04, 0.51, 0.48],
+      "fact": "Its eye bones suggest it was active by day and by night."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.02, 0.46, 0.56],
+      "fact": "Some scientists once thought its grooved teeth carried venom, but this is doubted."
+    },
+    {
+      "id": "wings",
+      "label": "Wings",
+      "view": "life",
+      "position": [-0.07, 0.18, 0.25],
+      "fact": "Feathers on its arms formed wings, but it probably could not fly."
+    },
+    {
+      "id": "tail-feathers",
+      "label": "Tail feathers",
+      "view": "life",
+      "position": [-0.04, 0.33, -0.48],
+      "fact": "Feathers covered its whole body, including its long tail."
+    }
+  ],
+  "quiz": ["q-sinornithosaurus-001", "q-sinornithosaurus-002", "q-sinornithosaurus-003"],
+  "tags": ["theropod", "feathered"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/sinornithosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/sinornithosaurus.json), a simplified reconstruction. 1.2 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/sinornithosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/sinornithosaurus-call.mp3",
+      "description": "Sharp chirps and hissing squawks.",
+      "credit": "dinoverse-sinornithosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/sinornithosaurus-footsteps.mp3",
+      "description": "Quick, light, springy steps on two feet.",
+      "credit": "dinoverse-sinornithosaurus-sounds"
+    }
+  }
+}

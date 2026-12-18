@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" role="img" aria-label="A wide footprint with four short, rounded, hoof-tipped toes, and a smaller hand print with five stubby fingers in front of it">
+  <g fill="#6b4f2e">
+    <ellipse cx="100" cy="56" rx="40" ry="18"/>
+    <circle cx="58" cy="44" r="9"/><circle cx="76" cy="31" r="9"/><circle cx="100" cy="26" r="9"/><circle cx="124" cy="31" r="9"/><circle cx="142" cy="44" r="9"/>
+    <path d="M62 152 C62 118 138 118 138 152 C138 194 120 208 100 208 C80 208 62 194 62 152 Z"/>
+    <ellipse cx="60" cy="116" rx="13" ry="18" transform="rotate(-22 60 116)"/>
+    <ellipse cx="88" cy="102" rx="13" ry="19" transform="rotate(-6 88 102)"/>
+    <ellipse cx="114" cy="102" rx="13" ry="19" transform="rotate(6 114 102)"/>
+    <ellipse cx="141" cy="116" rx="13" ry="18" transform="rotate(22 141 116)"/>
+  </g>
+</svg>

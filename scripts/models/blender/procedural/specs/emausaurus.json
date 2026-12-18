@@ -1,0 +1,55 @@
+{
+  "id": "emausaurus",
+  "name": "Emausaurus",
+  "length": 2.5,
+  "plan": "quad",
+  "foot": "quad",
+  "call": "grunt",
+  "body": {
+    "hip": 2.0,
+    "shoulder": 1.55,
+    "torso": 3.2,
+    "bulk": 0.9,
+    "depth": 0.85,
+    "back_arch": 0.3,
+    "neck": 0.8,
+    "neck_angle": 5,
+    "neck_r": 0.42,
+    "head": 0.85,
+    "head_h": 0.33,
+    "head_w": 0.3,
+    "snout": 0.45,
+    "head_tilt": -15,
+    "tail": 4.4,
+    "tail_r": 0.45,
+    "tail_droop": 0.35,
+    "leg_r": 0.33,
+    "arm_r": 0.29,
+    "feet": "column",
+    "toes": 3,
+    "front_toes": 3,
+    "splay": 0.1
+  },
+  "extras": [
+    {
+      "kind": "osteoderms",
+      "z0": 2.4,
+      "z1": -3.4,
+      "rows": [0, 35, 70],
+      "n": 12,
+      "h": 0.12,
+      "r": 0.08,
+      "spiky": true,
+      "grow": 0
+    }
+  ],
+  "colours": {
+    "back": "#4d5631",
+    "side": "#7d8550",
+    "belly": "#d8d2a6",
+    "mottle": 0.28,
+    "armour": "#333a20",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "procompsognathus",
+  "name": "Procompsognathus",
+  "length": 1.0,
+  "plan": "biped",
+  "foot": "theropod",
+  "call": "chirp",
+  "body": {
+    "bulk": 0.72,
+    "hip": 2.8,
+    "head": 1.2,
+    "head_h": 0.4,
+    "head_w": 0.27,
+    "snout": 0.3,
+    "arm": 1.1,
+    "neck": 1.7,
+    "neck_angle": 45,
+    "neck_r": 0.23,
+    "tail": 5.6,
+    "tail_r": 0.38,
+    "thigh_r": 0.36
+  },
+  "extras": [],
+  "colours": {
+    "back": "#3c4a26",
+    "side": "#6a7a3e",
+    "belly": "#d6d09a",
+    "mottle": 0.28,
+    "bands": {
+      "colour": "#2b3519",
+      "period": 0.45,
+      "width": 0.28,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

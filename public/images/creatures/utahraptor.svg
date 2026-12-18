@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Utahraptor, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="250" ry="14" fill="#d9c9a3"/>
+  <g fill="#5d5a3a" stroke="#2f2c1b" stroke-width="3" stroke-linejoin="round">
+    <!-- far leg -->
+    <path d="M298 200 C286 236 294 256 318 268 L308 318 L326 320 L340 266 C326 250 326 230 328 206 Z" fill="#4a4830"/>
+    <!-- long feathered tail -->
+    <path d="M262 168 C200 160 120 156 34 150 C52 160 46 166 66 168 C60 176 82 178 92 180 C88 188 112 188 124 190 C180 196 222 204 268 210 Z"/>
+    <!-- heavy body -->
+    <path d="M246 180 C262 140 346 130 396 148 C430 160 436 202 414 222 C380 246 298 244 264 226 C246 214 240 196 246 180 Z"/>
+    <!-- thick near leg -->
+    <path d="M330 196 C316 236 326 258 352 272 L344 318 L364 320 L378 268 C362 250 362 228 366 202 Z"/>
+    <!-- neck and big boxy head -->
+    <path d="M384 156 C404 128 418 104 446 94 C478 84 530 88 566 100 C578 106 574 120 560 124 L512 128 C494 138 464 156 420 190 Z"/>
+  </g>
+  <!-- arm with a fan of feathers -->
+  <g fill="#3e3b26" stroke="#2f2c1b" stroke-width="2" stroke-linejoin="round">
+    <path d="M398 182 C426 188 446 206 456 232 L446 236 L438 250 L426 242 L414 254 L404 240 L390 244 C392 222 388 200 398 182 Z"/>
+  </g>
+  <!-- pale throat and belly -->
+  <path d="M424 176 C440 160 470 140 500 130 L512 128 C494 138 464 156 430 186 Z" fill="#c9b892" stroke="none"/>
+  <!-- feather tufts along the back and head -->
+  <g fill="none" stroke="#2f2c1b" stroke-width="2" stroke-linecap="round">
+    <path d="M290 146 l-7 -9 M318 140 l-7 -10 M346 138 l-7 -10 M374 142 l-7 -9 M424 114 l-7 -9 M446 100 l-7 -9 M462 92 l-6 -10 M474 90 l-4 -11"/>
+  </g>
+  <!-- feet with the big sickle claw held up -->
+  <g fill="#b9a67a" stroke="#2f2c1b" stroke-width="2" stroke-linejoin="round">
+    <path d="M304 318 L352 318 L350 325 L302 325 Z"/>
+    <path d="M344 318 L398 318 L396 325 L342 325 Z"/>
+    <path d="M360 314 C362 296 378 290 386 298 C376 298 370 304 368 314 Z"/>
+  </g>
+  <g fill="#fff8e6"><path d="M520 124 l3 7 l3 -7 z"/><path d="M534 124 l3 7 l3 -7 z"/><path d="M548 123 l3 7 l3 -7 z"/></g>
+  <circle cx="500" cy="106" r="5.5" fill="#1b1b1b"/>
+  <circle cx="501" cy="104" r="2" fill="#ffffff"/>
+</svg>

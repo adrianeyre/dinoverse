@@ -1,0 +1,143 @@
+{
+  "id": "ankylosaurus",
+  "name": "Ankylosaurus",
+  "pronunciation": {
+    "text": "an-KYE-loh-SORE-us",
+    "audio": "audio/names/ankylosaurus.mp3"
+  },
+  "meaning": "Fused lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 68,
+    "to": 66
+  },
+  "regions": ["North America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 8,
+    "heightM": 1.7,
+    "weightKg": 8000
+  },
+  "stats": {
+    "speedKph": 6,
+    "biteForce": 1,
+    "armour": 5
+  },
+  "facts": {
+    "easy": [
+      "Ankylosaurus was covered in bony armour, like a tank.",
+      "It had a heavy club at the end of its tail.",
+      "It ate low-growing plants.",
+      "It was about as heavy as a big elephant."
+    ],
+    "expert": [
+      "Ankylosaurus could swing its tail club from side to side, hard enough to break a predator's bones.",
+      "Its armour was made of bony plates called osteoderms, which grew inside its skin.",
+      "It probably ate about 60 kilograms of plants every day, about as much as an elephant.",
+      "No complete Ankylosaurus skeleton has ever been found, so nobody knows exactly how the armour on its back was arranged."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/ankylosaurus.svg",
+    "alt": "A drawing of Ankylosaurus side-on, with a low, wide body covered in bony knobs, short legs and a club on the end of its tail.",
+    "credit": "dinoverse-ankylosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/ankylosaurus.svg",
+    "alt": "A very wide, almost round footprint with stubby little toe bumps around the front, and a smaller round hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/ankylosaurus-life.glb",
+      "lod": "models/ankylosaurus-life-lod.glb",
+      "print": "models/print/ankylosaurus-life.stl",
+      "credit": "inalaatzu-ankylosaurus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0.48, 1.94, 3.22],
+      "fact": "Its wide, low head had horns at the back and a beak at the front for snipping plants."
+    },
+    {
+      "id": "armour",
+      "label": "Armour",
+      "view": "life",
+      "position": [0, 2.96, 0.17],
+      "fact": "Bony plates and spikes covered its back, protecting it from predators such as T. rex."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.85, 0.99, 1.97],
+      "fact": "Sturdy legs held up its wide, heavy body. It probably walked slowly most of the time."
+    },
+    {
+      "id": "tail-club",
+      "label": "Tail club",
+      "view": "life",
+      "position": [-0.01, 1.7, -4.06],
+      "fact": "Its tail club was made of big lumps of bone. Its stiff tail could swing it hard from side to side."
+    },
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [0.29, 1.41, 3.78],
+      "fact": "A toothless beak at the front snipped off low plants. Small, leaf-shaped teeth further back chewed them."
+    },
+    {
+      "id": "side-spikes",
+      "label": "Spikes",
+      "view": "life",
+      "position": [1.06, 2.08, 1.56],
+      "fact": "Bony plates and spikes called osteoderms grew in its skin, making a suit of armour."
+    },
+    {
+      "id": "back-legs",
+      "label": "Back legs",
+      "view": "life",
+      "position": [0.79, 0.1, 0.79],
+      "fact": "It walked on four short, sturdy legs and kept its body low to the ground."
+    },
+    {
+      "id": "tail-handle",
+      "label": "Tail handle",
+      "view": "life",
+      "position": [0.31, 1.67, -2.55],
+      "fact": "Bones locked together stiffened the end of its tail into a strong handle for swinging the club."
+    }
+  ],
+  "quiz": ["q-ankylo-001", "q-ankylo-002", "q-ankylo-003"],
+  "tags": ["popular", "armoured", "hero"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/ankylosaurus-life-ar.glb"
+    },
+    "notes": "Life: InaLaAtzu's Ankylosaurus (CC BY 4.0). Its legs are a little long and its body narrow compared with current reconstructions. No Fossil model: no openly licensed Ankylosaurus skeleton was found. 8 m long along +Z, feet on y=0, origin at ground centre. AR files use no glTF extensions. Not yet tested on a real iPhone or Android device (blocked by #22/#37)."
+  },
+  "thumbnail": "images/thumbnails/ankylosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/ankylosaurus-call.mp3",
+      "description": "Four short, low, nasal grunts, like a snuffly tank.",
+      "credit": "dinoverse-ankylosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/ankylosaurus-footsteps.mp3",
+      "description": "Short, heavy, plodding steps on four stubby legs.",
+      "credit": "dinoverse-ankylosaurus-sounds"
+    }
+  }
+}

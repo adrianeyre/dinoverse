@@ -1,0 +1,393 @@
+/*
+ * The hero (DESIGN.md, Home). The valley picture is the page's backdrop (SceneBackdrop, drawn by
+ * Layout). The welcome card spans the same width as the panels below it and sits at the foot of
+ * the picture, so the volcano and sky stay in view above. Its surface is lightly see-through and
+ * blurred, so the words always sit on a calm, readable background.
+ */
+.hero {
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(24rem, 60vh, 36rem);
+  padding-block: var(--space-6) var(--gap-section);
+}
+
+.heroCard {
+  display: grid;
+  gap: var(--space-5) var(--space-7);
+  width: 100%;
+  padding: var(--inset-hero);
+  border: 1px solid rgb(255 255 255 / 28%);
+  border-radius: var(--radius-xl);
+  /*
+   * Smoked glass: mostly see-through, with the picture behind dimmed and blurred so white text
+   * stays at least 4.5:1 over the bright sky, the dark trees and the pale page below them.
+   */
+  background: rgb(14 38 27 / 32%);
+  box-shadow: var(--shadow-card);
+  color: #ffffff;
+  backdrop-filter: blur(14px) brightness(0.62) saturate(1.1);
+  -webkit-backdrop-filter: blur(14px) brightness(0.62) saturate(1.1);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .heroCard {
+    background: rgb(14 38 27 / 88%);
+  }
+}
+
+/* Wide screens: the welcome on the left, the two calls to action stacked on the right. */
+@media (min-width: 60rem) {
+  .heroCard {
+    grid-template-columns: minmax(0, 1fr) minmax(17rem, 21rem);
+    align-items: center;
+  }
+
+  .heroCta {
+    padding-inline-start: var(--space-7);
+    border-inline-start: 1px solid rgb(255 255 255 / 28%);
+  }
+
+  .heroActions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .heroActions :global(.button) {
+    justify-content: center;
+  }
+}
+
+.heroCard h1 {
+  margin-bottom: var(--space-3);
+  color: #ffffff;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--color-accent-soft);
+  color: var(--color-accent-strong);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-heavy);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tagline {
+  max-width: 60ch;
+  margin: 0;
+  font-size: var(--font-size-md);
+  text-wrap: pretty;
+}
+
+.heroActions {
+  margin-bottom: var(--space-4);
+}
+
+.heroActions :global(.button) {
+  min-height: 3.5rem;
+  padding-inline: var(--space-5);
+  font-size: var(--font-size-md);
+}
+
+.promise {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-inline);
+  margin: 0;
+  color: #ffffff;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.35;
+}
+
+.promise svg {
+  flex: none;
+  color: #c8efd3;
+}
+
+/* High contrast: a solid black card with a white edge, no see-through picture behind the words. */
+:global(:root[data-contrast='high']) .heroCard {
+  border: 2px solid #ffffff;
+  background: #000000;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+@media (forced-colors: active) {
+  .heroCard,
+  .heroCard h1,
+  .promise,
+  .promise svg {
+    color: CanvasText;
+  }
+
+  .heroCard {
+    background: Canvas;
+    border-color: CanvasText;
+  }
+}
+
+/* Quick links: a frosted panel matching the welcome card, one section-gap below it. */
+.quick {
+  display: grid;
+  gap: var(--gap-grid);
+  margin: 0 0 var(--gap-section);
+  padding: var(--inset-panel);
+  border: 2px solid color-mix(in srgb, var(--color-surface) 70%, transparent);
+  border-radius: var(--radius-xl);
+  background: color-mix(in srgb, var(--color-surface) 88%, transparent);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(16px) saturate(1.2);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .quick {
+    background: var(--color-surface);
+  }
+}
+
+@media (min-width: 60rem) {
+  .quick {
+    grid-template-columns: minmax(17rem, 0.9fr) 2.1fr;
+    align-items: start;
+  }
+}
+
+/* Phones: the card fills the column; the picture shows above and around it. */
+@media (max-width: 40rem) {
+  /* The valley shows first; the welcome card rises from the bottom of the screen. */
+  .hero {
+    min-height: 0;
+    padding-block: clamp(9rem, 30vh, 15rem) var(--gap-section);
+  }
+
+  .heroCard {
+    padding: var(--space-5);
+    border-radius: var(--radius-lg);
+  }
+
+  .heroActions :global(.button) {
+    flex: 1 1 12rem;
+  }
+}
+
+.feature {
+  display: grid;
+  gap: var(--space-3);
+}
+
+/* Dino of the Day: a big picture card, the hero's star. */
+.daily {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  overflow: hidden;
+  border: 3px solid var(--color-accent);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-text);
+  text-decoration: none;
+  box-shadow: var(--shadow-raised);
+  transition: transform var(--motion-normal) var(--motion-spring);
+}
+
+.daily:hover {
+  transform: translateY(-3px);
+}
+
+.dailyThumb {
+  grid-column: 1 / -1;
+  width: 100%;
+  /* 2:1 from the 16:9 render, cropped from the top so the render's pale horizon edge is gone. */
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: 50% 100%;
+  background: var(--color-viewer-top);
+}
+
+.dailyText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-pair);
+  padding: var(--inset-card);
+  padding-inline-end: 0;
+}
+
+.dailyLabel {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.dailyName {
+  font-family: var(--font-display);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-heavy);
+  line-height: 1.15;
+}
+
+.dailyArrow {
+  margin: var(--inset-card);
+  color: var(--color-primary);
+  transition: transform var(--motion-normal) var(--motion-spring);
+}
+
+.daily:hover .dailyArrow {
+  transform: translateX(4px);
+}
+
+.streak {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  margin: 0;
+  padding: var(--inset-tile) var(--inset-card);
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  line-height: 1.35;
+  background: var(--color-surface);
+  font-weight: var(--font-weight-bold);
+  box-shadow: var(--shadow-card);
+}
+
+.streak svg {
+  flex: none;
+  color: var(--color-danger);
+}
+
+.links {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr));
+  gap: var(--gap-controls);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/*
+ * Quick-link tiles: chunky, friendly, and the whole tile is the target. The icon chip sits the
+ * same 8px from the tile's top, left and bottom edges, and its radius is the tile's minus that
+ * inset, so the two shapes are concentric.
+ */
+.links .tile {
+  display: flex;
+  justify-content: flex-start;
+  gap: var(--space-3);
+  width: 100%;
+  height: 100%;
+  min-height: 4rem;
+  padding: var(--space-2) var(--space-3) var(--space-2) var(--space-2);
+  text-align: start;
+  border: 2px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  line-height: 1.25;
+  text-decoration: none;
+  box-shadow: var(--shadow-button);
+  transition:
+    border-color var(--motion-fast) var(--motion-ease),
+    transform var(--motion-normal) var(--motion-spring);
+}
+
+.tile:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.tile:active {
+  transform: translateY(1px);
+  box-shadow: var(--shadow-button-pressed);
+}
+
+.tileIcon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: calc(var(--radius-md) - var(--space-2));
+  background: var(--color-primary-soft);
+  color: var(--color-primary-strong);
+}
+
+/* Four friendly tints, in turn, so twelve tiles don't read as one grey wall (decoration only). */
+.links li:nth-child(4n + 2) .tileIcon {
+  background: var(--color-sky-soft);
+  color: var(--color-sky-strong);
+}
+
+.links li:nth-child(4n + 3) .tileIcon {
+  background: var(--color-accent-soft);
+  color: var(--color-accent-strong);
+}
+
+.links li:nth-child(4n + 4) .tileIcon {
+  background: var(--color-berry-soft);
+  color: var(--color-berry-strong);
+}
+
+/*
+ * Phones: two columns of tiles with the icon over the label, so twelve links take six rows, not
+ * twelve. The tile's inset grows to 12px, so its radius grows with it to stay concentric.
+ */
+@media (max-width: 40rem) {
+  .links {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .links .tile {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: var(--space-2);
+    padding: var(--space-3);
+    border-radius: var(--radius-lg);
+  }
+
+  .tileIcon {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: calc(var(--radius-lg) - var(--space-3));
+  }
+}
+
+.world {
+  margin-bottom: var(--gap-section);
+}
+
+.world h2 {
+  margin-bottom: var(--space-2);
+}
+
+.hint {
+  max-width: var(--measure);
+  margin-bottom: var(--gap-block);
+}
+
+.meetTop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--gap-controls);
+  margin-bottom: var(--gap-block);
+}
+
+.meetTop h2 {
+  margin-bottom: var(--space-2);
+}
+
+.meetTop .hint {
+  margin-bottom: 0;
+}

@@ -1,0 +1,33 @@
+/* All parts share one 400 × 260 canvas, so stacking full-size layers snaps them together. */
+.art {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 400 / 260;
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+}
+
+.fill {
+  position: absolute;
+  inset: 0;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+/* The part file is white inside, so multiplying it keeps the colour and adds the dark lines. */
+.lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  user-select: none;
+}

@@ -1,0 +1,129 @@
+{
+  "id": "heterodontosaurus",
+  "name": "Heterodontosaurus",
+  "pronunciation": {
+    "text": "HET-er-oh-DON-toh-SOR-us",
+    "audio": "audio/names/heterodontosaurus.mp3"
+  },
+  "meaning": "Different-toothed lizard",
+  "group": "dinosaur",
+  "diet": "omnivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 200,
+    "to": 190
+  },
+  "regions": ["Africa"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 1.2,
+    "heightM": 0.5,
+    "weightKg": 3
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Heterodontosaurus was a small dinosaur, about the size of a turkey.",
+      "It had three different kinds of teeth, including a pair of big tusks!",
+      "It had a beak at the front of its mouth.",
+      "It may have had bristles on its back, like a little porcupine."
+    ],
+    "expert": [
+      "It was heterodont (it had different-shaped teeth): small front teeth, large canine-like tusks, and chisel-shaped cheek teeth behind a gap.",
+      "Scientists still debate what the tusks were for: showing off or fighting, defence, or eating; they formed early in life, so they were not just found in males.",
+      "Its long, clawed arms and tusks suggest it may have been an omnivore, eating small animals as well as plants, especially in the dry season.",
+      "Its close relative Tianyulong had long bristle-like filaments, so Heterodontosaurus is often shown with bristles too, but none have been found on its own fossils."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/heterodontosaurus.svg",
+    "alt": "A drawing of Heterodontosaurus standing side-on on two long legs, a small dinosaur with a short head, a beak and pointed tusks, a row of bristles along its back, grasping clawed hands and a long tail.",
+    "credit": "dinoverse-heterodontosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/heterodontosaurus.svg",
+    "alt": "A small, narrow footprint with three slim toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/heterodontosaurus-life.glb",
+      "lod": "models/heterodontosaurus-life-lod.glb",
+      "print": "models/print/heterodontosaurus-life.stl",
+      "credit": "dinoverse-heterodontosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "horn",
+      "label": "Tusks",
+      "view": "life",
+      "position": [-0.02, 0.33, 0.55],
+      "fact": "It had big, pointed tusks like a little pig's. Nobody is sure what they were for."
+    },
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.02, 0.37, 0.55],
+      "fact": "A horny beak at the front cropped plants, and chisel-like teeth at the back chopped them."
+    },
+    {
+      "id": "plates",
+      "label": "Bristles",
+      "view": "life",
+      "position": [0, 0.42, 0.06],
+      "fact": "Its relative Tianyulong had bristles, so it may have had them too. None have been found on its own fossils."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.05, 0.19, 0.41],
+      "fact": "Its five-fingered hands had big claws on the first three fingers for grabbing."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.08, 0.25, 0.18],
+      "fact": "Its long, slim legs made it a quick runner on two legs."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.03, 0.31, -0.2],
+      "fact": "Its long tail helped it balance when it ran."
+    }
+  ],
+  "quiz": ["q-heterodontosaurus-001", "q-heterodontosaurus-002", "q-heterodontosaurus-003"],
+  "tags": [],
+  "ar": {
+    "life": {
+      "glb": "models/ar/heterodontosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/heterodontosaurus.json), a simplified reconstruction. 1.2 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/heterodontosaurus-call.mp3",
+      "description": "Quick, snuffling squeaks and grunts.",
+      "credit": "dinoverse-heterodontosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/heterodontosaurus-footsteps.mp3",
+      "description": "Light, fast pattering on two feet.",
+      "credit": "dinoverse-heterodontosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/heterodontosaurus.webp"
+}

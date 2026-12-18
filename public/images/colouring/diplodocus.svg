@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 664 384" role="img" aria-label="Diplodocus colouring page"><title>Diplodocus colouring page</title>
+  <g fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M215 198 C150 206 70 228 2 268 C80 240 160 228 222 230 Z"/>
+  <path d="M240 230 L238 322 L262 322 L264 236 Z" fill="#ffffff"/>
+  <path d="M360 232 L362 322 L386 322 L382 234 Z" fill="#ffffff"/>
+  <path d="M200 205 C215 160 300 145 370 160 C405 168 420 195 410 222 C395 250 300 258 240 245 C210 238 195 225 200 205 Z"/>
+  <path d="M255 225 C262 260 256 290 260 322 L290 322 C288 292 292 262 285 232 Z"/>
+  <path d="M370 225 C378 262 374 292 378 322 L406 322 C402 292 404 258 396 228 Z"/>
+  <path d="M385 170 C425 152 465 132 515 122 C540 117 570 115 590 123 C598 129 596 139 586 142 C565 145 540 143 522 148 C475 162 440 188 405 210 Z"/>
+  </g>
+  <circle cx="576" cy="126" r="4" fill="#000000"/>
+  <circle cx="577" cy="125" r="1.4" fill="#ffffff"/>
+</svg>

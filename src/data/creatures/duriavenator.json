@@ -1,0 +1,129 @@
+{
+  "id": "duriavenator",
+  "name": "Duriavenator",
+  "pronunciation": {
+    "text": "DURE-ee-ah-ven-AY-tor",
+    "audio": "audio/names/duriavenator.mp3"
+  },
+  "meaning": "Dorset hunter",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 170,
+    "to": 168
+  },
+  "regions": ["Europe"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 7,
+    "heightM": 2.9,
+    "weightKg": 1000
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 3,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Duriavenator was a big meat-eating dinosaur from Dorset, in England.",
+      "Its name means \"Dorset hunter\".",
+      "Only the front part of its skull has been found.",
+      "Its bones were spotted in 1882, inside cracked blocks of building stone."
+    ],
+    "expert": [
+      "Richard Owen thought it was Megalosaurus. He drew its skull like a monitor lizard's and mistook a hole in front of the eye for the eye socket.",
+      "Roger Benson gave it its own name, Duriavenator, in 2008.",
+      "It is one of the oldest known tetanurans, the big group of meat-eaters that includes the ancestors of birds.",
+      "Its long front lower teeth may have been used for plucking or gripping prey precisely."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/duriavenator.svg",
+    "alt": "A drawing of Duriavenator standing side-on on two strong legs, a big meat-eater with a long, deep head, short arms and a long tail.",
+    "credit": "dinoverse-duriavenator-image"
+  },
+  "footprint": {
+    "file": "images/footprints/duriavenator.svg",
+    "alt": "A large footprint with three thick toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/duriavenator-life.glb",
+      "lod": "models/duriavenator-life-lod.glb",
+      "print": "models/print/duriavenator-life.stl",
+      "credit": "dinoverse-duriavenator-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 2.79, 2.82],
+      "fact": "Only the front third of its skull is known, so the rest is based on its relatives."
+    },
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [0, 2.32, 3.5],
+      "fact": "Tiny holes on its snout bones help scientists tell it apart from Megalosaurus."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.15, 2.28, 3.15],
+      "fact": "Its curved, saw-edged teeth were made for slicing meat."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.34, 1.29, 1.41],
+      "fact": "Megalosaurs like it had stout, muscular arms for catching prey."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.46, 1.43, 0.59],
+      "fact": "It walked on two strong legs, like Megalosaurus."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.19, 1.79, -1.4],
+      "fact": "Its long tail balanced its big head."
+    }
+  ],
+  "quiz": ["q-duriavenator-001", "q-duriavenator-002", "q-duriavenator-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/duriavenator-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/duriavenator.json), a simplified reconstruction. 7 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/duriavenator.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/duriavenator-call.mp3",
+      "description": "Deep, throaty growls.",
+      "credit": "dinoverse-duriavenator-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/duriavenator-footsteps.mp3",
+      "description": "Heavy, thumping steps on two feet.",
+      "credit": "dinoverse-duriavenator-sounds"
+    }
+  }
+}

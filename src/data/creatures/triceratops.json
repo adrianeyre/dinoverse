@@ -1,0 +1,143 @@
+{
+  "id": "triceratops",
+  "name": "Triceratops",
+  "pronunciation": {
+    "text": "try-SERR-uh-tops",
+    "audio": "audio/names/triceratops.mp3"
+  },
+  "meaning": "Three-horned face",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 68,
+    "to": 66
+  },
+  "regions": ["North America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 9,
+    "heightM": 3,
+    "weightKg": 10000
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 3,
+    "armour": 3
+  },
+  "facts": {
+    "easy": [
+      "Triceratops had three horns on its face.",
+      "It had a big bony frill around its neck, like a collar.",
+      "It ate plants, snipping them off with a beak like a parrot's.",
+      "It lived at the same time as T. rex, and was heavier than an elephant."
+    ],
+    "expert": [
+      "Its name means \"three-horned face\". Triceratops is one of the best-known horned dinosaurs, called ceratopsians.",
+      "One Triceratops fossil has a horn that was bitten off by a T. rex. The horn healed afterwards, so that Triceratops survived the attack.",
+      "Fossil skin shows that Triceratops was covered in large, pebbly scales, not feathers.",
+      "Behind its beak, rows of shearing cheek teeth were packed together. New teeth grew all the time to replace worn ones."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/triceratops.svg",
+    "alt": "A drawing of Triceratops standing side-on, with three horns, a big frill and a heavy body on four legs.",
+    "credit": "dinoverse-triceratops-image"
+  },
+  "footprint": {
+    "file": "images/footprints/triceratops.svg",
+    "alt": "A broad footprint with four short, blunt, hoof-like toes, and a wide hand print with five rounded toes in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/triceratops-life.glb",
+      "lod": "models/triceratops-life-lod.glb",
+      "print": "models/print/triceratops-life.stl",
+      "credit": "wojciechmiedziocha-triceratops"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "horns",
+      "label": "Horns",
+      "view": "life",
+      "position": [0.48, 2.73, 4.54],
+      "fact": "Its two brow horns were about 1 metre long. In life they were covered in keratin, like your fingernails, which made them even longer."
+    },
+    {
+      "id": "frill",
+      "label": "Frill",
+      "view": "life",
+      "position": [0, 3.6, 2.74],
+      "fact": "The bony frill could be nearly a metre across. It may have protected its neck, or helped it show off."
+    },
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [0, 1.93, 4.47],
+      "fact": "A beak like a parrot's snipped off tough plants, such as palm leaves."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.9, 1.97, -1.03],
+      "fact": "It walked on four sturdy legs, with its elbows bent a little outwards, a bit like a rhinoceros."
+    },
+    {
+      "id": "nose-horn",
+      "label": "Nose horn",
+      "view": "life",
+      "position": [0.16, 1.62, 4.13],
+      "fact": "A shorter third horn grew on its nose, above the beak."
+    },
+    {
+      "id": "eyes",
+      "label": "Eyes",
+      "view": "life",
+      "position": [0.49, 2.06, 3.18],
+      "fact": "Its eyes sat just below the long brow horns."
+    },
+    {
+      "id": "front-feet",
+      "label": "Front feet",
+      "view": "life",
+      "position": [1.36, 0.02, 1.56],
+      "fact": "Its front feet had five short toes. Only the inner three had hooves."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [0.3, 2.18, -3.01],
+      "fact": "Its tail was short and thick compared with its huge body and head."
+    }
+  ],
+  "quiz": ["q-trike-001", "q-trike-002", "q-trike-003"],
+  "tags": ["popular", "ceratopsian", "hero"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/triceratops-life-ar.glb"
+    },
+    "notes": "Life: wojciechmiedziocha's sculpt (CC BY 4.0), 9 m long along +Z, feet on y=0, origin at ground centre. No Fossil view: the only openly licensed standing skeleton (Zacxophone's rig of the Smithsonian scan) is tagged NoAI on Sketchfab, so it was removed (#109). AR files use no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/triceratops.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/triceratops-call.mp3",
+      "description": "Three short, snorting grunts through its big nose.",
+      "credit": "dinoverse-triceratops-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/triceratops-footsteps.mp3",
+      "description": "Heavy, steady steps on four feet: da-dum, da-dum, da-dum.",
+      "credit": "dinoverse-triceratops-sounds"
+    }
+  }
+}

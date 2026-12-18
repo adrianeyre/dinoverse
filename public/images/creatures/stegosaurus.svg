@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Stegosaurus, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="250" ry="14" fill="#d9c9a3"/>
+  <!-- plates -->
+  <g fill="#b5563a" stroke="#6e2f1e" stroke-width="3" stroke-linejoin="round">
+    <path d="M470 175 L478 135 L500 160 Z"/>
+    <path d="M430 150 L440 100 L465 140 Z"/>
+    <path d="M385 135 L395 70 L425 125 Z"/>
+    <path d="M335 128 L345 55 L380 120 Z"/>
+    <path d="M285 130 L292 60 L330 125 Z"/>
+    <path d="M240 142 L242 85 L280 132 Z"/>
+    <path d="M198 160 L196 118 L232 150 Z"/>
+    <path d="M160 178 L152 148 L185 170 Z"/>
+  </g>
+  <g fill="#6f7d4c" stroke="#3a4326" stroke-width="3" stroke-linejoin="round">
+    <!-- tail -->
+    <path d="M190 175 C150 180 110 170 60 150 C80 175 130 200 200 215 Z"/>
+    <!-- back leg -->
+    <path d="M230 205 C225 245 232 285 225 322 L265 322 C265 285 270 250 270 215 Z"/>
+    <!-- body -->
+    <path d="M180 190 C200 140 280 120 350 125 C420 130 470 160 490 195 C480 230 420 245 330 245 C250 245 185 230 180 190 Z"/>
+    <!-- front leg -->
+    <path d="M410 225 C412 255 408 290 410 322 L442 322 C440 290 444 255 440 225 Z"/>
+    <!-- neck and head -->
+    <path d="M470 180 C500 190 530 205 560 210 C585 213 600 222 598 236 C580 244 550 240 525 232 C500 225 480 215 465 210 Z"/>
+  </g>
+  <!-- tail spikes -->
+  <g fill="#efe3c4" stroke="#8a7b58" stroke-width="2" stroke-linejoin="round">
+    <path d="M85 160 L40 120 L95 152 Z"/>
+    <path d="M70 154 L30 135 L78 150 Z"/>
+    <path d="M90 165 L60 195 L98 170 Z"/>
+    <path d="M75 158 L42 180 L82 162 Z"/>
+  </g>
+  <circle cx="572" cy="220" r="5" fill="#1b1b1b"/>
+  <circle cx="573" cy="218" r="1.8" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,122 @@
+{
+  "id": "panphagia",
+  "name": "Panphagia",
+  "pronunciation": {
+    "text": "pan-FAY-jee-ah",
+    "audio": "audio/names/panphagia.mp3"
+  },
+  "meaning": "Eats everything",
+  "group": "dinosaur",
+  "diet": "omnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 232,
+    "to": 230
+  },
+  "regions": ["South America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 1.3,
+    "heightM": 0.6,
+    "weightKg": 5
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Panphagia was a small dinosaur about 1.3 m long, from Argentina.",
+      "Its name means \"eats everything\", because scientists think it ate both plants and small animals.",
+      "It is one of the earliest dinosaurs known. It lived about 231 million years ago.",
+      "Its reddish-brown fossil bones were found in 2006, inside greenish rock."
+    ],
+    "expert": [
+      "It is one of the oldest known sauropodomorphs, the group that later included the giant long-necked plant-eaters.",
+      "Its teeth were in between a meat-eater's and a plant-eater's. The back teeth were short and leaf-shaped, with bigger saw-edges.",
+      "Its species name, protos, means \"the first\", because it sits near the base of its family tree.",
+      "The only skeleton is from a young animal that was not fully grown. It took several years to prepare."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/panphagia.svg",
+    "alt": "A drawing of Panphagia standing side-on on two slim legs, a small dinosaur with a small head, a fairly long neck, short arms and a long tail.",
+    "credit": "dinoverse-panphagia-image"
+  },
+  "footprint": {
+    "file": "images/footprints/panphagia.svg",
+    "alt": "A small, narrow footprint with three slender toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/panphagia-life.glb",
+      "lod": "models/panphagia-life-lod.glb",
+      "print": "models/print/panphagia-life.stl",
+      "credit": "dinoverse-panphagia-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.59, 0.57],
+      "fact": "Only parts of its skull have been found."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.02, 0.51, 0.61],
+      "fact": "Its back teeth were shorter than its front teeth and shaped like leaves."
+    },
+    {
+      "id": "hips",
+      "label": "Hips",
+      "view": "life",
+      "position": [-0.05, 0.43, 0.02],
+      "fact": "Its hip bones look like those of Saturnalia, another early long-necked dinosaur."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.08, 0.3, 0.08],
+      "fact": "It had hollow leg bones and was built for running."
+    },
+    {
+      "id": "foot",
+      "label": "Ankle",
+      "view": "life",
+      "position": [-0.08, 0.03, 0.09],
+      "fact": "Its ankle bone was also like Saturnalia's."
+    }
+  ],
+  "quiz": ["q-panphagia-001", "q-panphagia-002", "q-panphagia-003"],
+  "tags": ["sauropodomorph", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/panphagia-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/panphagia.json), a simplified reconstruction. 1.3 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/panphagia.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/panphagia-call.mp3",
+      "description": "Soft chirps and squeaks.",
+      "credit": "dinoverse-panphagia-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/panphagia-footsteps.mp3",
+      "description": "Light, quick steps on two feet.",
+      "credit": "dinoverse-panphagia-sounds"
+    }
+  }
+}

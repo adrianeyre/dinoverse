@@ -1,0 +1,122 @@
+{
+  "id": "fukuiraptor",
+  "name": "Fukuiraptor",
+  "pronunciation": {
+    "text": "foo-KOO-ee-RAP-tor",
+    "audio": "audio/names/fukuiraptor.mp3"
+  },
+  "meaning": "Fukui thief",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 121,
+    "to": 115
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 4.2,
+    "heightM": 1.8,
+    "weightKg": 200
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 3,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Fukuiraptor was a meat-eating dinosaur from Japan, about 4.2 m long.",
+      "Its name means \"thief of Fukui\", after the part of Japan where it was found.",
+      "It had big, flat claws on its hands.",
+      "Bones of many young Fukuiraptors were found at the same quarry."
+    ],
+    "expert": [
+      "At first, scientists thought its hand claws were foot claws, and called it a raptor (dromaeosaurid).",
+      "Its blade-like teeth had wrinkly enamel, like the teeth of carcharodontosaurids.",
+      "Today it is seen as an early megaraptoran, but where megaraptorans belong on the family tree is still debated.",
+      "The smallest one from the quarry was less than a quarter the size of the main skeleton, so the bones show how it grew up."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/fukuiraptor.svg",
+    "alt": "A drawing of Fukuiraptor standing side-on on two legs, a lightly built meat-eater with a long head, arms with big claws, long legs and a long tail.",
+    "credit": "dinoverse-fukuiraptor-image"
+  },
+  "footprint": {
+    "file": "images/footprints/fukuiraptor.svg",
+    "alt": "A footprint with three narrow toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/fukuiraptor-life.glb",
+      "lod": "models/fukuiraptor-life-lod.glb",
+      "print": "models/print/fukuiraptor-life.stl",
+      "credit": "dinoverse-fukuiraptor-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.09, 1.4, 1.9],
+      "fact": "Its flat, blade-like teeth had wrinkly enamel."
+    },
+    {
+      "id": "claws",
+      "label": "Hand claws",
+      "view": "life",
+      "position": [-0.18, 0.52, 1.28],
+      "fact": "Its big, flat hand claws were once mistaken for foot claws."
+    },
+    {
+      "id": "body",
+      "label": "Body",
+      "view": "life",
+      "position": [0, 1.37, 0.46],
+      "fact": "The main skeleton was a youngster, so adults may have been bigger."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.25, 0.87, 0.39],
+      "fact": "It was medium-sized and lightly built for a meat-eater."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.12, 1.09, -0.82],
+      "fact": "Like other theropods, it held its long tail out behind for balance."
+    }
+  ],
+  "quiz": ["q-fukuiraptor-001", "q-fukuiraptor-002", "q-fukuiraptor-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/fukuiraptor-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/fukuiraptor.json), a simplified reconstruction. 4.2 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/fukuiraptor.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/fukuiraptor-call.mp3",
+      "description": "Rasping hisses and short growls.",
+      "credit": "dinoverse-fukuiraptor-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/fukuiraptor-footsteps.mp3",
+      "description": "Quick, firm steps on two feet.",
+      "credit": "dinoverse-fukuiraptor-sounds"
+    }
+  }
+}

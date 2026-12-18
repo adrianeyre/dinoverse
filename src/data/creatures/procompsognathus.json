@@ -1,0 +1,129 @@
+{
+  "id": "procompsognathus",
+  "name": "Procompsognathus",
+  "pronunciation": {
+    "text": "PRO-komp-SOG-nay-thus",
+    "audio": "audio/names/procompsognathus.mp3"
+  },
+  "meaning": "Before Compsognathus",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 214,
+    "to": 208
+  },
+  "regions": ["Europe"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 1,
+    "heightM": 0.5,
+    "weightKg": 1
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Procompsognathus was a small meat-eater about 1 m long, from Germany.",
+      "It weighed only about 1 kg, as light as a bag of sugar.",
+      "It may have eaten insects, lizards and other small animals.",
+      "It appears in the book Jurassic Park, but there is no evidence it had a venomous bite."
+    ],
+    "expert": [
+      "Its name means \"before Compsognathus\", but later research did not show it was Compsognathus's ancestor.",
+      "Its only skeleton is badly crushed, so scientists have argued about what it was.",
+      "Most studies now put it among the coelophysids, early meat-eaters related to Coelophysis.",
+      "Its shin bone was about 20% longer than its thigh bone, a sign of a good runner."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/procompsognathus.svg",
+    "alt": "A drawing of Procompsognathus standing side-on on two long legs, a small, slim meat-eater with a long, narrow snout, short arms and a long, stiff tail.",
+    "credit": "dinoverse-procompsognathus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/procompsognathus.svg",
+    "alt": "A tiny, slender footprint with three thin toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/procompsognathus-life.glb",
+      "lod": "models/procompsognathus-life-lod.glb",
+      "print": "models/print/procompsognathus-life.stl",
+      "credit": "dinoverse-procompsognathus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.45, 0.43],
+      "fact": "Its crushed skull is only about 7 cm long."
+    },
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [0, 0.4, 0.5],
+      "fact": "It had a long, slender snout with many small teeth."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.04, 0.19, 0.22],
+      "fact": "Its arms were short."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.04, 0.15, 0.31],
+      "fact": "Its hands were large, with claws."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.05, 0.22, 0.12],
+      "fact": "Its long legs, with a shin longer than the thigh, made it a good runner."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.02, 0.27, -0.19],
+      "fact": "Its tail was stiff, which helped it balance."
+    }
+  ],
+  "quiz": ["q-procompsognathus-001", "q-procompsognathus-002", "q-procompsognathus-003"],
+  "tags": ["theropod", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/procompsognathus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/procompsognathus.json), a simplified reconstruction. 1 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/procompsognathus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/procompsognathus-call.mp3",
+      "description": "High, squeaky chirps.",
+      "credit": "dinoverse-procompsognathus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/procompsognathus-footsteps.mp3",
+      "description": "Tiny, quick, pattering steps on two feet.",
+      "credit": "dinoverse-procompsognathus-sounds"
+    }
+  }
+}

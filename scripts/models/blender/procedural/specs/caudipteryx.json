@@ -1,0 +1,62 @@
+{
+  "id": "caudipteryx",
+  "name": "Caudipteryx",
+  "length": 1.0,
+  "plan": "biped",
+  "foot": "bird",
+  "call": "chirp",
+  "body": {
+    "bulk": 0.85,
+    "hip": 2.7,
+    "torso": 1.8,
+    "neck": 1.6,
+    "neck_angle": 50,
+    "neck_r": 0.27,
+    "head": 0.85,
+    "head_h": 0.48,
+    "head_w": 0.33,
+    "snout": 0.35,
+    "skull_hump": 0.0,
+    "tail": 2.6,
+    "tail_r": 0.4,
+    "arm": 1.0,
+    "arm_r": 0.1,
+    "finger_len": 1.3,
+    "hallux": true
+  },
+  "extras": [
+    {
+      "kind": "wings",
+      "w": 0.5,
+      "len": 0.8
+    },
+    {
+      "kind": "tail_fan",
+      "t0": 0.1,
+      "w": 0.55,
+      "extra": 0.6
+    },
+    {
+      "kind": "fuzz",
+      "z0": -1.0,
+      "z1": 2.6,
+      "n": 14,
+      "h": 0.22,
+      "r": 0.08
+    }
+  ],
+  "colours": {
+    "back": "#2a2622",
+    "side": "#433b33",
+    "belly": "#a89a86",
+    "mottle": 0.15,
+    "feather": "#2a2420",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84,
+    "featherBands": {
+      "colour": "#d8cfc0",
+      "period": 0.3,
+      "width": 0.35
+    }
+  }
+}

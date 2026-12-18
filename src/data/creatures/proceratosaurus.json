@@ -1,0 +1,122 @@
+{
+  "id": "proceratosaurus",
+  "name": "Proceratosaurus",
+  "pronunciation": {
+    "text": "PROH-seh-RAT-oh-SOR-us",
+    "audio": "audio/names/proceratosaurus.mp3"
+  },
+  "meaning": "Before Ceratosaurus",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 168,
+    "to": 165
+  },
+  "regions": ["Europe"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 3,
+    "heightM": 1.3,
+    "weightKg": 36
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Proceratosaurus was a small meat-eater with a crest on its nose.",
+      "It is one of the oldest known relatives of T. rex.",
+      "Only its skull has been found, in Gloucestershire, England.",
+      "It was about 3 m long, including its long tail."
+    ],
+    "expert": [
+      "It is one of the oldest known tyrannosauroids (the group that later included T. rex), about 166 million years old. Its closest known relative is Guanlong from China.",
+      "Arthur Smith Woodward first called it Megalosaurus bradleyi in 1910. Friedrich von Huene renamed it in 1926, thinking the crest was the base of a nose horn like Ceratosaurus's.",
+      "Its D-shaped front teeth and fused nasal bones suggest a 'puncture-and-pull' way of feeding on small prey.",
+      "Its crest was probably hollow and too fragile for fighting, so it was most likely for display. Its relatives had simple feathers, so it may have too."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/proceratosaurus.svg",
+    "alt": "A drawing of Proceratosaurus standing side-on on two slim legs, a small meat-eater with a long, low head, a thin crest on top of its nose, short arms and a long tail.",
+    "credit": "dinoverse-proceratosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/proceratosaurus.svg",
+    "alt": "A small, slim footprint with three narrow, clawed toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/proceratosaurus-life.glb",
+      "lod": "models/proceratosaurus-life-lod.glb",
+      "print": "models/print/proceratosaurus-life.stl",
+      "credit": "dinoverse-proceratosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Crest",
+      "view": "life",
+      "position": [0, 1.23, 1.38],
+      "fact": "Only the bottom of its nose crest survives. It was probably a thin, hollow crest for showing off."
+    },
+    {
+      "id": "head",
+      "label": "Skull",
+      "view": "life",
+      "position": [0, 1.22, 1.23],
+      "fact": "Its skull is the only part ever found. It is one of the best Middle Jurassic meat-eater skulls in the world."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.06, 1, 1.36],
+      "fact": "Its front teeth were D-shaped for gripping; the side teeth were flat blades for slicing."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.18, 0.62, 0.28],
+      "fact": "Its body is a reconstruction based on relatives like Guanlong, which ran on long, slim legs."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.08, 0.78, -0.59],
+      "fact": "Its long tail is a reconstruction too. It helped balance its body."
+    }
+  ],
+  "quiz": ["q-proceratosaurus-001", "q-proceratosaurus-002", "q-proceratosaurus-003"],
+  "tags": ["theropod", "crested"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/proceratosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/proceratosaurus.json), a simplified reconstruction. 3 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/proceratosaurus-call.mp3",
+      "description": "Sharp, rattling chirps and short hisses.",
+      "credit": "dinoverse-proceratosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/proceratosaurus-footsteps.mp3",
+      "description": "Quick, light steps on two slim feet.",
+      "credit": "dinoverse-proceratosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/proceratosaurus.webp"
+}

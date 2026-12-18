@@ -1,0 +1,39 @@
+{
+  "id": "chindesaurus",
+  "name": "Chindesaurus",
+  "length": 2.4,
+  "plan": "biped",
+  "foot": "theropod",
+  "call": "chirp",
+  "body": {
+    "bulk": 0.78,
+    "hip": 2.9,
+    "head": 1.25,
+    "head_h": 0.44,
+    "head_w": 0.3,
+    "snout": 0.36,
+    "arm": 1.05,
+    "neck": 1.5,
+    "neck_angle": 40,
+    "neck_r": 0.26,
+    "tail": 5.4,
+    "tail_r": 0.4,
+    "thigh_r": 0.38,
+    "fingers": 3
+  },
+  "extras": [],
+  "colours": {
+    "back": "#6a3b26",
+    "side": "#a0603a",
+    "belly": "#e2c49c",
+    "mottle": 0.28,
+    "bands": {
+      "colour": "#4d2a1a",
+      "period": 0.55,
+      "width": 0.25,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

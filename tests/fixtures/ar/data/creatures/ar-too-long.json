@@ -1,0 +1,53 @@
+{
+  "id": "ar-too-long",
+  "name": "Testosaurus ar-too-long",
+  "pronunciation": {
+    "text": "TEST-oh-SAW-rus"
+  },
+  "meaning": "Test lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 68,
+    "to": 66
+  },
+  "regions": ["North America"],
+  "size": {
+    "lengthM": 10,
+    "heightM": 3,
+    "weightKg": 5000
+  },
+  "stats": {
+    "speedKph": 20,
+    "biteForce": 3,
+    "armour": 1
+  },
+  "facts": {
+    "easy": ["It is a test."],
+    "expert": ["It is a fixture used by tests."]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/ar-too-long.svg",
+    "alt": "A test picture",
+    "credit": "fixture-credit"
+  },
+  "models": {
+    "life": {
+      "file": "models/ar-too-long.glb",
+      "credit": "fixture-credit"
+    }
+  },
+  "hotspots": [],
+  "quiz": ["q-fixture"],
+  "tags": [],
+  "ar": {
+    "life": {
+      "glb": "models/ar/ar-too-long-ar.glb"
+    }
+  }
+}

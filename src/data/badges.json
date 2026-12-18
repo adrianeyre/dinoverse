@@ -1,0 +1,122 @@
+[
+  {
+    "id": "first-quiz",
+    "name": "Quiz Starter",
+    "icon": "❓",
+    "description": "Finish your first Mini quiz.",
+    "rule": {
+      "type": "quizzes-completed",
+      "count": 1
+    }
+  },
+  {
+    "id": "quiz-explorer",
+    "name": "Quiz Explorer",
+    "icon": "🧠",
+    "description": "Finish five quizzes.",
+    "rule": {
+      "type": "quizzes-completed",
+      "count": 5
+    }
+  },
+  {
+    "id": "first-sticker",
+    "name": "Sticker Finder",
+    "icon": "🏷️",
+    "description": "Collect your first Sticker.",
+    "rule": {
+      "type": "stickers-collected",
+      "count": 1
+    }
+  },
+  {
+    "id": "creature-spotter",
+    "name": "Creature Spotter",
+    "icon": "🔭",
+    "description": "Meet five different Creatures.",
+    "rule": {
+      "type": "creatures-met",
+      "count": 5
+    }
+  },
+  {
+    "id": "three-day-explorer",
+    "name": "Three-Day Explorer",
+    "icon": "📅",
+    "description": "Visit Dinoverse on three days.",
+    "rule": {
+      "type": "streak-days",
+      "count": 3
+    }
+  },
+  {
+    "id": "first-game",
+    "name": "Game Starter",
+    "icon": "🎮",
+    "description": "Finish your first game.",
+    "rule": {
+      "type": "games-won",
+      "count": 1
+    }
+  },
+  {
+    "id": "game-explorer",
+    "name": "Game Explorer",
+    "icon": "🕹️",
+    "description": "Finish five games.",
+    "rule": {
+      "type": "games-won",
+      "count": 5
+    }
+  },
+  {
+    "id": "game-champion",
+    "name": "Game Champion",
+    "icon": "🏆",
+    "description": "Finish fifteen games.",
+    "rule": {
+      "type": "games-won",
+      "count": 15
+    }
+  },
+  {
+    "id": "week-explorer",
+    "name": "Week Explorer",
+    "icon": "🌟",
+    "description": "Visit Dinoverse seven days in a row.",
+    "rule": {
+      "type": "streak-days",
+      "count": 7
+    }
+  },
+  {
+    "id": "fortnight-explorer",
+    "name": "Super Explorer",
+    "icon": "🌈",
+    "description": "Visit Dinoverse fourteen days in a row.",
+    "rule": {
+      "type": "streak-days",
+      "count": 14
+    }
+  },
+  {
+    "id": "sticker-collector",
+    "name": "Sticker Collector",
+    "icon": "📒",
+    "description": "Collect five Stickers.",
+    "rule": {
+      "type": "stickers-collected",
+      "count": 5
+    }
+  },
+  {
+    "id": "volcanologist",
+    "name": "Volcanologist",
+    "icon": "🌋",
+    "description": "Save your first Volcano in Volcano Maker.",
+    "rule": {
+      "type": "volcanoes-saved",
+      "count": 1
+    }
+  }
+]

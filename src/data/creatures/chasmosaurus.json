@@ -1,0 +1,129 @@
+{
+  "id": "chasmosaurus",
+  "name": "Chasmosaurus",
+  "pronunciation": {
+    "text": "KAZ-moh-SOR-us",
+    "audio": "audio/names/chasmosaurus.mp3"
+  },
+  "meaning": "Opening lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 76,
+    "to": 74
+  },
+  "regions": ["North America"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 4.8,
+    "heightM": 1.8,
+    "weightKg": 2000
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 2,
+    "armour": 2
+  },
+  "facts": {
+    "easy": [
+      "Chasmosaurus was a horned plant-eater with a very long frill.",
+      "Its frill had two big openings in it.",
+      "It had a short nose horn and two short horns above its eyes.",
+      "It was about 4.8 m long, smaller than Triceratops."
+    ],
+    "expert": [
+      "Its name means \"opening lizard\", after the large openings in its frill.",
+      "Skin impressions show big scales up to 5.5 cm across, ringed by smaller scales.",
+      "A young Chasmosaurus, about three years old and about 1.5 m long, was found in Alberta. It probably drowned.",
+      "It lived at the same time and place as Centrosaurus. Its longer snout may mean it picked its food more carefully."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/chasmosaurus.svg",
+    "alt": "A drawing of Chasmosaurus standing side-on on four sturdy legs, a horned plant-eater with a long, wide frill, a short nose horn, two short brow horns, a bulky body and a short tail.",
+    "credit": "dinoverse-chasmosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/chasmosaurus.svg",
+    "alt": "A wide footprint with four short, blunt toes, and a smaller, rounded hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/chasmosaurus-life.glb",
+      "lod": "models/chasmosaurus-life-lod.glb",
+      "print": "models/print/chasmosaurus-life.stl",
+      "credit": "dinoverse-chasmosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "frill",
+      "label": "Frill",
+      "view": "life",
+      "position": [-0.32, 1.55, 0.55],
+      "fact": "Its long frill had two large, triangular openings."
+    },
+    {
+      "id": "nose-horn",
+      "label": "Nose horn",
+      "view": "life",
+      "position": [0.02, 1.11, 2.09],
+      "fact": "Its nose horn was short."
+    },
+    {
+      "id": "brow-horns",
+      "label": "Brow horns",
+      "view": "life",
+      "position": [-0.14, 1.33, 1.58],
+      "fact": "Its brow horns were usually short, or almost missing."
+    },
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.17, 0.73, 2],
+      "fact": "It had a horny beak for snipping plants."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.27, 0.89, 1.15],
+      "fact": "Its first three neck bones were joined together, helping hold up its heavy head."
+    },
+    {
+      "id": "skin",
+      "label": "Skin",
+      "view": "life",
+      "position": [-0.46, 1.31, -0.55],
+      "fact": "Skin impressions from its hip show big scales ringed by smaller ones."
+    }
+  ],
+  "quiz": ["q-chasmosaurus-001", "q-chasmosaurus-002", "q-chasmosaurus-003"],
+  "tags": ["ceratopsian"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/chasmosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/chasmosaurus.json), a simplified reconstruction. 4.8 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/chasmosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/chasmosaurus-call.mp3",
+      "description": "Low grunts and bellows.",
+      "credit": "dinoverse-chasmosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/chasmosaurus-footsteps.mp3",
+      "description": "Heavy, steady steps on four feet.",
+      "credit": "dinoverse-chasmosaurus-sounds"
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "edmontosaurus",
+  "name": "Edmontosaurus",
+  "pronunciation": {
+    "text": "ed-MON-toh-SOR-us",
+    "audio": "audio/names/edmontosaurus.mp3"
+  },
+  "meaning": "Edmonton lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 73,
+    "to": 66
+  },
+  "regions": ["North America"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 12,
+    "heightM": 3.9,
+    "weightKg": 4000
+  },
+  "stats": {
+    "speedKph": 30,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Edmontosaurus was a big duck-billed dinosaur that lived until the very end of the age of dinosaurs.",
+      "It had hundreds of teeth packed together for grinding tough plants.",
+      "Some fossils are 'mummies' that still show the shape of its scaly skin.",
+      "One fossil showed it had a floppy, fleshy comb on its head, like a rooster."
+    ],
+    "expert": [
+      "Lawrence Lambe named it in 1917 after the Edmonton Formation of Alberta, Canada.",
+      "Its fleshy comb was soft tissue with no bone inside, so scientists could never have guessed it from the skull alone.",
+      "Fossil stomach contents show it ate tough conifer needles, twigs and seeds.",
+      "It was a facultative biped (an animal that can switch between walking styles): it usually walked on all fours but could rise onto two legs to move faster."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/edmontosaurus.svg",
+    "alt": "A drawing of Edmontosaurus standing side-on on all fours, a big duck-billed dinosaur with a long, flat head, a small fleshy comb on top of its head, a deep body and a long tail held straight out.",
+    "credit": "dinoverse-edmontosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/edmontosaurus.svg",
+    "alt": "A big, wide footprint with three blunt, rounded toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/edmontosaurus-life.glb",
+      "lod": "models/edmontosaurus-life-lod.glb",
+      "print": "models/print/edmontosaurus-life.stl",
+      "credit": "dinoverse-edmontosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Fleshy comb",
+      "view": "life",
+      "position": [0, 3.78, 4.28],
+      "fact": "A soft, fleshy comb sat on top of its head, perhaps for showing off."
+    },
+    {
+      "id": "mouth",
+      "label": "Duck bill",
+      "view": "life",
+      "position": [-0.35, 2.34, 5.36],
+      "fact": "Its wide, flat beak was more hooked at the tip than people used to draw."
+    },
+    {
+      "id": "head",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.01, 3.42, 4.96],
+      "fact": "Hundreds of teeth were stacked in rows to grind tough food like a mill."
+    },
+    {
+      "id": "belly",
+      "label": "Scaly skin",
+      "view": "life",
+      "position": [-0.73, 2.06, 1.17],
+      "fact": "Mummy fossils show its skin was covered in small, pebbly scales."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.66, 0.16, 3.09],
+      "fact": "Each hand had four fingers and no thumb, with hoof-like tips."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.34, 2.91, -2.89],
+      "fact": "Its stiff tail was held straight out behind it, kept rigid by bony tendons."
+    }
+  ],
+  "quiz": ["q-edmontosaurus-001", "q-edmontosaurus-002", "q-edmontosaurus-003"],
+  "tags": ["hadrosaur", "crested", "popular"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/edmontosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/edmontosaurus.json), a simplified reconstruction. 12 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/edmontosaurus-call.mp3",
+      "description": "Loud, honking bellows, like a giant goose.",
+      "credit": "dinoverse-edmontosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/edmontosaurus-footsteps.mp3",
+      "description": "Heavy, plodding steps on four legs, speeding up on two.",
+      "credit": "dinoverse-edmontosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/edmontosaurus.webp"
+}

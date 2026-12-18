@@ -1,0 +1,129 @@
+{
+  "id": "mapusaurus",
+  "name": "Mapusaurus",
+  "pronunciation": {
+    "text": "MAH-puh-SORE-us",
+    "audio": "audio/names/mapusaurus.mp3"
+  },
+  "meaning": "Earth lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 108,
+    "to": 104
+  },
+  "regions": ["South America"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 11.5,
+    "heightM": 4.8,
+    "weightKg": 5000
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 4,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Mapusaurus was a giant meat-eater from Argentina, about 11.5 m long.",
+      "Its name means \"Earth lizard\". Mapu is a word for Earth in the Mapuche language.",
+      "It was a close cousin of Giganotosaurus.",
+      "Bones of at least nine Mapusaurus, young and old, were found in one place."
+    ],
+    "expert": [
+      "Its flat, blade-like teeth had tiny saw-edges, good for slicing flesh.",
+      "Some scientists think it may have hunted in groups, perhaps even giant sauropods like Argentinosaurus. Nobody knows for sure.",
+      "Its skull was deeper and narrower than that of Giganotosaurus, with a sturdy bony bump above each eye.",
+      "Some of its ribs had healed breaks, but only about 3 in every 100 bones show injury or disease."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/mapusaurus.svg",
+    "alt": "A drawing of Mapusaurus standing side-on on two legs, a huge meat-eater with a big, deep head, tiny arms, strong legs and a long, heavy tail.",
+    "credit": "dinoverse-mapusaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/mapusaurus.svg",
+    "alt": "A huge footprint with three thick toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/mapusaurus-life.glb",
+      "lod": "models/mapusaurus-life-lod.glb",
+      "print": "models/print/mapusaurus-life.stl",
+      "credit": "dinoverse-mapusaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 4.59, 4.47],
+      "fact": "Its skull was deeper and narrower than that of its cousin Giganotosaurus."
+    },
+    {
+      "id": "brow",
+      "label": "Brow horn",
+      "view": "life",
+      "position": [-0.51, 4.27, 4.03],
+      "fact": "A sturdy bony bump sat above each eye."
+    },
+    {
+      "id": "teeth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.3, 3.55, 5.07],
+      "fact": "Its flat, blade-like teeth had tiny saw-edges for slicing."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.61, 2.26, 2.17],
+      "fact": "Its arms were tiny: the upper arm bone was only a quarter as long as the thigh bone."
+    },
+    {
+      "id": "ribs",
+      "label": "Ribs",
+      "view": "life",
+      "position": [-0.66, 2.47, 1.28],
+      "fact": "Some of its ribs had broken and healed again."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.89, 2.38, 0.76],
+      "fact": "Giants like it probably could not run fast without risking broken legs."
+    }
+  ],
+  "quiz": ["q-mapusaurus-001", "q-mapusaurus-002", "q-mapusaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/mapusaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/mapusaurus.json), a simplified reconstruction. 11.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/mapusaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/mapusaurus-call.mp3",
+      "description": "Deep, rumbling roars.",
+      "credit": "dinoverse-mapusaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/mapusaurus-footsteps.mp3",
+      "description": "Heavy, pounding thuds on two feet.",
+      "credit": "dinoverse-mapusaurus-sounds"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "tawa",
+  "name": "Tawa",
+  "length": 2.5,
+  "plan": "biped",
+  "foot": "theropod",
+  "call": "chirp",
+  "body": {
+    "bulk": 0.78,
+    "hip": 2.8,
+    "head": 1.25,
+    "head_h": 0.42,
+    "head_w": 0.27,
+    "snout": 0.3,
+    "arm": 1.1,
+    "neck": 1.45,
+    "neck_angle": 45,
+    "neck_r": 0.23,
+    "tail": 5.6,
+    "tail_r": 0.38,
+    "thigh_r": 0.36
+  },
+  "extras": [],
+  "colours": {
+    "back": "#6a3b26",
+    "side": "#a0603a",
+    "belly": "#e2c49c",
+    "mottle": 0.28,
+    "bands": {
+      "colour": "#4d2a1a",
+      "period": 0.5,
+      "width": 0.28,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

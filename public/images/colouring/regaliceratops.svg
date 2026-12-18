@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 664 384" role="img" aria-label="Regaliceratops colouring page"><title>Regaliceratops colouring page</title>
+  <g fill="#ffffff" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M200 185 C160 195 110 215 70 240 C120 238 170 232 210 225 Z"/>
+  <path d="M230 215 C236 255 230 290 236 322 L264 322 C262 290 266 255 260 222 Z" fill="#ffffff"/>
+  <path d="M385 225 C390 260 384 295 388 322 L412 322 C410 292 414 260 408 228 Z" fill="#ffffff"/>
+  <path d="M190 200 C200 145 290 120 370 135 C420 145 445 185 430 225 C400 255 290 260 230 245 C200 235 185 220 190 200 Z"/>
+  <path d="M232 243 C290 256 380 254 422 232 C400 248 300 260 232 243 Z" fill="#ffffff"/>
+  <path d="M255 215 C268 258 255 292 264 322 L298 322 C292 292 298 258 288 220 Z"/>
+  <path d="M405 220 C414 262 404 296 410 322 L440 322 C436 294 442 262 434 222 Z"/>
+  <path d="M445 175 C440 140 445 100 470 70 L478 92 L492 62 L498 90 L514 66 L514 98 L530 82 L522 116 C512 145 490 170 470 185 Z" fill="#ffffff"/>
+  <path d="M430 175 C450 150 480 140 510 145 C540 150 565 170 578 195 C582 205 576 212 566 210 C548 225 520 232 498 228 C470 222 450 205 430 200 Z"/>
+  <path d="M566 194 C584 196 592 210 584 224 C576 222 566 216 560 208 Z" fill="#ffffff"/>
+  <path d="M548 162 L560 118 L568 168 Z" fill="#ffffff"/>
+  <path d="M508 150 L512 136 L520 152 Z" fill="#ffffff"/>
+  </g>
+  <circle cx="510" cy="166" r="5" fill="#000000"/>
+  <circle cx="511" cy="164" r="1.6" fill="#ffffff"/>
+</svg>

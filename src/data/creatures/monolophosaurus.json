@@ -1,0 +1,129 @@
+{
+  "id": "monolophosaurus",
+  "name": "Monolophosaurus",
+  "pronunciation": {
+    "text": "MON-oh-LOF-oh-SOR-us",
+    "audio": "audio/names/monolophosaurus.mp3"
+  },
+  "meaning": "Single-crested lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 165,
+    "to": 161
+  },
+  "regions": ["Asia"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 5.5,
+    "heightM": 2.4,
+    "weightKg": 475
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Monolophosaurus was a meat-eater with one long crest on top of its snout.",
+      "It was about 5.5 m long, as long as a big car.",
+      "Only one skeleton has ever been found, in north-west China.",
+      "Its crest was probably for showing off."
+    ],
+    "expert": [
+      "Its single midline crest covered about three-quarters of its 80 cm skull, running from the snout tip back to the eyes, with a flat top and bumpy sides.",
+      "CT scans show the crest was pneumatic (full of air spaces), linked to air sacs like those of birds, so it was light, not solid.",
+      "It was found in 1981 by Dong Zhiming during oil exploration in the Junggar Basin, Xinjiang, and was named by Zhao Xijin and Philip Currie in 1993.",
+      "Scientists still argue about its family tree: studies have placed it near the base of the tetanurans (a large group of meat-eating dinosaurs), near spinosaurs, or among early allosauroids."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/monolophosaurus.svg",
+    "alt": "A drawing of Monolophosaurus standing side-on on two legs, a meat-eating dinosaur with one long, low crest running along the top of its snout, short arms and a long tail.",
+    "credit": "dinoverse-monolophosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/monolophosaurus.svg",
+    "alt": "A large footprint with three long toes, each ending in a sharp claw mark.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/monolophosaurus-life.glb",
+      "lod": "models/monolophosaurus-life-lod.glb",
+      "print": "models/print/monolophosaurus-life.stl",
+      "credit": "dinoverse-monolophosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Crest",
+      "view": "life",
+      "position": [0, 2.4, 2.01],
+      "fact": "One long crest ran along the middle of its snout to its eyes. It was hollow, with air spaces inside."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0.04, 2.21, 2.23],
+      "fact": "Its skull was about 80 cm long, with a small hornlet behind each eye."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.11, 1.8, 2.48],
+      "fact": "It had sharp, curved teeth for slicing meat."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.18, 1.68, 1.63],
+      "fact": "Its neck bones had air spaces inside, like a bird's, making them lighter."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.38, 1.13, 0.48],
+      "fact": "Its legs were never found, so they are modelled on close relatives."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.15, 1.42, -1.09],
+      "fact": "Its long tail balanced its body as it walked on two legs."
+    }
+  ],
+  "quiz": ["q-monolophosaurus-001", "q-monolophosaurus-002", "q-monolophosaurus-003"],
+  "tags": ["theropod", "crested"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/monolophosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/monolophosaurus.json), a simplified reconstruction. 5.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/monolophosaurus-call.mp3",
+      "description": "A hollow, hooting roar that echoes, like calling into a pipe.",
+      "credit": "dinoverse-monolophosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/monolophosaurus-footsteps.mp3",
+      "description": "Firm, quick steps on two feet.",
+      "credit": "dinoverse-monolophosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/monolophosaurus.webp"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "dryosaurus",
+  "name": "Dryosaurus",
+  "length": 3.0,
+  "plan": "biped",
+  "foot": "ornithopod",
+  "call": "hoot",
+  "body": {
+    "bulk": 0.8,
+    "hip": 2.6,
+    "torso": 1.8,
+    "neck": 1.1,
+    "neck_angle": 32,
+    "neck_r": 0.27,
+    "head": 1.0,
+    "head_h": 0.44,
+    "head_w": 0.33,
+    "snout": 0.42,
+    "tail": 5.5,
+    "tail_r": 0.42,
+    "arm": 0.7,
+    "fingers": 4,
+    "finger_len": 0.8,
+    "hand_claw": 0.6,
+    "toes": 3
+  },
+  "extras": [],
+  "colours": {
+    "back": "#2f4a33",
+    "side": "#55744e",
+    "belly": "#cfd3a8",
+    "mottle": 0.28,
+    "beak": "#4a3f33",
+    "beakFrom": 0.84,
+    "bands": {
+      "colour": "#1f3322",
+      "period": 0.5,
+      "width": 0.25,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

@@ -1,0 +1,71 @@
+name: New Creature
+description: Add one Creature to the roster, following docs/adding-a-creature.md (PRD §18 checklist).
+title: 'New Creature: <name>'
+labels: ['area:content', 'phase:8']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Follow [docs/adding-a-creature.md](https://github.com/adrianeyre/dinoverse/blob/main/docs/adding-a-creature.md) step by step. Only CC0 or CC BY models, confirmed on the Sketchfab API page metadata; never NC, ND, NoAI-tagged, or game/film rips.
+  - type: input
+    id: name
+    attributes:
+      label: Creature name
+      description: Scientific name, and the id it will use (lower-case kebab-case).
+      placeholder: 'Allosaurus (id: allosaurus)'
+    validations:
+      required: true
+  - type: textarea
+    id: life-source
+    attributes:
+      label: Life model source
+      description: Link, author, licence and the date the licence was checked (`npm run models:find -- --uid <uid>`). Also the Objaverse 1.0 download path, if used.
+      placeholder: |
+        https://sketchfab.com/3d-models/<uid>
+        Author: …  Licence: CC BY 4.0  Checked: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: fossil-source
+    attributes:
+      label: Fossil model source (if any)
+      description: As above, or why there is no Fossil view (for example "no CC BY/CC0 skeleton in Objaverse 1.0").
+  - type: textarea
+    id: rejected
+    attributes:
+      label: Candidates rejected, and why
+  - type: textarea
+    id: fact-sources
+    attributes:
+      label: Fact sources
+      description: At least two reputable sources (for example the NHM Dino Directory page and Wikipedia).
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Acceptance criteria (PRD §18)
+      description: Tick each one in the pull request when it is done.
+      options:
+        - label: Source Life model and (if possible) Fossil model; licences confirmed and recorded.
+        - label: Models normalised, optimised and compressed; sizes within budget.
+        - label: Creature JSON entry complete and validated.
+        - label: Easy and Expert facts written and checked against two sources (content log updated).
+        - label: Name pronunciation audio recorded (parent or self-made).
+        - label: Hotspots placed (optional).
+        - label: 3 quiz questions added.
+        - label: Thumbnail generated.
+        - label: AR GLB made, metres scale, feet on floor, within size budget.
+        - label: AR scale check passes (within ±5% of recorded length).
+        - label: AR tested on a real iPhone (on-device USDZ) and Android device (HITL issue).
+        - label: Credit entries added and visible on the Credits page.
+        - label: Tested on desktop and a touch device.
+        - label: Published-size CI gate still passes.
+  - type: checkboxes
+    id: extras
+    attributes:
+      label: Also (if applicable)
+      options:
+        - label: Picture and footprint drawn (self-made), colouring page made.
+        - label: 3D-print file made and `print3d` set (CC0 / CC BY only).
+        - label: Creature sounds made (`npm run audio:sounds`) and `npm run check:audio` passes.
+        - label: Paint regions, Fact or Fib? statements or a dig-game skeleton added (optional).
+        - label: How the model was made recorded in `scripts/models/README.md`.

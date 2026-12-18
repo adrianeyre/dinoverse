@@ -1,0 +1,42 @@
+{
+  "id": "efraasia",
+  "name": "Efraasia",
+  "length": 6.5,
+  "plan": "biped",
+  "foot": "prosauropod",
+  "call": "bellow",
+  "body": {
+    "bulk": 0.9,
+    "hip": 2.8,
+    "torso": 2.3,
+    "torso_tilt": 8,
+    "neck": 2.3,
+    "neck_angle": 28,
+    "neck_r": 0.27,
+    "head": 0.85,
+    "head_h": 0.36,
+    "head_w": 0.28,
+    "snout": 0.6,
+    "tail": 4.8,
+    "tail_r": 0.5,
+    "arm": 1.25,
+    "arm_r": 0.11,
+    "thumb_spike": 0.55,
+    "toes": 4
+  },
+  "extras": [],
+  "colours": {
+    "back": "#4b3a2a",
+    "side": "#7a6146",
+    "belly": "#d9c6a2",
+    "mottle": 0.28,
+    "bands": {
+      "colour": "#2f2418",
+      "period": 0.8,
+      "width": 0.2,
+      "zmin": -5,
+      "zmax": 2.5,
+      "minUp": -0.2
+    }
+  }
+}

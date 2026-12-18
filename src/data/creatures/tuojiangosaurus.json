@@ -1,0 +1,129 @@
+{
+  "id": "tuojiangosaurus",
+  "name": "Tuojiangosaurus",
+  "pronunciation": {
+    "text": "too-YANG-oh-SORE-us",
+    "audio": "audio/names/tuojiangosaurus.mp3"
+  },
+  "meaning": "Tuo River lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 161,
+    "to": 155
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 7,
+    "heightM": 2.9,
+    "weightKg": 2000
+  },
+  "stats": {
+    "speedKph": 8,
+    "biteForce": 1,
+    "armour": 3
+  },
+  "facts": {
+    "easy": [
+      "Tuojiangosaurus was a plated plant-eater about 7 m long, from China.",
+      "It had two rows of bony plates and spikes along its back.",
+      "Sharp spikes on the end of its tail helped it defend itself.",
+      "Its skeleton was found in 1974, while workers were building a dam in Zigong."
+    ],
+    "expert": [
+      "It was named in 1977, exactly 100 years after Stegosaurus was named.",
+      "The plates on its neck were rounded, but further back they became more pointed and triangular. The tallest were over its hips.",
+      "It had at least two pairs of tail spikes, and perhaps four.",
+      "When it was found, it was the most complete stegosaur skeleton known from Asia. A cast stands in the Natural History Museum in London."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/tuojiangosaurus.svg",
+    "alt": "A drawing of Tuojiangosaurus standing side-on on four legs, a stegosaur with a small, low head, two rows of plates and spikes along its back, and long spikes on its tail.",
+    "credit": "dinoverse-tuojiangosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/tuojiangosaurus.svg",
+    "alt": "A broad, rounded footprint with three short, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/tuojiangosaurus-life.glb",
+      "lod": "models/tuojiangosaurus-life-lod.glb",
+      "print": "models/print/tuojiangosaurus-life.stl",
+      "credit": "dinoverse-tuojiangosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 1.51, 3.11],
+      "fact": "Its head was small, narrow and low, like other stegosaurs'."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.13, 1.05, 3.26],
+      "fact": "It had at least 25 small teeth in each lower jaw for snipping soft plants."
+    },
+    {
+      "id": "plates",
+      "label": "Plates",
+      "view": "life",
+      "position": [-0.12, 2.51, -1.42],
+      "fact": "About 17 pairs of plates and spikes ran along its neck, back and tail."
+    },
+    {
+      "id": "spikes",
+      "label": "Pointed plates",
+      "view": "life",
+      "position": [-0.58, 1.32, 1.93],
+      "fact": "Plates further back were more pointed and spike-like, the tallest over its hips."
+    },
+    {
+      "id": "tail-spikes",
+      "label": "Tail spikes",
+      "view": "life",
+      "position": [-0.13, 1.95, -2.87],
+      "fact": "At least two pairs of sharp spikes on its tail tip helped it fight off predators."
+    },
+    {
+      "id": "arm",
+      "label": "Front legs",
+      "view": "life",
+      "position": [-0.6, 0.89, 2],
+      "fact": "Its front legs were short, so its head stayed low to the ground."
+    }
+  ],
+  "quiz": ["q-tuojiangosaurus-001", "q-tuojiangosaurus-002", "q-tuojiangosaurus-003"],
+  "tags": ["stegosaur", "armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/tuojiangosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/tuojiangosaurus.json), a simplified reconstruction. 7 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/tuojiangosaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/tuojiangosaurus-call.mp3",
+      "description": "Low grunts and huffing snorts.",
+      "credit": "dinoverse-tuojiangosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/tuojiangosaurus-footsteps.mp3",
+      "description": "Heavy, plodding steps on four feet.",
+      "credit": "dinoverse-tuojiangosaurus-sounds"
+    }
+  }
+}

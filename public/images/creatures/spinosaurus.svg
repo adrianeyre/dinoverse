@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Spinosaurus, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="260" ry="14" fill="#d9c9a3"/>
+  <!-- sail -->
+  <path d="M230 200 C235 120 280 70 330 65 C380 62 410 120 415 200 Z" fill="#b5532f" stroke="#6e2f19" stroke-width="3" stroke-linejoin="round"/>
+  <g stroke="#6e2f19" stroke-width="2" opacity="0.6">
+    <path d="M260 200 L262 110"/><path d="M290 200 L292 82"/><path d="M320 200 L322 70"/><path d="M350 200 L352 72"/><path d="M380 200 L384 100"/>
+  </g>
+  <g fill="#4d6b4f" stroke="#2c3f2d" stroke-width="3" stroke-linejoin="round">
+    <!-- paddle-like tail -->
+    <path d="M240 192 C200 168 120 160 40 192 C48 212 62 224 84 228 C140 234 200 228 240 226 Z"/>
+    <!-- short back leg -->
+    <path d="M250 225 C255 255 250 285 258 318 L292 320 C286 296 290 268 286 240 Z"/>
+    <!-- low body -->
+    <path d="M225 200 C245 180 330 180 420 190 C450 195 455 230 430 245 C390 262 290 262 245 245 C225 235 215 215 225 200 Z"/>
+    <!-- front arm -->
+    <path d="M400 240 C410 262 412 285 420 300 L432 298 C428 282 424 262 418 242 Z" stroke-width="2"/>
+    <!-- neck and long, narrow snout -->
+    <path d="M410 195 C440 180 470 172 500 172 L600 182 C610 184 610 194 600 196 L520 204 C495 208 470 218 440 232 Z"/>
+  </g>
+  <!-- teeth -->
+  <g fill="#fff8e6">
+    <path d="M540 199 l3 6 l3 -6 z"/><path d="M558 197 l3 6 l3 -6 z"/><path d="M576 196 l3 6 l3 -6 z"/>
+  </g>
+  <circle cx="503" cy="180" r="5" fill="#1b1b1b"/>
+  <circle cx="504" cy="178" r="1.6" fill="#ffffff"/>
+</svg>

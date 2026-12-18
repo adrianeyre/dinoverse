@@ -1,0 +1,129 @@
+{
+  "id": "huayangosaurus",
+  "name": "Huayangosaurus",
+  "pronunciation": {
+    "text": "hoy-YANG-oh-SOR-us",
+    "audio": "audio/names/huayangosaurus.mp3"
+  },
+  "meaning": "Huayang lizard (Huayang is an old name for Sichuan)",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Middle Jurassic",
+  "mya": {
+    "from": 170,
+    "to": 164
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 4.5,
+    "heightM": 1.6,
+    "weightKg": 500
+  },
+  "stats": {
+    "speedKph": 10,
+    "biteForce": 1,
+    "armour": 3
+  },
+  "facts": {
+    "easy": [
+      "Huayangosaurus was a small stegosaur, a cousin of Stegosaurus.",
+      "It had pairs of small, pointy plates along its back.",
+      "It had long spikes on its shoulders and on the end of its tail.",
+      "It lived in China about 20 million years before Stegosaurus."
+    ],
+    "expert": [
+      "It is one of the smallest and earliest stegosaurs, about 4.5 m long and 500 kg, and belongs to its own family, the Huayangosauridae.",
+      "Unlike later stegosaurs, it still had premaxillary teeth (teeth at the very front of the upper jaw), and its skull was broader.",
+      "Its plates were smaller and more spike-like than Stegosaurus's, so they were probably less useful for thermoregulation (controlling body heat).",
+      "Remains of 12 individuals were collected at the Dashanpu quarry in Sichuan in 1979–1980."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/huayangosaurus.svg",
+    "alt": "A drawing of Huayangosaurus standing side-on on four legs, a small stegosaur with an arched back, two rows of small pointed plates, a long spike on each shoulder, a small broad head and two pairs of spikes near the tail tip.",
+    "credit": "dinoverse-huayangosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/huayangosaurus.svg",
+    "alt": "A small, rounded footprint with three short, blunt toes, and a smaller hand print in front of it.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/huayangosaurus-life.glb",
+      "lod": "models/huayangosaurus-life-lod.glb",
+      "print": "models/print/huayangosaurus-life.stl",
+      "credit": "dinoverse-huayangosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "plates",
+      "label": "Plates",
+      "view": "life",
+      "position": [0.07, 1.34, -0.83],
+      "fact": "Two rows of small, pointy plates ran down its neck, back and tail."
+    },
+    {
+      "id": "spikes",
+      "label": "Shoulder spike",
+      "view": "life",
+      "position": [-0.37, 0.82, 1.28],
+      "fact": "A long spike stuck out from each shoulder and curved backwards."
+    },
+    {
+      "id": "tail-spikes",
+      "label": "Tail spikes",
+      "view": "life",
+      "position": [-0.13, 1.04, -1.83],
+      "fact": "Two pairs of long spikes near the end of its tail helped it defend itself."
+    },
+    {
+      "id": "mouth",
+      "label": "Front teeth",
+      "view": "life",
+      "position": [-0.08, 0.65, 2.09],
+      "fact": "It had teeth at the very front of its mouth, which later stegosaurs did not have."
+    },
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.95, 1.97],
+      "fact": "Its small head was broader than that of later stegosaurs."
+    },
+    {
+      "id": "hips",
+      "label": "Hip spikes",
+      "view": "life",
+      "position": [-0.35, 1.25, 0.06],
+      "fact": "Two large spikes may have stood above its hips."
+    }
+  ],
+  "quiz": ["q-huayangosaurus-001", "q-huayangosaurus-002", "q-huayangosaurus-003"],
+  "tags": ["stegosaur", "armoured"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/huayangosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/huayangosaurus.json), a simplified reconstruction. 4.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/huayangosaurus-call.mp3",
+      "description": "Snuffly grunts and low, wheezy bleats.",
+      "credit": "dinoverse-huayangosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/huayangosaurus-footsteps.mp3",
+      "description": "Steady, plodding steps on four short legs.",
+      "credit": "dinoverse-huayangosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/huayangosaurus.webp"
+}

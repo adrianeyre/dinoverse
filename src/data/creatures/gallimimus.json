@@ -1,0 +1,136 @@
+{
+  "id": "gallimimus",
+  "name": "Gallimimus",
+  "pronunciation": {
+    "text": "GAL-ih-MIME-us",
+    "audio": "audio/names/gallimimus.mp3"
+  },
+  "meaning": "Chicken mimic",
+  "group": "dinosaur",
+  "diet": "omnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 71,
+    "to": 69
+  },
+  "regions": ["Asia"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 6,
+    "heightM": 1.9,
+    "weightKg": 450
+  },
+  "stats": {
+    "speedKph": 50,
+    "biteForce": 0,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Gallimimus was an \"ostrich dinosaur\": a fast runner with long legs and a long neck.",
+      "It had no teeth. Instead it had a beak, a bit like a duck's or a goose's.",
+      "It was the biggest of the ostrich dinosaurs, about 6 metres long.",
+      "It probably had feathers, like its close relative Ornithomimus."
+    ],
+    "expert": [
+      "Its name means \"chicken mimic\", because the bones of its neck look like a chicken's. Polish and Mongolian scientists dug it up in the Gobi Desert and named it in 1972.",
+      "Its beak had comb-like ridges. Some scientists think it filtered food from water like a shoveler duck; others think the ridges snipped plants. It was probably an omnivore (it ate plants and small animals).",
+      "It looked like an ostrich, but it was not a close relative. The likeness is convergent evolution: unrelated animals evolving similar shapes for a similar way of life.",
+      "Running was its best defence. It may have reached about 50 km/h, a bit slower than an ostrich today."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/gallimimus.svg",
+    "alt": "A drawing of Gallimimus standing side-on, with a small beaked head on a long upright neck, short arms, very long legs and a long tail.",
+    "credit": "dinoverse-gallimimus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/gallimimus.svg",
+    "alt": "A slim, bird-like footprint with three long, thin toes close together and blunt tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/gallimimus-life.glb",
+      "lod": "models/gallimimus-life-lod.glb",
+      "print": "models/print/gallimimus-life.stl",
+      "credit": "skinnydoesmodels-gallimimus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.13, 2.91, 3.06],
+      "fact": "It had no teeth at all. Its jaws were covered by a beak made of keratin, the same stuff as your fingernails."
+    },
+    {
+      "id": "eyes",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.01, 2.92, 2.82],
+      "fact": "Its big eyes were on the sides of its small head, good for watching all around for danger."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.02, 2.55, 2.6],
+      "fact": "Its long neck bones look like a chicken's, which is how it got its name: \"chicken mimic\"."
+    },
+    {
+      "id": "hands",
+      "label": "Hands",
+      "view": "life",
+      "position": [0.26, 1.2, 1.73],
+      "fact": "Each short hand had three curved claws, but its wrists were stiff, so it could not grab things the way you can."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.45, 1.67, 0.62],
+      "fact": "Its long legs made it a fast runner. Scientists think it could reach about 50 km/h."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [0.59, 0.01, 1.04],
+      "fact": "Each foot had three toes and no big toe at the back, like an ostrich's foot today."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.16, 2.18, -1.68],
+      "fact": "Its stiff tail helped it balance when it ran and turned quickly."
+    }
+  ],
+  "quiz": ["q-galli-001", "q-galli-002", "q-galli-003"],
+  "tags": ["popular", "theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/gallimimus-life-ar.glb"
+    },
+    "notes": "Life: Skinny's (SkinnyDoesModels) model (CC BY 4.0), baked from frame 7 of its run animation, 6 m long along +Z, feet on y=0, origin at ground centre. It has bare skin, although Gallimimus probably had feathers. No Fossil model. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/gallimimus-call.mp3",
+      "description": "A soft, booming coo and a few short honks, like an ostrich or an emu.",
+      "credit": "dinoverse-gallimimus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/gallimimus-footsteps.mp3",
+      "description": "Very quick, light running steps on two long legs.",
+      "credit": "dinoverse-gallimimus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/gallimimus.webp"
+}

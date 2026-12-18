@@ -1,0 +1,66 @@
+{
+  "id": "kunbarrasaurus",
+  "name": "Kunbarrasaurus",
+  "length": 2.5,
+  "plan": "quad",
+  "foot": "quad",
+  "call": "grunt",
+  "body": {
+    "hip": 1.6,
+    "shoulder": 1.45,
+    "torso": 3.2,
+    "bulk": 1.25,
+    "depth": 0.78,
+    "back_arch": 0.3,
+    "neck": 0.6,
+    "neck_angle": 5,
+    "neck_r": 0.42,
+    "head": 0.95,
+    "head_h": 0.42,
+    "head_w": 0.48,
+    "snout": 0.7,
+    "head_tilt": -15,
+    "tail": 3.6,
+    "tail_r": 0.45,
+    "tail_droop": 0.35,
+    "leg_r": 0.33,
+    "arm_r": 0.29,
+    "feet": "column",
+    "toes": 3,
+    "front_toes": 3,
+    "splay": 0.1
+  },
+  "extras": [
+    {
+      "kind": "osteoderms",
+      "z0": 2.8,
+      "z1": -3.0,
+      "rows": [0, 25, 50, 75],
+      "n": 14,
+      "h": 0.1,
+      "r": 0.09,
+      "spiky": false,
+      "grow": 0
+    },
+    {
+      "kind": "osteoderms",
+      "z0": -1.0,
+      "z1": -3.4,
+      "rows": [70],
+      "n": 6,
+      "h": 0.22,
+      "r": 0.07,
+      "spiky": true,
+      "grow": 0
+    }
+  ],
+  "colours": {
+    "back": "#7a6240",
+    "side": "#a88c5c",
+    "belly": "#e6d9b4",
+    "mottle": 0.28,
+    "armour": "#5d4a2e",
+    "beak": "#4a3f33",
+    "beakFrom": 0.84
+  }
+}

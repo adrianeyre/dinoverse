@@ -1,0 +1,43 @@
+{
+  "id": "nigersaurus",
+  "name": "Nigersaurus",
+  "length": 9.0,
+  "plan": "quad",
+  "foot": "sauropod",
+  "call": "bellow",
+  "body": {
+    "hip": 2.1,
+    "shoulder": 1.8,
+    "torso": 2.2,
+    "bulk": 0.95,
+    "depth": 1.0,
+    "neck": 2.4,
+    "neck_angle": 0,
+    "neck_r": 0.4,
+    "head": 0.8,
+    "head_h": 0.28,
+    "head_w": 0.31,
+    "snout": 0.9,
+    "head_tilt": -55,
+    "tail": 4.6,
+    "tail_r": 0.55,
+    "tail_droop": 0.5,
+    "feet": "column",
+    "leg_r": 0.32,
+    "arm_r": 0.29,
+    "toes": 3,
+    "front_toes": 1,
+    "knee": 0.04,
+    "elbow": 0.03,
+    "belly": 0.1,
+    "neck_curve": 0.0,
+    "snout_w": 1.9
+  },
+  "extras": [],
+  "colours": {
+    "back": "#7d4e3a",
+    "side": "#b07a5c",
+    "belly": "#ecd6bc",
+    "mottle": 0.28
+  }
+}

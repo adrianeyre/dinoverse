@@ -1,0 +1,122 @@
+{
+  "id": "yinlong",
+  "name": "Yinlong",
+  "pronunciation": {
+    "text": "YIN-long",
+    "audio": "audio/names/yinlong.mp3"
+  },
+  "meaning": "Hidden dragon",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Jurassic",
+  "mya": {
+    "from": 161,
+    "to": 156
+  },
+  "regions": ["Asia"],
+  "habitat": "forest",
+  "size": {
+    "lengthM": 1.2,
+    "heightM": 0.5,
+    "weightKg": 10
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Yinlong is the oldest known horned-face dinosaur (ceratopsian), but it had no horns at all!",
+      "It was small, about 1.2 m long and about as heavy as a small dog.",
+      "It ran about on its two long back legs.",
+      "Its name, \"hidden dragon\", comes from the film Crouching Tiger, Hidden Dragon, which was partly filmed near where it was found."
+    ],
+    "expert": [
+      "A small rostral bone (an extra bone at the tip of the upper jaw) shows it was a ceratopsian, even without horns or a big frill.",
+      "Bumpy ornaments on its squamosal bone (at the back of the skull roof) are like those of pachycephalosaurs (dome-headed dinosaurs), linking the two groups in Marginocephalia.",
+      "Seven gastroliths (stomach stones that help grind food) were found inside one skeleton.",
+      "Growth rings in its bones show it became an adult at about 6 years old."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/yinlong.svg",
+    "alt": "A drawing of Yinlong standing side-on, a small two-legged plant-eater with a deep, wide head, a little beak, a tiny ridge at the back of its skull, short arms, long back legs and a long tail.",
+    "credit": "dinoverse-yinlong-image"
+  },
+  "footprint": {
+    "file": "images/footprints/yinlong.svg",
+    "alt": "A small footprint with three short, blunt toes.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/yinlong-life.glb",
+      "lod": "models/yinlong-life-lod.glb",
+      "print": "models/print/yinlong-life.stl",
+      "credit": "dinoverse-yinlong-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 0.46, 0.51],
+      "fact": "Its deep, wide head ended in a beak, tipped with a special bone that only horned-face dinosaurs have."
+    },
+    {
+      "id": "frill",
+      "label": "Frill",
+      "view": "life",
+      "position": [-0.03, 0.45, 0.43],
+      "fact": "It had only a tiny bumpy ridge at the back of its skull, not a big frill like later horned dinosaurs."
+    },
+    {
+      "id": "belly",
+      "label": "Tummy stones",
+      "view": "life",
+      "position": [-0.05, 0.27, 0.22],
+      "fact": "Stones in its stomach helped grind up tough plants."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.05, 0.23, 0.37],
+      "fact": "Its short, slim arms had three-fingered hands."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.07, 0.25, 0.17],
+      "fact": "Its long, strong back legs mean it ran on two feet."
+    }
+  ],
+  "quiz": ["q-yinlong-001", "q-yinlong-002", "q-yinlong-003"],
+  "tags": ["ceratopsian"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/yinlong-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/yinlong.json), a simplified reconstruction. 1.2 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/yinlong-call.mp3",
+      "description": "Squeaky honks and soft chattering grunts.",
+      "credit": "dinoverse-yinlong-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/yinlong-footsteps.mp3",
+      "description": "Quick, light pitter-patter steps on two feet.",
+      "credit": "dinoverse-yinlong-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/yinlong.webp"
+}

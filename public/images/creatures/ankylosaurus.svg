@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">Ankylosaurus, side-on</title>
+  <rect width="640" height="360" fill="#f4ead5"/>
+  <ellipse cx="320" cy="330" rx="260" ry="14" fill="#d9c9a3"/>
+  <g fill="#7a6a45" stroke="#43391f" stroke-width="3" stroke-linejoin="round">
+    <!-- tail and club -->
+    <path d="M200 225 C160 228 120 232 80 236 L80 250 C120 250 165 248 205 245 Z"/>
+    <ellipse cx="62" cy="243" rx="30" ry="20"/>
+    <!-- legs -->
+    <path d="M225 250 L222 318 L258 318 L262 255 Z"/>
+    <path d="M285 255 L282 318 L316 318 L318 258 Z"/>
+    <path d="M395 255 L392 318 L424 318 L428 255 Z"/>
+    <path d="M440 250 L440 318 L470 318 L472 248 Z"/>
+    <!-- wide, low armoured body -->
+    <path d="M195 245 C195 190 260 160 340 158 C420 158 485 185 490 235 C490 262 430 270 340 270 C250 270 195 265 195 245 Z"/>
+    <!-- head with beak -->
+    <path d="M480 215 C500 200 540 200 560 212 C572 220 572 240 560 248 L520 252 C500 252 485 245 480 235 Z"/>
+  </g>
+  <!-- armour knobs -->
+  <g fill="#a8956a" stroke="#43391f" stroke-width="2">
+    <circle cx="250" cy="195" r="9"/><circle cx="290" cy="178" r="9"/><circle cx="335" cy="170" r="9"/><circle cx="380" cy="172" r="9"/><circle cx="425" cy="183" r="9"/><circle cx="460" cy="203" r="8"/>
+    <circle cx="270" cy="225" r="7"/><circle cx="315" cy="215" r="7"/><circle cx="360" cy="212" r="7"/><circle cx="405" cy="218" r="7"/><circle cx="445" cy="232" r="7"/>
+    <path d="M205 232 l-14 6 l12 8 z"/><path d="M480 228 l12 -10 l4 14 z"/>
+    <path d="M525 205 l10 -14 l6 14 z"/>
+  </g>
+  <circle cx="530" cy="222" r="5" fill="#1b1b1b"/>
+  <circle cx="531" cy="220" r="1.6" fill="#ffffff"/>
+</svg>

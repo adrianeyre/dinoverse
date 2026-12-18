@@ -1,0 +1,11 @@
+[
+  {
+    "id": "fixture-credit",
+    "title": "Test fixtures",
+    "author": "Dinoverse project",
+    "licence": "CC0 1.0",
+    "modifications": "None.",
+    "selfMade": true,
+    "files": ["images/footprint.svg", "images/listed-but-missing.svg"]
+  }
+]

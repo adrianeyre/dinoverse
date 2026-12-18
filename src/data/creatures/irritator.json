@@ -1,0 +1,122 @@
+{
+  "id": "irritator",
+  "name": "Irritator",
+  "pronunciation": {
+    "text": "IRR-ih-tay-tor",
+    "audio": "audio/names/irritator.mp3"
+  },
+  "meaning": "Irritator (named for how annoyed its describers felt)",
+  "group": "dinosaur",
+  "diet": "piscivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 115,
+    "to": 110
+  },
+  "regions": ["South America"],
+  "habitat": "coast",
+  "size": {
+    "lengthM": 6.5,
+    "heightM": 2.5,
+    "weightKg": 1000
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Irritator got its name because the scientists were irritated! Fossil sellers had stuck plaster on its snout to make it look longer.",
+      "It was a fish-eating cousin of Spinosaurus, about 6.5 m long.",
+      "It lived in Brazil, by a warm coastal lagoon.",
+      "It is known only from its skull."
+    ],
+    "expert": [
+      "Its species name, challengeri, comes from Professor Challenger, the hero of Arthur Conan Doyle's 1912 novel The Lost World.",
+      "Its skull is the most complete spinosaurid skull known. CT scans show its lower jaws spread sideways as it opened its mouth, a bit like a pelican's.",
+      "Its bite was weak but very fast, good for snapping up fish and swallowing them whole.",
+      "An Irritator tooth was found stuck in the neck bone of a pterosaur (flying reptile), so it may have eaten pterosaurs too, or scavenged them."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/irritator.svg",
+    "alt": "A drawing of Irritator standing side-on on two legs, with a long, narrow, crocodile-like snout, a thin crest on top of its head, strong arms with big claws and a long tail.",
+    "credit": "dinoverse-irritator-image"
+  },
+  "footprint": {
+    "file": "images/footprints/irritator.svg",
+    "alt": "A long footprint with three slim toes and narrow claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/irritator-life.glb",
+      "lod": "models/irritator-life-lod.glb",
+      "print": "models/print/irritator-life.stl",
+      "credit": "dinoverse-irritator-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Crest",
+      "view": "life",
+      "position": [0, 2.52, 2.21],
+      "fact": "A thin crest ran along the top of its head and ended in a little knob above its eyes."
+    },
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [0, 2.04, 3.25],
+      "fact": "Its long, narrow snout was like a crocodile's, good for catching fish."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.09, 2.02, 2.89],
+      "fact": "Its teeth were straight, cone-shaped and smooth, great for gripping slippery fish."
+    },
+    {
+      "id": "eye",
+      "label": "Eyes",
+      "view": "life",
+      "position": [-0.18, 2.31, 2.26],
+      "fact": "When it held its snout tilted down, both eyes could look forwards together, helping it judge distance."
+    },
+    {
+      "id": "head",
+      "label": "Faked skull",
+      "view": "life",
+      "position": [0, 2.41, 2.52],
+      "fact": "Fossil sellers covered the skull in plaster to make it look longer. Scientists had to clean it off."
+    }
+  ],
+  "quiz": ["q-irritator-001", "q-irritator-002", "q-irritator-003"],
+  "tags": ["theropod", "crested"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/irritator-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/irritator.json), a simplified reconstruction. 6.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/irritator-call.mp3",
+      "description": "Hissing, clattering snaps and low gurgling growls.",
+      "credit": "dinoverse-irritator-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/irritator-footsteps.mp3",
+      "description": "Squelchy, splashy steps through shallow water.",
+      "credit": "dinoverse-irritator-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/irritator.webp"
+}

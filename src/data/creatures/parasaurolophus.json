@@ -1,0 +1,143 @@
+{
+  "id": "parasaurolophus",
+  "name": "Parasaurolophus",
+  "pronunciation": {
+    "text": "pa-ra-saw-ROL-off-us",
+    "audio": "audio/names/parasaurolophus.mp3"
+  },
+  "meaning": "Beside crested lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 77,
+    "to": 73
+  },
+  "regions": ["North America"],
+  "habitat": "wetland",
+  "size": {
+    "lengthM": 9.5,
+    "heightM": 3,
+    "weightKg": 5000
+  },
+  "stats": {
+    "speedKph": 40,
+    "biteForce": 2,
+    "armour": 1
+  },
+  "facts": {
+    "easy": [
+      "Parasaurolophus had a long, hollow crest on the back of its head.",
+      "It may have used its crest to make loud, low, trumpeting calls.",
+      "It was a duck-billed dinosaur that ate plants.",
+      "It was nearly as long as a bus."
+    ],
+    "expert": [
+      "Inside its crest, tubes ran from its nostrils to the tip and back again. Computer models suggest the air inside made deep, booming sounds.",
+      "It had hundreds of teeth packed together in rows called dental batteries. It used only a few at a time, and new teeth replaced worn ones.",
+      "It probably walked on all four legs while feeding, but it could rise up and run on its back legs.",
+      "A baby nicknamed Joe, found in Utah, was about one year old and 2.5 metres long. Its crest was just a small bump."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "likely"
+  },
+  "image": {
+    "file": "images/creatures/parasaurolophus.svg",
+    "alt": "A drawing of Parasaurolophus standing side-on, with a duck-like beak and a long, curved crest pointing back from its head.",
+    "credit": "dinoverse-parasaurolophus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/parasaurolophus.svg",
+    "alt": "A footprint with three short, wide toes with rounded ends, like a clover leaf.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/parasaurolophus-life.glb",
+      "lod": "models/parasaurolophus-life-lod.glb",
+      "print": "models/print/parasaurolophus-life.stl",
+      "credit": "hepl3d-parasaurolophus"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Crest",
+      "view": "life",
+      "position": [0, 5.65, 2.55],
+      "fact": "The crest grew from its nose bones. With the crest, its skull was about 1.6 metres long: almost as long as a grown-up is tall!"
+    },
+    {
+      "id": "beak",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.02, 4.37, 4.81],
+      "fact": "A toothless beak at the front snipped off leaves and twigs. Hundreds of teeth further back ground them up."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [0.76, 2.57, 2.58],
+      "fact": "Its arms were shorter than its legs, but strong enough to walk on while it was feeding."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [1.06, 2.01, 0.92],
+      "fact": "Its thigh bone was about 1 metre long. Strong back legs let it run away from hungry tyrannosaurs."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [0.01, 2.71, -2.4],
+      "fact": "Its long, deep tail balanced the front of its body when it stood on its back legs."
+    },
+    {
+      "id": "eyes",
+      "label": "Eyes",
+      "view": "life",
+      "position": [0.32, 4.44, 4.09],
+      "fact": "Its large eyes, high on its head, helped it spot danger."
+    },
+    {
+      "id": "feet",
+      "label": "Feet",
+      "view": "life",
+      "position": [1.12, 0.05, 1.05],
+      "fact": "Its feet had three hoof-like toes for walking."
+    },
+    {
+      "id": "skin",
+      "label": "Skin",
+      "view": "life",
+      "position": [0.79, 3.23, 1.25],
+      "fact": "Fossil skin from its close relatives shows it was covered in small, pebbly scales."
+    }
+  ],
+  "quiz": ["q-para-001", "q-para-002", "q-para-003"],
+  "tags": ["popular", "hadrosaur", "hero"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/parasaurolophus-life-ar.glb"
+    },
+    "notes": "Life: HEPL3D's Parasaurolophus sculpt (CC BY 4.0); its vertex colours and surface detail baked into textures. 9.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/parasaurolophus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/parasaurolophus-call.mp3",
+      "description": "A long, low honk like a trombone. Scientists think air moving through its hollow crest made a sound a bit like this.",
+      "credit": "dinoverse-parasaurolophus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/parasaurolophus-footsteps.mp3",
+      "description": "Medium steps at a steady walk, mostly on its back legs.",
+      "credit": "dinoverse-parasaurolophus-sounds"
+    }
+  }
+}

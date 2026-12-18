@@ -1,0 +1,129 @@
+{
+  "id": "lesothosaurus",
+  "name": "Lesothosaurus",
+  "pronunciation": {
+    "text": "leh-SOH-toh-SOR-us",
+    "audio": "audio/names/lesothosaurus.mp3"
+  },
+  "meaning": "Lesotho lizard",
+  "group": "dinosaur",
+  "diet": "omnivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 200,
+    "to": 190
+  },
+  "regions": ["Africa"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 1,
+    "heightM": 0.4,
+    "weightKg": 10
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Lesothosaurus was a small, fast dinosaur about 1 m long.",
+      "It is named after Lesotho, a country in southern Africa where it was found.",
+      "It had very big eyes and a little beak.",
+      "It ran on two long legs and had short arms."
+    ],
+    "expert": [
+      "It is one of the earliest and most primitive ornithischians (\"bird-hipped\" dinosaurs, the group that later included Triceratops and Stegosaurus).",
+      "Its teeth show little wear, so scientists think it was an opportunistic omnivore (it ate whatever it found), eating small animals when soft plants were scarce.",
+      "It sliced food with its beak and could not chew. Its round eye sockets took up about a third of the length of its skull.",
+      "A larger dinosaur once called Stormbergia is now thought to be the grown-up Lesothosaurus, and a 2016 find of three together suggests it may have lived in groups."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/lesothosaurus.svg",
+    "alt": "A drawing of Lesothosaurus standing side-on on two long, slim legs, a small dinosaur with a short head, very big eyes, a small beak, short arms and a long tail.",
+    "credit": "dinoverse-lesothosaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/lesothosaurus.svg",
+    "alt": "A small, neat footprint with three slim toes pointing forwards.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/lesothosaurus-life.glb",
+      "lod": "models/lesothosaurus-life-lod.glb",
+      "print": "models/print/lesothosaurus-life.stl",
+      "credit": "dinoverse-lesothosaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "eye",
+      "label": "Big eyes",
+      "view": "life",
+      "position": [-0.03, 0.36, 0.42],
+      "fact": "Its eyes were huge for its head, taking up about a third of its skull length."
+    },
+    {
+      "id": "mouth",
+      "label": "Beak",
+      "view": "life",
+      "position": [-0.02, 0.31, 0.46],
+      "fact": "A small beak sliced food. Its leaf-shaped teeth could not chew."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.04, 0.19, 0.33],
+      "fact": "Its hands had five fingers but were not very good at grabbing."
+    },
+    {
+      "id": "arm",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.04, 0.21, 0.28],
+      "fact": "Its arms were short, much shorter than its legs."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.06, 0.21, 0.16],
+      "fact": "Its long, slim legs, with shins longer than thighs, made it a fast runner."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.03, 0.26, -0.16],
+      "fact": "Its long tail helped it balance at speed."
+    }
+  ],
+  "quiz": ["q-lesothosaurus-001", "q-lesothosaurus-002", "q-lesothosaurus-003"],
+  "tags": [],
+  "ar": {
+    "life": {
+      "glb": "models/ar/lesothosaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/lesothosaurus.json), a simplified reconstruction. 1 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/lesothosaurus-call.mp3",
+      "description": "High, nervous squeaks and chirps.",
+      "credit": "dinoverse-lesothosaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/lesothosaurus-footsteps.mp3",
+      "description": "Very fast, light, skittering steps.",
+      "credit": "dinoverse-lesothosaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/lesothosaurus.webp"
+}

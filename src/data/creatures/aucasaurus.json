@@ -1,0 +1,122 @@
+{
+  "id": "aucasaurus",
+  "name": "Aucasaurus",
+  "pronunciation": {
+    "text": "AW-kah-SOR-us",
+    "audio": "audio/names/aucasaurus.mp3"
+  },
+  "meaning": "Auca Mahuevo lizard",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Cretaceous",
+  "mya": {
+    "from": 85,
+    "to": 80
+  },
+  "regions": ["South America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 5.5,
+    "heightM": 2.5,
+    "weightKg": 700
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Aucasaurus was a meat-eater from Argentina, a close cousin of Carnotaurus.",
+      "Instead of horns, it had low bumps above its eyes.",
+      "It had very short arms with tiny fingers and no claws.",
+      "Its skeleton is almost complete, missing only the end of the tail."
+    ],
+    "expert": [
+      "It was named in 2002 after Auca Mahuevo, a fossil site with many sauropod eggs.",
+      "Each hand had four bones, but only two short fingers, with no claws.",
+      "Two of its tail bones were joined together from birth. It is the earliest case of this known in a meat-eating dinosaur.",
+      "Its skull is damaged, and some scientists think it was hurt in a fight before it died."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/aucasaurus.svg",
+    "alt": "A drawing of Aucasaurus standing side-on on two strong legs, a meat-eater with a short, deep head, small bumps above its eyes, tiny arms and a long tail.",
+    "credit": "dinoverse-aucasaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/aucasaurus.svg",
+    "alt": "A footprint with three thick toes and sharp claw tips.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/aucasaurus-life.glb",
+      "lod": "models/aucasaurus-life-lod.glb",
+      "print": "models/print/aucasaurus-life.stl",
+      "credit": "dinoverse-aucasaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "head",
+      "label": "Head",
+      "view": "life",
+      "position": [0, 2.39, 2.3],
+      "fact": "Its skull was less short and deep than Carnotaurus's."
+    },
+    {
+      "id": "brow",
+      "label": "Brow ridges",
+      "view": "life",
+      "position": [-0.09, 2.4, 2.24],
+      "fact": "It had low ridges above each eye instead of horns."
+    },
+    {
+      "id": "arms",
+      "label": "Arms",
+      "view": "life",
+      "position": [-0.26, 1.35, 1.35],
+      "fact": "Its arms were tiny, but a little longer for its size than Carnotaurus's."
+    },
+    {
+      "id": "hands",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.25, 1.29, 1.48],
+      "fact": "Each hand had two short fingers with no claws."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.16, 1.52, -1.03],
+      "fact": "Strong tail muscles may mean it was a fast runner."
+    }
+  ],
+  "quiz": ["q-aucasaurus-001", "q-aucasaurus-002", "q-aucasaurus-003"],
+  "tags": ["theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/aucasaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/aucasaurus.json), a simplified reconstruction. 5.5 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "thumbnail": "images/thumbnails/aucasaurus.webp",
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/aucasaurus-call.mp3",
+      "description": "Deep, rumbling growls.",
+      "credit": "dinoverse-aucasaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/aucasaurus-footsteps.mp3",
+      "description": "Quick, heavy steps on two clawed feet.",
+      "credit": "dinoverse-aucasaurus-sounds"
+    }
+  }
+}

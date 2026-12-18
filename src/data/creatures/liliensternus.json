@@ -1,0 +1,122 @@
+{
+  "id": "liliensternus",
+  "name": "Liliensternus",
+  "pronunciation": {
+    "text": "LIL-ee-en-SHTERN-us",
+    "audio": "audio/names/liliensternus.mp3"
+  },
+  "meaning": "Named after Hugo Rühle von Lilienstern, who found it",
+  "group": "dinosaur",
+  "diet": "carnivore",
+  "period": "Late Triassic",
+  "mya": {
+    "from": 210,
+    "to": 202
+  },
+  "regions": ["Europe"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 5.2,
+    "heightM": 2.3,
+    "weightKg": 150
+  },
+  "stats": {
+    "speedKph": 35,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Liliensternus was one of the biggest meat-eaters of the Triassic, about 5 m long.",
+      "It lived in Germany and was found by a doctor who loved fossils.",
+      "It ran on two legs and had sharp teeth.",
+      "It may have hunted big plant-eaters like Plateosaurus."
+    ],
+    "expert": [
+      "It is named after Hugo Rühle von Lilienstern, a doctor and amateur palaeontologist who found it in the 1930s and opened a fossil museum in his castle.",
+      "It is the best-known Triassic theropod (meat-eating dinosaur) from Europe. Some big bone fragments suggest adults could reach 7–9 m, which may make it the largest Triassic theropod.",
+      "Its skull is not well known, so the crests shown in drawings are borrowed from its relative Dilophosaurus; scientists are not sure it had them.",
+      "The known skeletons have unfused bones and visible sutures (seams between bones), so they were probably not fully grown."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/liliensternus.svg",
+    "alt": "A drawing of Liliensternus standing side-on on two long legs, with a long low head topped by a thin crest, short arms with clawed hands and a long tail.",
+    "credit": "dinoverse-liliensternus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/liliensternus.svg",
+    "alt": "A long, narrow footprint with three slim toes; the middle toe is the longest.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/liliensternus-life.glb",
+      "lod": "models/liliensternus-life-lod.glb",
+      "print": "models/print/liliensternus-life.stl",
+      "credit": "dinoverse-liliensternus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "crest",
+      "label": "Crest",
+      "view": "life",
+      "position": [-0.02, 2.33, 2.25],
+      "fact": "Its skull is not well known, so this crest is a guess copied from its relative Dilophosaurus."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.07, 1.98, 2.39],
+      "fact": "Its sharp, blade-like teeth were made for slicing meat."
+    },
+    {
+      "id": "hand",
+      "label": "Hands",
+      "view": "life",
+      "position": [-0.21, 0.78, 1.53],
+      "fact": "Its clawed hands could grab hold of prey."
+    },
+    {
+      "id": "leg",
+      "label": "Legs",
+      "view": "life",
+      "position": [-0.28, 1.11, 0.53],
+      "fact": "Its long legs made it a quick runner. Its shin was a little shorter than its thigh."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.11, 1.4, -1],
+      "fact": "Its long tail balanced its body as it ran."
+    }
+  ],
+  "quiz": ["q-liliensternus-001", "q-liliensternus-002", "q-liliensternus-003"],
+  "tags": ["theropod", "crested", "early-dinosaur"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/liliensternus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/liliensternus.json), a simplified reconstruction. 5.2 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/liliensternus-call.mp3",
+      "description": "A harsh, rasping screech.",
+      "credit": "dinoverse-liliensternus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/liliensternus-footsteps.mp3",
+      "description": "Quick, firm steps on two long legs.",
+      "credit": "dinoverse-liliensternus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/liliensternus.webp"
+}

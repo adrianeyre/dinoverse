@@ -1,0 +1,130 @@
+{
+  "id": "anchisaurus",
+  "name": "Anchisaurus",
+  "pronunciation": {
+    "text": "ANK-ee-SOR-us",
+    "audio": "audio/names/anchisaurus.mp3"
+  },
+  "meaning": "Near lizard",
+  "group": "dinosaur",
+  "diet": "herbivore",
+  "period": "Early Jurassic",
+  "mya": {
+    "from": 200,
+    "to": 190
+  },
+  "regions": ["North America"],
+  "habitat": "scrubland",
+  "size": {
+    "lengthM": 2.2,
+    "heightM": 1,
+    "weightKg": 25
+  },
+  "stats": {
+    "speedKph": 15,
+    "biteForce": 1,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Anchisaurus was a small plant-eater, about 2 m long.",
+      "It had a huge claw on each thumb.",
+      "It could walk on four legs, or stand up on two to reach leaves.",
+      "Its fossils were found in the north-east of the USA."
+    ],
+    "expert": [
+      "It was a basal sauropodomorph (an early relative of the giant long-necked sauropods), more closely related to sauropods than to Plateosaurus.",
+      "Its first name was Megadactylus, meaning 'large finger', after its huge thumb. That name was already taken, so Othniel Marsh renamed it Anchisaurus in 1885.",
+      "It was probably a facultative biped (an animal that could walk on two legs or four), feeding on all fours but rearing up to reach higher plants.",
+      "Its spoon-shaped teeth were fewer and more widely spaced than in its relatives, and it swallowed gastroliths (stomach stones) to help grind up its food."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative",
+    "posture": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/anchisaurus.svg",
+    "alt": "A drawing of Anchisaurus standing side-on, a small slim plant-eater with a small head, a fairly long neck, arms with big thumb claws, longer back legs and a long tail.",
+    "credit": "dinoverse-anchisaurus-image"
+  },
+  "footprint": {
+    "file": "images/footprints/anchisaurus.svg",
+    "alt": "A small, narrow footprint with four slim toes, three long and pointing forward.",
+    "credit": "dinoverse-footprints"
+  },
+  "models": {
+    "life": {
+      "file": "models/anchisaurus-life.glb",
+      "lod": "models/anchisaurus-life-lod.glb",
+      "print": "models/print/anchisaurus-life.stl",
+      "credit": "dinoverse-anchisaurus-model"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "hand",
+      "label": "Thumb claw",
+      "view": "life",
+      "position": [-0.1, 0.38, 0.63],
+      "fact": "Its thumb had a huge claw. Its very first name, Megadactylus, means 'large finger'."
+    },
+    {
+      "id": "mouth",
+      "label": "Teeth",
+      "view": "life",
+      "position": [-0.04, 0.89, 1.03],
+      "fact": "Its spoon-shaped teeth were good for ripping up plants."
+    },
+    {
+      "id": "belly",
+      "label": "Stomach stones",
+      "view": "life",
+      "position": [-0.08, 0.55, 0.22],
+      "fact": "It swallowed small stones to help mash up the tough plants in its stomach."
+    },
+    {
+      "id": "foot",
+      "label": "Feet",
+      "view": "life",
+      "position": [-0.13, 0.04, 0.11],
+      "fact": "It had five toes on each foot, with strong ankles."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [-0.06, 0.81, 0.71],
+      "fact": "Its fairly long neck helped it reach leaves when it stood up on its back legs."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.06, 0.61, -0.5],
+      "fact": "Its long tail helped it balance when it reared up on two legs."
+    }
+  ],
+  "quiz": ["q-anchisaurus-001", "q-anchisaurus-002", "q-anchisaurus-003"],
+  "tags": ["sauropodomorph"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/anchisaurus-life-ar.glb"
+    },
+    "notes": "Life: self-made procedural model (scripts/models/blender/procedural/, spec specs/anchisaurus.json), a simplified reconstruction. 2.2 m long along +Z, feet on y=0, origin at ground centre. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/anchisaurus-call.mp3",
+      "description": "Soft, reedy hoots and little grunts.",
+      "credit": "dinoverse-anchisaurus-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/anchisaurus-footsteps.mp3",
+      "description": "Light, shuffling steps, sometimes on four feet and sometimes on two.",
+      "credit": "dinoverse-anchisaurus-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/anchisaurus.webp"
+}

@@ -1,0 +1,129 @@
+{
+  "id": "baryonyx",
+  "name": "Baryonyx",
+  "pronunciation": {
+    "text": "bah-ree-ON-iks",
+    "audio": "audio/names/baryonyx.mp3"
+  },
+  "meaning": "Heavy claw",
+  "group": "dinosaur",
+  "diet": "piscivore",
+  "period": "Early Cretaceous",
+  "mya": {
+    "from": 130,
+    "to": 125
+  },
+  "regions": ["Europe"],
+  "habitat": "lakeside",
+  "size": {
+    "lengthM": 9,
+    "heightM": 2.8,
+    "weightKg": 1700
+  },
+  "stats": {
+    "speedKph": 25,
+    "biteForce": 2,
+    "armour": 0
+  },
+  "facts": {
+    "easy": [
+      "Baryonyx had a giant claw on each thumb.",
+      "Its long, narrow snout was like a crocodile's.",
+      "Fish scales were found inside its fossil tummy, so we know it ate fish.",
+      "It was found in a clay pit in Surrey, England."
+    ],
+    "expert": [
+      "Its name means \"heavy claw\". Amateur fossil hunter William Walker found its huge thumb claw in a Surrey clay pit in 1983.",
+      "Acid-etched fish scales and bones of a young iguanodontian (a plant-eating dinosaur) were found where its stomach had been, so it ate both.",
+      "Each side of its lower jaw held 32 cone-shaped, finely serrated teeth.",
+      "It was the first theropod (meat-eating dinosaur) found with proof that it ate fish."
+    ]
+  },
+  "confidence": {
+    "colour": "unknown",
+    "sound": "speculative"
+  },
+  "image": {
+    "file": "images/creatures/baryonyx.svg",
+    "alt": "A drawing of Baryonyx standing side-on, with a long crocodile-like snout, a big claw on each thumb, strong arms and a long tail.",
+    "credit": "dinoverse-baryonyx-image"
+  },
+  "models": {
+    "life": {
+      "file": "models/baryonyx-life.glb",
+      "lod": "models/baryonyx-life-lod.glb",
+      "print": "models/print/baryonyx-life.stl",
+      "credit": "add4d-baryonyx-walkeri"
+    }
+  },
+  "hotspots": [
+    {
+      "id": "snout",
+      "label": "Snout",
+      "view": "life",
+      "position": [0.4, 2.2, 4.22],
+      "fact": "Its long, low snout was like a gharial's (a thin-snouted crocodile), with a spoon-shaped tip full of teeth."
+    },
+    {
+      "id": "neck",
+      "label": "Neck",
+      "view": "life",
+      "position": [0.8, 2.16, 2.79],
+      "fact": "Its neck was S-shaped, but straighter than in most other theropods."
+    },
+    {
+      "id": "thumb-claw",
+      "label": "Thumb claw",
+      "view": "life",
+      "position": [0.4, 1.21, 2.31],
+      "fact": "Its thumb claw was about 31 cm round the curve. In life a keratin covering made it even longer."
+    },
+    {
+      "id": "belly",
+      "label": "Last meal",
+      "view": "life",
+      "position": [0.8, 1.54, 1.34],
+      "fact": "Fish scales and bones of a young plant-eating dinosaur were found in its stomach area."
+    },
+    {
+      "id": "legs",
+      "label": "Legs",
+      "view": "life",
+      "position": [0.9, 1.62, 0.75],
+      "fact": "Only parts of its thigh bones and a few foot bones were found, so its legs are partly modelled on relatives."
+    },
+    {
+      "id": "tail",
+      "label": "Tail",
+      "view": "life",
+      "position": [-0.64, 1.96, -2.43],
+      "fact": "It may have waded into rivers to hunt, with its long tail helping it balance."
+    }
+  ],
+  "quiz": ["q-bary-001", "q-bary-002", "q-bary-003"],
+  "tags": ["popular", "theropod"],
+  "ar": {
+    "life": {
+      "glb": "models/ar/baryonyx-life-ar.glb"
+    },
+    "notes": "Life: AD&D 4D's (add4d) model (CC0), display base removed, 9.0 m long along +Z, feet on y=0, origin at ground centre. No Fossil model: no CC BY or CC0 Baryonyx skeleton is in Objaverse 1.0. AR file uses no glTF extensions. Not yet tested on a real iPhone or Android device."
+  },
+  "footprint": {
+    "file": "images/footprints/baryonyx.svg",
+    "alt": "A large footprint with three long toes, the middle one longest, each ending in a claw.",
+    "credit": "dinoverse-footprints"
+  },
+  "sounds": {
+    "call": {
+      "file": "audio/creatures/baryonyx-call.mp3",
+      "description": "A deep, croaking grunt, repeated, like a giant heron or crocodile.",
+      "credit": "dinoverse-baryonyx-sounds"
+    },
+    "footsteps": {
+      "file": "audio/creatures/baryonyx-footsteps.mp3",
+      "description": "Heavy steps along a muddy riverbank, with a little splash.",
+      "credit": "dinoverse-baryonyx-sounds"
+    }
+  },
+  "thumbnail": "images/thumbnails/baryonyx.webp"
+}
