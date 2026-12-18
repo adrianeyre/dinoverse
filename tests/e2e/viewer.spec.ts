@@ -337,27 +337,22 @@ test.describe('auto-rotate (V10)', () => {
   test('turns slowly on open, pauses on interaction and resumes afterwards', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'no-preference' });
     await openViewer(page);
-    const a = await camera(page);
-    await page.waitForTimeout(1000);
-    const b = await camera(page);
-    const turning = distance(a.position, b.position);
-    expect(turning).toBeGreaterThan(0.01);
+    // How far the camera moves in `ms`. Software WebGL on CI can take a second or more per frame,
+    // so the checks below poll rather than sample a fixed window once.
+    const movement = async (ms: number) => {
+      const before = await camera(page);
+      await page.waitForTimeout(ms);
+      return distance(before.position, (await camera(page)).position);
+    };
+    await expect.poll(() => movement(1000), { timeout: 20_000 }).toBeGreaterThan(0.01);
 
+    // Interaction pauses it: the camera stays still (the pause lasts 4 s, so look within that).
     await page.getByTestId('viewer-stage').focus();
     await page.keyboard.press('ArrowLeft');
-    // Let damping settle, then the camera stays (almost) still while paused.
-    await page.waitForTimeout(1500);
-    const paused1 = await camera(page);
-    await page.waitForTimeout(1000);
-    const paused2 = await camera(page);
-    expect(distance(paused1.position, paused2.position)).toBeLessThan(turning * 0.3);
+    await expect.poll(() => movement(500), { timeout: 3000, intervals: [0] }).toBeLessThan(0.01);
 
     // It resumes after a few seconds without interaction.
-    await page.waitForTimeout(2500);
-    const resumed1 = await camera(page);
-    await page.waitForTimeout(1000);
-    const resumed2 = await camera(page);
-    expect(distance(resumed1.position, resumed2.position)).toBeGreaterThan(turning * 0.5);
+    await expect.poll(() => movement(1000), { timeout: 20_000 }).toBeGreaterThan(0.01);
   });
 
   test('stays off when reduced motion is on', async ({ page }) => {

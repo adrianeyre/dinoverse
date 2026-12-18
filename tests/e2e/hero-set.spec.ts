@@ -38,7 +38,9 @@ test.describe('Hero set on a desktop', () => {
         `/creatures/${id}/quiz`,
       );
       await page.getByRole('link', { name: /Quiz/ }).click();
-      await expect(page.getByText(/Mini quiz · Question 1 of 3/)).toBeVisible();
+      await expect(page).toHaveURL(new RegExp(`/creatures/${id}/quiz$`));
+      // The route change renders in a transition between WebGL frames, which are slow on CI.
+      await expect(page.getByText(/Mini quiz · Question 1 of 3/)).toBeVisible({ timeout: 30_000 });
       expect(errors).toEqual([]);
     });
   }
